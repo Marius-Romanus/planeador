@@ -1,0 +1,50 @@
+name: "💡 Sugerencia · Suggestion"
+description: "Un planeador, un sitio, algo de la física o del juego que mejorarías. · A glider, a place, physics or anything you'd improve."
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Mira antes si alguien lo ha pedido ya en los [issues abiertos](https://github.com/Marius-Romanus/planeador/issues?q=is%3Aissue+label%3Aenhancement): si es así, deja un 👍 allí.
+
+        *You can write in English.*
+
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: "Sobre qué es · What is it about"
+      options:
+        - "Un planeador nuevo · A new glider"
+        - "Un aeródromo, un club o un sitio · An airfield, a club or a place"
+        - "Lanzamiento: torno o remolque · Launch: winch or aerotow"
+        - "Térmicas, ladera u onda · Thermals, ridge or wave lift"
+        - "Física o manejo · Flight physics or handling"
+        - "Escuela · School"
+        - "Escenario, gráficos o tráfico · Scenery, graphics or traffic"
+        - "Mandos · Controls"
+        - "Menú o interfaz · Menu or interface"
+        - "Multijugador · Multiplayer"
+        - "Otra cosa · Something else"
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: "Qué propones · Your idea"
+      description: "Qué cambiarías o añadirías, y para qué. · What you'd change or add, and why."
+    validations:
+      required: true
+
+  - type: input
+    id: coordenadas
+    attributes:
+      label: "Coordenadas · Coordinates"
+      description: "Si es un sitio concreto. Salen en la barra de arriba mientras vuelas. · If it's about a specific place."
+      placeholder: "39.9373° -3.5005°"
+
+  - type: textarea
+    id: referencias
+    attributes:
+      label: "Fotos, datos o enlaces · Photos, data or links"
+      description: "Para un planeador o para la física, lo que más ayuda son el manual de vuelo, la polar de velocidades, fichas técnicas, fotos desde varios ángulos o vídeos de vuelo. Para las térmicas, trazas de vuelo (IGC) o datos de sondeos. · For gliders or physics: flight manual, speed polar, spec sheets, photos, flight videos; for lift, IGC traces or soundings."
