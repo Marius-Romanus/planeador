@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <b>Español</b> · <a href="#english"><b>English</b></a>
+  <b>Español</b> · <a href="#english"><b>English</b></a> · <a href="README.pt.md"><b>Português</b></a> · <a href="README.it.md"><b>Italiano</b></a> · <a href="README.fr.md"><b>Français</b></a> · <a href="README.de.md"><b>Deutsch</b></a>
 </p>
 
 <p align="center">
@@ -251,7 +251,7 @@ los demás juegos de la familia.
 </p>
 
 <p align="center">
-  <a href="#espanol"><b>Español</b></a> · <b>English</b>
+  <a href="#espanol"><b>Español</b></a> · <b>English</b> · <a href="README.pt.md"><b>Português</b></a> · <a href="README.it.md"><b>Italiano</b></a> · <a href="README.fr.md"><b>Français</b></a> · <a href="README.de.md"><b>Deutsch</b></a>
 </p>
 
 <p align="center">

@@ -1,0 +1,247 @@
+<a name="top"></a>
+
+<p align="center">
+  <img src="docs/img/cabecera-it.png" alt="Planeador · Pilota un aliante sul mondo reale" />
+</p>
+
+<p align="center">
+  <a href="README.md#espanol"><b>Español</b></a> · <a href="README.md#english"><b>English</b></a> · <a href="README.pt.md"><b>Português</b></a> · <b>Italiano</b> · <a href="README.fr.md"><b>Français</b></a> · <a href="README.de.md"><b>Deutsch</b></a>
+</p>
+
+<p align="center">
+  <b>In sviluppo.</b> Non c'è ancora una versione da scaricare: sarà gratis, per Windows e Linux, e si
+  aggiornerà da sola, come <a href="https://github.com/Marius-Romanus/autogiro">Autogiro</a>.
+</p>
+
+<p align="center">
+  Fatto con ❤️ da <a href="https://creativecode.es/"><b>Mario</b></a> · altri progetti su
+  <a href="https://creativecode.es/"><b>creativecode.es</b></a> ·
+  <a href="https://ko-fi.com/mario_creativecode">☕ offrimi un caffè</a>
+</p>
+
+---
+
+Un simulatore di volo a vela per chi vuole sapere come si vola davvero un aliante. Sali al verricello o
+dietro l'aereo trainatore, cerca le termiche sotto i cumuli, spirala dentro di esse per guadagnare quota e
+torna al campo senza motore, regolando il sentiero con i diruttori. È della stessa famiglia di
+[Autogiro](https://github.com/Marius-Romanus/autogiro): condivide con lui il pianeta in 3D, il meteo, il
+traffico e il multigiocatore, e i due giochi si vedono a vicenda negli aerodromi.
+
+- **Fisica da aliante.** L'ala è calcolata a strisce, ognuna con la sua velocità e il suo angolo di
+  attacco: da lì escono da sole l'imbardata inversa, lo stallo che comincia da un tratto dell'ala e il
+  galleggiamento vicino al suolo. Le prestazioni sono state confrontate con il manuale di volo e la scheda
+  dati EASA dell'ASK 21: efficienza 34 a circa 90 km/h, stallo tra 65 e 74 km/h a seconda del peso e una
+  velocità di discesa minima di 0,65 m/s.
+- **Verricello o traino.** Lo scegli nel menu. Il verricello, all'altra estremità della pista, recupera il
+  cavo e ti fa salire come un aquilone: con 1000 m di cavo sganci a circa 400 m, come nelle prove della
+  RWTH di Aquisgrana. Il trainatore, un Robin DR400, ti porta alla quota che chiedi e dondola le ali perché
+  tu sganci. Il cavo e la fune hanno il loro fusibile: se tiri troppo, si rompono.
+- **Termiche vere.** Di giorno e con il sole salgono bolle d'aria calda, più forti d'estate e sopra i campi
+  asciutti, nessuna sopra l'acqua né di notte. Derivano con il vento e la base dei cumuli dipende dal punto
+  di rugiada. Con 17 m di apertura alare, sul bordo di una termica un'ala sale più dell'altra: l'aliante ti
+  dice da che parte si trova. Il **variometro acustico** suona in salita, più acuto quanto più sale, per
+  spiralare guardando fuori.
+- **Scuola di volo a vela.** Nel menu, la scheda «Scuola» ha nove esercizi del corso di pilota di aliante
+  (licenza SPL), nel loro ordine: volo rettilineo con il filo al centro, virate coordinate, stallo, lancio
+  al verricello, traino, rottura del cavo, circuito e atterraggio, atterraggio di precisione con i
+  diruttori e la prima termica. Si volano a Ocaña (LEOC), il campo della scuola nazionale spagnola di volo
+  a vela, con il suo circuito degli alianti a sud della pista, o sulla pista che scegli sulla mappa. Alla
+  fine l'istruttore ti dice se l'hai superato e cosa correggere.
+- **Un voto per ogni atterraggio.** Anche in volo libero, con quello che guarderebbe un istruttore di volo
+  a vela: se hai toccato con le due ruote insieme e l'aliante tenuto su, a che velocità rispetto a quella di
+  stallo, con le ali livellate, con quale velocità verticale, la deriva e dove. Voto da 0 a 10 e un
+  consiglio per il prossimo.
+- **Il mondo reale.** In tutta la Spagna voli sulle ortofoto PNOA e sul rilievo da 5 m dell'IGN, con gli
+  edifici di OpenStreetMap e del Catasto spagnolo con i loro tetti, e gli alberi ricavati dalla foto
+  stessa. In tutto il pianeta ci sono mare, laghi e fiumi, montagne per il volo di pendio, ponti e linee
+  elettriche in 3D.
+- **Un cielo vero.** Atmosfera fisica, nuvole volumetriche con la loro ombra, l'ora e la data che vuoi,
+  vento e turbolenza, temperatura e pressione, visibilità, pioggia, nebbia e neve. Il pulsante **«Meteo in
+  tempo reale»** porta il meteo di questo momento alla tua partenza. I pendii sopravento salgono e quelli
+  sottovento scendono.
+- **Parti da qualsiasi punto del pianeta.** Un globo con oltre 48.000 aerodromi e tutte le loro piste, una
+  casella di ricerca e oltre 170 luoghi celebri da cui partire in volo: il Cervino, i fiordi norvegesi, il
+  Teide, Ordesa, la Patagonia… Un aliante parte in volo a 700 m sopra il suolo.
+- **Con gli amici.** Crea una stanza, condividi il codice e volate insieme, fino a 8 piloti, con chat e
+  radio vocale; anche con chi vola in autogiro.
+- **Replay del volo.** Con `F4` rivedi gli ultimi 20 minuti da qualsiasi visuale, e ti porti via la
+  traccia in **GPX** o in **KML** per vederla in Google Earth.
+- **Incidenti con il loro perché.** Se superi la velocità massima, le ali vanno in flutter e si rompono; se
+  richiami di colpo a velocità elevata, l'ala cede; se un'estremità tocca il suolo, l'aliante fa un
+  testacoda. Il rapporto ti dice cos'è successo.
+- **Tastiera, mouse, controller o joystick/HOTAS**, tutto configurabile in *Menu › Comandi*. Con la
+  tastiera, l'aiuto al pilotaggio tiene il filo di lana al centro e calma il beccheggio; si può
+  disattivare.
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/img/torno.jpg" alt="ASK 21 in salita al verricello a Ocaña" /></td>
+    <td width="50%"><img src="docs/img/remolque.jpg" alt="ASK 21 trainato da un Robin DR400" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Lancio al verricello a Ocaña: il cavo arriva fino al verricello, in fondo alla pista</sub></td>
+    <td align="center"><sub>Al traino del DR400, appena sopra la sua scia</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/img/termica.jpg" alt="ASK 21 in spirale sopra la Sierra de Gredos" /></td>
+    <td width="50%"><img src="docs/img/cervino.jpg" alt="ASK 21 accanto al Cervino" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>In spirale sotto i cumuli sopra la Sierra de Gredos</sub></td>
+    <td align="center"><sub>A 3700 m accanto al Cervino, nelle Alpi</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/img/instrumentos.jpg" alt="Strumenti durante il traino" /></td>
+    <td width="50%"><img src="docs/img/menu.jpg" alt="Il menu del gioco" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Al traino a 115 km/h salendo a 2,3 m/s: anemometro, altimetro, variometro e prua</sub></td>
+    <td align="center"><sub>Il menu: verricello o traino, quota di sgancio e variometro acustico</sub></td>
+  </tr>
+</table>
+
+## I velivoli
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/img/ask21.jpg" alt="Schleicher ASK 21" /></td>
+    <td width="50%"></td>
+  </tr>
+  <tr>
+    <td><b>Schleicher ASK 21 (1979)</b> · il biposto scuola in tandem di Alexander Schleicher, molto diffuso
+    nei club: 17 m di apertura alare, coda a T, efficienza 34, diruttori sul dorso dell'ala e ruota
+    principale fissa. Si vola da soli o con un passeggero (600 kg di peso massimo).</td>
+    <td></td>
+  </tr>
+</table>
+
+Il trainatore è un **Robin DR400/180R**, con il suo modello 3D, il suo motore e il suo volo; per ora lo
+pilota il gioco, non tu.
+
+## Installazione
+
+Non c'è ancora una versione da scaricare. Quando ci sarà, qui troverai l'installer per Windows e Linux,
+come quello di [Autogiro](https://github.com/Marius-Romanus/autogiro/blob/main/README.it.md#installazione),
+e il gioco si aggiornerà da solo.
+
+## Il tuo primo volo
+
+Al verricello, che è la cosa più rapida:
+
+1. Controlla che i **diruttori** siano chiusi (tieni premuto `R` fino in fondo).
+2. Premi `N`: l'aiutante aggancia il cavo e livella le ali, e il verricello lo mette in tensione.
+3. **«Via!»**: l'aliante arriva a 100 km/h in tre o quattro secondi e si stacca da solo. Cloche quasi al
+   centro e ali livellate.
+4. Per i primi 50 m, **salita dolce**. Poi tira **gradualmente** fino a salire ripido, tra 90 e 110 km/h
+   (mai oltre 150).
+5. In cima il cavo tira giù il muso: **abbassa il muso** e sgancia con `N`.
+
+Per atterrare: torna al campo con 200 m di margine, base e finale a **90 km/h** e il sentiero di
+avvicinamento con i **diruttori** (`F` li apre, `R` li chiude). A un metro dal suolo, richiama poco a poco
+e posa la ruota principale con il muso un po' alto. Con `G` hai la guida passo passo sullo schermo, anche
+per il traino.
+
+## Come si vola (e perché è diverso)
+
+- **Senza motore, la quota è il tuo carburante.** La velocità si tiene con la cloche: a circa 90 km/h
+  arrivi più lontano (34 m per ogni metro che scendi), a circa 75 scendi il minimo. Sotto i 70 sei vicino
+  allo stallo.
+- **Le termiche si cercano e si centrano.** Quando il variometro suona, spirala con 30–45° di inclinazione
+  a 80–85 km/h. L'ala che si alza da sola ti dice da che parte è il centro: vira verso di lei. Stringi la
+  virata dove sale di più e allargala dove sale di meno.
+- **Mani e piedi insieme.** L'alettone che si abbassa frena di più e il muso va verso l'esterno della
+  virata: il **filo di lana** sulla capottina te lo dice. Pedale dalla parte verso cui punta il filo finché
+  non torna al centro.
+- **I diruttori sono la tua manetta in atterraggio.** Tutti fuori, l'ASK 21 scende con un sentiero di 1:5;
+  a metà, correggi. La fine della loro corsa frena la ruota.
+- **Il verricello ha le sue regole.** Vicino al suolo non si tira forte, perché se il cavo si rompe devi
+  abbassare subito il muso e atterrare davanti a te. Al traino, non salire sopra il trainatore: gli alzi la
+  coda.
+- **L'aria cambia il volo.** La temperatura, il QNH e l'umidità cambiano la densità dell'aria: con il caldo
+  e in quota tutto va più veloce rispetto al suolo, anche se l'anemometro segna lo stesso. Il vento
+  conosce il terreno: i pendii rivolti al vento salgono e quelli dietro scendono e scuotono.
+
+## Comandi
+
+| Tasto | Azione |
+|---|---|
+| `W` `S` / `↑` `↓` | Cloche avanti / indietro. **Resta dove la lasci**; `Home` la centra |
+| `A` `D` / `←` `→` | Cloche a sinistra / destra |
+| `Q` `E` | Pedali |
+| `F` / `R` (tieni premuto) | Aprire / chiudere i diruttori (a fine corsa, freno della ruota) |
+| `N` | Agganciare il cavo o la fune alla partenza; sganciarlo in volo |
+| `Y` `H` | Trim (picchiare / cabrare) |
+| `G` | Guida al pilotaggio (verricello o traino, volo e atterraggio) |
+| `C` / `V` | Cambia visuale / guarda indietro |
+| Mouse (trascina, rotella) | Guardati intorno, zoom |
+| `K` | Mouse come cloche |
+| `Invio` | Chat (multigiocatore) |
+| `\` (tieni premuto) | Parla alla radio (multigiocatore; il tasto a sinistra dell'1) |
+| `I` / `F1` / `Esc` / `Backspace` | Strumenti / aiuto / menu / ricomincia |
+| `F4` | Replay del volo |
+| `F11` | Schermo intero |
+
+**Tutti i tasti e i pulsanti del controller si cambiano in *Menu › Comandi*.** Con un controller o un
+HOTAS, la manetta comanda i diruttori (indietro, fuori) se non dai loro un asse proprio.
+
+## Volare con gli amici
+
+Nel menu, **Multigiocatore**: scrivi il tuo nome e premi **Crea stanza**. Ti dà un codice di 4 lettere; i
+tuoi amici lo scrivono e premono **Entra**. Chi crea la stanza sceglie il luogo, l'ora e il meteo per tutti,
+e ognuno il suo velivolo: nella stessa stanza possono volare alianti e autogiri. Tutti trovate le stesse
+termiche nello stesso posto. Ci sono la chat e la radio vocale con la portata di una radio vera. Come
+giocare sulla stessa rete Wi-Fi o via Internet: nella [pagina di Autogiro](https://github.com/Marius-Romanus/autogiro/blob/main/README.it.md#volare-con-gli-amici).
+
+## Scenario
+
+Lo stesso mondo di [Autogiro](https://github.com/Marius-Romanus/autogiro/blob/main/README.it.md#scenario):
+in Spagna, le ortofoto PNOA e il rilievo da 5 m dell'IGN, edifici di OpenStreetMap e del Catasto spagnolo
+con i loro tetti, alberi e circa 35 monumenti con il loro modello 3D; fuori dalla Spagna, immagini
+satellitari di Esri; in tutto il mondo, acqua con onde e riflessi, ponti, linee elettriche (ci si può
+schiantare contro), maniche a vento e traffico per le strade. Con una chiave gratuita di Google, il 3D
+fotorealistico di Google in qualsiasi punto del pianeta.
+
+## Crediti
+
+Creato da **Mario** · blog e altri progetti su [creativecode.es](https://creativecode.es/) ·
+se ti piace, [offrimi un caffè su Ko-fi](https://ko-fi.com/mario_creativecode) ☕
+
+- Ortofoto PNOA e MDT05 © Instituto Geográfico Nacional ([scne.es](https://www.scne.es)), CC BY 4.0 ·
+  Esri World Imagery · rilievo globale Mapzen / AWS Terrain Tiles · Google Photorealistic 3D Tiles © Google.
+- Edifici, forme dei tetti, acqua, ponti, linee elettriche e le strade, i binari e i porti del traffico
+  © contributori di OpenStreetMap (ODbL), tile di [OpenFreeMap](https://openfreemap.org) / OpenMapTiles,
+  [Geofabrik](https://download.geofabrik.de) e [Open Infrastructure Map](https://openinframap.org), e
+  © [Dirección General del Catastro](https://www.catastro.hacienda.gob.es) (dati degli edifici INSPIRE).
+  Forme dei tetti fuori dalla Spagna tramite [Overture Maps](https://overturemaps.org); tipo dei ponti da
+  [Wikidata](https://www.wikidata.org) (CC0).
+- Mappa del mondo: aerodromi da [OurAirports](https://ourairports.com/data/) (pubblico dominio), piste e
+  ricerca dei luoghi © contributori di OpenStreetMap (OpenFreeMap e [Nominatim](https://nominatim.openstreetmap.org)).
+- Meteo in tempo reale: dati meteo di [Open-Meteo.com](https://open-meteo.com/)
+  ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
+- [3d-tiles-renderer](https://github.com/NASA-AMMOS/3DTilesRendererJS) (NASA-AMMOS),
+  [three-geospatial](https://github.com/takram-design-engineering/three-geospatial) (takram) per
+  l'atmosfera e le nuvole, [Three.js](https://threejs.org), [Rapier](https://rapier.rs), [Tauri](https://tauri.app),
+  [straight-skeleton](https://github.com/StrandedKitty/straight-skeleton) (vHawk, MIT) e
+  [fflate](https://github.com/101arrowz/fflate). Elenco completo nella
+  [pagina di Autogiro](https://github.com/Marius-Romanus/autogiro/blob/main/README.it.md#crediti).
+- Schleicher ASK 21: manuale di volo e di manutenzione, scheda dati del certificato di tipo EASA (A.221),
+  Nota Tecnica 4b di Schleicher, polare di [XCSoar](https://xcsoar.org) e foto e trittici da
+  [Wikimedia Commons](https://commons.wikimedia.org). Voto dell'atterraggio secondo il manuale
+  dell'istruttore della BGA.
+- Verricello: legge di tensione e quote di sgancio dalla tesi di C. Santel (RWTH Aachen, 2008).
+- Termiche: modello di M. J. Allen (NASA Dryden, AIAA 2006-1510), con le misure di Lenschow e Stephens (1980).
+- Robin DR400: foto e trittici da Wikimedia Commons.
+- Scuola a Ocaña: Guida VFR di ENAIRE e procedure locali di volo dell'aerodromo.
+
+## Licenza
+
+Planeador è libero da giocare, studiare e modificare per qualsiasi scopo **non commerciale**: uso personale,
+appassionati, club, scuole e organizzazioni senza scopo di lucro. **Non puoi venderlo né usarlo per guadagnare**
+(versioni modificate comprese) senza il permesso dell'autore. Se lo condividi o pubblichi una versione modificata,
+deve riportare la licenza e l'avviso di copyright: *Copyright (c) 2026 Mario (creativecode.es)*.
+Testo completo nel [LICENSE](https://github.com/Marius-Romanus/flight-world/blob/main/LICENSE) di
+flight-world ([PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)).
+Per l'uso commerciale, contattami tramite [creativecode.es](https://creativecode.es/).
+
+Il codice del gioco si trova in [flight-world](https://github.com/Marius-Romanus/flight-world), insieme a
+quello degli altri giochi della famiglia.

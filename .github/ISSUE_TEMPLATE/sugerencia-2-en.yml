@@ -1,0 +1,50 @@
+name: "💡 Suggestion"
+description: "A glider, a place, something in the physics or the game you'd improve."
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check first whether someone has already asked for it in the [open issues](https://github.com/Marius-Romanus/planeador/issues?q=is%3Aissue+label%3Aenhancement): if so, leave a 👍 there.
+
+        *You can write in Spanish, English, Portuguese, Italian, French or German.*
+
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: "What is it about"
+      options:
+        - "A new glider"
+        - "An airfield, a club or a place"
+        - "Launch: winch or aerotow"
+        - "Thermals, ridge or wave lift"
+        - "Flight physics or handling"
+        - "School"
+        - "Scenery, graphics or traffic"
+        - "Controls"
+        - "Menu or interface"
+        - "Multiplayer"
+        - "Something else"
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: "Your idea"
+      description: "What you'd change or add, and why."
+    validations:
+      required: true
+
+  - type: input
+    id: coordenadas
+    attributes:
+      label: "Coordinates"
+      description: "If it's about a specific place. Shown in the top bar while you fly."
+      placeholder: "39.9373° -3.5005°"
+
+  - type: textarea
+    id: referencias
+    attributes:
+      label: "Photos, data or links"
+      description: "For a glider or for the physics, what helps most is the flight manual, the speed polar, spec sheets, photos from several angles or flight videos. For thermals, flight traces (IGC) or sounding data."

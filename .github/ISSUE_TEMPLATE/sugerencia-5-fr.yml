@@ -1,0 +1,50 @@
+name: "💡 Proposition"
+description: "Un planeur, un lieu, un aspect de la physique ou du jeu que vous amélioreriez."
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Regardez d'abord si quelqu'un l'a déjà demandé dans les [issues ouvertes](https://github.com/Marius-Romanus/planeador/issues?q=is%3Aissue+label%3Aenhancement) : si c'est le cas, laissez un 👍 là-bas.
+
+        *Vous pouvez écrire en espagnol, anglais, portugais, italien, français ou allemand.*
+
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: "De quoi s'agit-il"
+      options:
+        - "Un nouveau planeur"
+        - "Un aérodrome, un club ou un lieu"
+        - "Lancement : treuil ou remorquage"
+        - "Thermiques, vol de pente ou onde"
+        - "Physique ou pilotage"
+        - "École de pilotage"
+        - "Décor, graphismes ou trafic"
+        - "Commandes"
+        - "Menu ou interface"
+        - "Multijoueur"
+        - "Autre chose"
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: "Ce que vous proposez"
+      description: "Ce que vous changeriez ou ajouteriez, et pourquoi."
+    validations:
+      required: true
+
+  - type: input
+    id: coordenadas
+    attributes:
+      label: "Coordonnées"
+      description: "S'il s'agit d'un endroit précis. Elles s'affichent dans la barre du haut pendant le vol."
+      placeholder: "39.9373° -3.5005°"
+
+  - type: textarea
+    id: referencias
+    attributes:
+      label: "Photos, données ou liens"
+      description: "Pour un planeur ou pour la physique, le plus utile est le manuel de vol, la polaire des vitesses, les fiches techniques, des photos sous plusieurs angles ou des vidéos de vol. Pour les thermiques, des traces de vol (IGC) ou des données de radiosondage."
