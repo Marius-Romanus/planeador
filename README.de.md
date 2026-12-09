@@ -117,7 +117,7 @@ gegenseitig auf den Flugplätzen.
     <td width="50%"><img src="docs/img/menu.jpg" alt="Das Menü des Spiels mit den Optionen des Luftfahrzeugs" /></td>
   </tr>
   <tr>
-    <td align="center"><sub>Aus dem Cockpit der ASW 20: Hände und Füße an den Steuern; oben Klappen und Ballast</sub></td>
+    <td align="center"><sub>Aus dem Cockpit der ASW 20: die Hand am Steuerknüppel, die Füße auf den Pedalen; oben Klappen und Ballast</sub></td>
     <td align="center"><sub>Das Menü: jedes Segelflugzeug mit Start, Hilfen und Ballast</sub></td>
   </tr>
 </table>

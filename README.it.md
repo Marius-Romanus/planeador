@@ -115,7 +115,7 @@ traffico e il multigiocatore, e i due giochi si vedono a vicenda negli aerodromi
     <td width="50%"><img src="docs/img/menu.jpg" alt="Il menu del gioco con le opzioni dell'aereo" /></td>
   </tr>
   <tr>
-    <td align="center"><sub>Dall'abitacolo dell'ASW 20: mani e piedi sui comandi; in alto, flap e zavorra</sub></td>
+    <td align="center"><sub>Dall'abitacolo dell'ASW 20: la mano sulla cloche e i piedi sulla pedaliera; in alto, flap e zavorra</sub></td>
     <td align="center"><sub>Il menu: ogni aliante con il suo lancio, i suoi aiuti e la sua zavorra</sub></td>
   </tr>
 </table>

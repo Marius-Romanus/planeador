@@ -111,7 +111,7 @@ trânsito e o multijogador, e os dois jogos veem-se um ao outro nos aeródromos.
     <td width="50%"><img src="docs/img/menu.jpg" alt="O menu do jogo com as opções do aparelho" /></td>
   </tr>
   <tr>
-    <td align="center"><sub>Da cabine do ASW 20: mãos e pés nos comandos; em cima, flaps e lastro</sub></td>
+    <td align="center"><sub>Da cabine do ASW 20: a mão no manche e os pés nos pedais; em cima, flaps e lastro</sub></td>
     <td align="center"><sub>O menu: cada planador com o seu lançamento, as suas ajudas e o seu lastro</sub></td>
   </tr>
 </table>

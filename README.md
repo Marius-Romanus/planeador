@@ -114,7 +114,7 @@ tráfico y el multijugador, y los dos juegos se ven entre sí en los aeródromos
     <td width="50%"><img src="docs/img/menu.jpg" alt="Menú del juego con las opciones del aparato" /></td>
   </tr>
   <tr>
-    <td align="center"><sub>Desde la cabina del ASW 20: manos y pies en los mandos; arriba, flaps y lastre</sub></td>
+    <td align="center"><sub>Desde la cabina del ASW 20: la mano en la palanca y los pies en los pedales; arriba, flaps y lastre</sub></td>
     <td align="center"><sub>El menú: cada velero con su lanzamiento, sus ayudas y su lastre</sub></td>
   </tr>
 </table>
@@ -385,7 +385,7 @@ and multiplayer with it, and the two games see each other at the airfields.
     <td width="50%"><img src="docs/img/menu.jpg" alt="The game menu with the aircraft options" /></td>
   </tr>
   <tr>
-    <td align="center"><sub>From the ASW 20 cockpit: hands and feet on the controls; flaps and ballast at the top</sub></td>
+    <td align="center"><sub>From the ASW 20 cockpit: hand on the stick, feet on the pedals; flaps and ballast at the top</sub></td>
     <td align="center"><sub>The menu: each glider with its launch, its aids and its ballast</sub></td>
   </tr>
 </table>

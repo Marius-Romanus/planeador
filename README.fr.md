@@ -118,7 +118,7 @@ aérodromes.
     <td width="50%"><img src="docs/img/menu.jpg" alt="Le menu du jeu avec les options de l'appareil" /></td>
   </tr>
   <tr>
-    <td align="center"><sub>Depuis le cockpit de l'ASW 20 : mains et pieds sur les commandes ; en haut, volets et ballast</sub></td>
+    <td align="center"><sub>Depuis le cockpit de l'ASW 20 : la main sur le manche, les pieds sur le palonnier ; en haut, volets et ballast</sub></td>
     <td align="center"><sub>Le menu : chaque planeur avec son lancement, ses aides et son ballast</sub></td>
   </tr>
 </table>
