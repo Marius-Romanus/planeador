@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <b>En desarrollo.</b> Todavía no hay versión para descargar: será gratis, para Windows y Linux, y se
-  actualizará sola, como <a href="https://github.com/Marius-Romanus/autogiro">Autogiro</a>.
+  <b>En desarrollo.</b> Todavía no hay versión para descargar: será gratis, para Windows, Mac y Linux, y
+  se actualizará sola, como <a href="https://github.com/Marius-Romanus/autogiro">Autogiro</a>.
 </p>
 
 <p align="center">
@@ -27,11 +27,15 @@ y vuelve al campo sin motor, con la senda en los aerofrenos. Es de la misma fami
 [Autogiro](https://github.com/Marius-Romanus/autogiro): comparte con él el planeta en 3D, el tiempo, el
 tráfico y el multijugador, y los dos juegos se ven entre sí en los aeródromos.
 
+- **Dos veleros de Schleicher.** El **ASK 21**, el biplaza de escuela de los clubes, y el **ASW 20**, el
+  monoplaza de competición de 15 m: **flaps** de curvatura con su palanca, **tren que se recoge** y
+  **lastre de agua** en las alas, que corre más entre térmicas y se suelta en vuelo con su estela blanca.
 - **Física de planeador.** El ala se calcula por franjas, cada una con su velocidad y su ángulo de
   ataque: de ahí salen solas la guiñada adversa, la pérdida que empieza por un tramo del ala y la flotada
-  cerca del suelo. Las prestaciones se han contrastado con el manual de vuelo y la hoja de datos de EASA
-  del ASK 21: fineza 34 a unos 90 km/h, pérdida entre 65 y 74 km/h según el peso y una caída mínima de
-  0,65 m/s.
+  cerca del suelo. Las prestaciones se han contrastado con los manuales de vuelo, las hojas de datos y,
+  en el ASW 20, con las polares medidas para cada flap: el ASK 21 planea 34 m por metro a unos 90 km/h y
+  el ASW 20, 42 a unos 100. Bajo la lluvia el ala se moja y planea peor, y en las tardes de calor el borde
+  de ataque va cogiendo mosquitos.
 - **Torno o remolque.** Lo eliges en el menú. El torno, al otro extremo de la pista, recoge el cable y te
   sube como a una cometa: con 1000 m de cable se suelta a unos 400 m, como en los ensayos de la RWTH de
   Aquisgrán. La remolcadora, una Robin DR400, te lleva a la altura que pidas y mueve las alas para que
@@ -40,7 +44,11 @@ tráfico y el multijugador, y los dos juegos se ven entre sí en los aeródromos
   sobre los campos secos, ninguna sobre el agua ni de noche. Derivan con el viento y la base de los cúmulos
   sale del punto de rocío. Con 17 m de envergadura, en el borde de una térmica un ala
   sube más que la otra: el planeador te dice de qué lado está. El **variómetro acústico** pita al subir,
-  más agudo cuanto más sube, para virar mirando fuera.
+  más agudo cuanto más sube, para virar mirando fuera. Las aves también aprovechan las térmicas: donde
+  viran ellas, sube el aire.
+- **Térmicas a la vista, si quieres.** En el menú eliges cuánta ayuda: **Aprendiz** dibuja el aire, con
+  una hélice de color en cada térmica y las laderas que suben con el viento; **Pistas** solo marca la
+  térmica que te señalaría un instructor; **Normal**, como de verdad.
 - **Escuela de vuelo a vela.** En el menú, la pestaña «Escuela» trae nueve ejercicios del curso de piloto
   de planeador (licencia SPL), en su orden: vuelo recto con el hilo centrado, virajes coordinados,
   pérdida, lanzamiento con torno, remolque, rotura del cable, circuito y toma, toma en el punto con
@@ -69,8 +77,12 @@ tráfico y el multijugador, y los dos juegos se ven entre sí en los aeródromos
 - **Accidentes con su porqué.** Si te pasas de la velocidad máxima las alas entran en bataneo y se
   rompen; si recoges de golpe a mucha velocidad, el ala cede; si una punta toca el suelo, el planeador
   hace el caballito. El parte te dice qué ha pasado.
+- **Pilotos a bordo**: varios, hombres y mujeres, con gorro, gorra o casco copiados de los de verdad, y
+  con las manos y los pies en la palanca y los pedales: lo que tú mueves, lo mueven ellos. Con pasajero,
+  se ven los dos.
 - **Teclado, ratón, mando o joystick/HOTAS**, todo configurable en *Menú › Mandos*. Con teclado, la ayuda
-  al pilotaje lleva el hilo de lana centrado y calma el cabeceo; se puede quitar.
+  al pilotaje lleva el hilo de lana centrado y calma el cabeceo; se puede quitar. Arriba, el ASW 20
+  enseña un botón por cada sistema (flaps, lastre y tren), amarillo cuando está activo.
 
 <table>
   <tr>
@@ -103,14 +115,17 @@ tráfico y el multijugador, y los dos juegos se ven entre sí en los aeródromos
 
 <table>
   <tr>
+    <td width="50%"><img src="docs/img/asw20.jpg" alt="Schleicher ASW 20" /></td>
     <td width="50%"><img src="docs/img/ask21.jpg" alt="Schleicher ASK 21" /></td>
-    <td width="50%"></td>
   </tr>
   <tr>
+    <td><b>Schleicher ASW 20 (1977)</b> · el monoplaza de competición de 15 m de Alexander Schleicher:
+    flaps de curvatura (de −9° para correr a +55° para la toma), tren que se recoge, lastre de agua en las
+    alas (hasta 105 l, 454 kg de peso máximo) y fineza 42. Para cuando ya sabes volar el de escuela.</td>
     <td><b>Schleicher ASK 21 (1979)</b> · el biplaza de escuela en tándem de Alexander Schleicher, muy
     extendido en los clubes: 17 m de envergadura, cola en T, fineza 34, aerofrenos en el extradós
-    y rueda principal fija. Se lleva solo o con pasajero (600 kg de peso máximo).</td>
-    <td></td>
+    y rueda principal fija. Se lleva solo o con pasajero (600 kg de peso máximo). Es con el que se
+    empieza.</td>
   </tr>
 </table>
 
@@ -119,7 +134,7 @@ juego, no se pilota.
 
 ## Instalar
 
-Todavía no hay versión para descargar. Cuando la haya, aquí estará el instalador para Windows y Linux,
+Todavía no hay versión para descargar. Cuando la haya, aquí estará el instalador para Windows, Mac y Linux,
 como el de [Autogiro](https://github.com/Marius-Romanus/autogiro#instalar), y el juego se actualizará solo.
 
 ## Tu primer vuelo
@@ -167,6 +182,9 @@ principal con el morro algo alto. Con `G` tienes la guía paso a paso en pantall
 | `F` / `R` (mantener) | Sacar / meter los aerofrenos (al final de su recorrido, freno de rueda) |
 | `N` | Enganchar el cable o la cuerda en la salida; soltarlo en el aire |
 | `Y` `H` | Compensador (morro abajo / arriba) |
+| `U` / `J` | ASW 20: palanca de flaps adelante / atrás |
+| `B` | ASW 20: abrir o cerrar la llave del lastre de agua |
+| `T` | ASW 20: tren abajo / arriba |
 | `G` | Guía de pilotaje (torno o remolque, vuelo y toma) |
 | `C` / `V` | Cambiar de cámara / mirar atrás |
 | Ratón (arrastrar, rueda) | Mirar, zoom |
@@ -178,7 +196,8 @@ principal con el morro algo alto. Con `G` tienes la guía paso a paso en pantall
 | `F11` | Pantalla completa |
 
 **Todas las teclas y los botones del mando se cambian en *Menú › Mandos*.** Con un mando o un HOTAS, la
-palanca de gas lleva los aerofrenos (atrás, fuera) si no les das un eje propio.
+palanca de gas lleva los aerofrenos (atrás, fuera) si no les das un eje propio. Si la rueda del ratón
+hace de gas, en un velero los saca (hacia ti) y los mete (hacia delante).
 
 ## Volar con amigos
 
@@ -211,7 +230,8 @@ si te gusta, [invítame a un café en Ko-fi](https://ko-fi.com/mario_creativecod
   Formas de tejado de fuera de España a través de [Overture Maps](https://overturemaps.org); tipo de los
   puentes de [Wikidata](https://www.wikidata.org) (CC0).
 - Mapa del mundo: aeródromos de [OurAirports](https://ourairports.com/data/) (dominio público), pistas y
-  búsqueda de lugares © colaboradores de OpenStreetMap (OpenFreeMap y [Nominatim](https://nominatim.openstreetmap.org)).
+  búsqueda de lugares © colaboradores de OpenStreetMap (OpenFreeMap y [Nominatim](https://nominatim.openstreetmap.org))
+  y [GeoNames](https://www.geonames.org) (CC BY 4.0).
 - Tiempo real: datos meteorológicos de [Open-Meteo.com](https://open-meteo.com/)
   ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es)).
 - [3d-tiles-renderer](https://github.com/NASA-AMMOS/3DTilesRendererJS) (NASA-AMMOS),
@@ -224,6 +244,9 @@ si te gusta, [invítame a un café en Ko-fi](https://ko-fi.com/mario_creativecod
   Técnica 4b de Schleicher, polar de [XCSoar](https://xcsoar.org) y fotos y tres vistas de
   [Wikimedia Commons](https://commons.wikimedia.org). Nota de la toma según el manual del instructor de
   la BGA.
+- Schleicher ASW 20: hoja de datos de tipo de la LBA (314), manual de vuelo y de mantenimiento y el
+  ensayo en vuelo de R. H. Johnson (*Soaring*, mayo de 1978), con sus polares para cada flap y el efecto
+  de los mosquitos (*Technical Soaring*, 1977).
 - Torno: ley de tensión y alturas de suelta de la tesis de C. Santel (RWTH Aachen, 2008).
 - Térmicas: modelo de M. J. Allen (NASA Dryden, AIAA 2006-1510), con las medidas de Lenschow y Stephens (1980).
 - Robin DR400: fotos y tres vistas de Wikimedia Commons.
@@ -255,8 +278,8 @@ los demás juegos de la familia.
 </p>
 
 <p align="center">
-  <b>In development.</b> There is no version to download yet: it will be free, for Windows and Linux, and
-  it will update itself, like <a href="https://github.com/Marius-Romanus/autogiro">Autogiro</a>.
+  <b>In development.</b> There is no version to download yet: it will be free, for Windows, Mac and
+  Linux, and it will update itself, like <a href="https://github.com/Marius-Romanus/autogiro">Autogiro</a>.
 </p>
 
 <p align="center">
@@ -271,11 +294,16 @@ field with no engine, flying the approach on the airbrakes. It belongs to the sa
 [Autogiro](https://github.com/Marius-Romanus/autogiro): it shares the 3D planet, the weather, the traffic
 and multiplayer with it, and the two games see each other at the airfields.
 
+- **Two Schleicher gliders.** The **ASK 21**, the two-seat trainer found in gliding clubs, and the
+  **ASW 20**, the 15 m racing single-seater: camber **flaps** with their own lever, **retractable gear**
+  and **water ballast** in the wings, which runs faster between thermals and can be dumped in flight with
+  its white trail.
 - **Glider physics.** The wing is computed in strips, each with its own airspeed and angle of attack:
   adverse yaw, a stall that starts on one part of the wing and the float in ground effect all come out by
-  themselves. The performance has been checked against the ASK 21 flight manual and its EASA type
-  certificate data sheet: a 34:1 glide at about 90 km/h, a stall between 65 and 74 km/h depending on
-  weight and a minimum sink of 0.65 m/s.
+  themselves. The performance has been checked against the flight manuals, the type data sheets and, for
+  the ASW 20, the polars measured for each flap setting: the ASK 21 glides 34:1 at about 90 km/h and the
+  ASW 20 42:1 at about 100. In the rain the wing gets wet and glides worse, and on hot afternoons the
+  leading edge picks up bugs.
 - **Winch or aerotow.** You choose in the menu. The winch, at the far end of the runway, reels the cable
   in and takes you up like a kite: with 1000 m of cable you release at about 400 m, as in the tests at
   RWTH Aachen. The tug, a Robin DR400, takes you to the height you ask for and rocks its wings for you to
@@ -283,7 +311,10 @@ and multiplayer with it, and the two games see each other at the airfields.
 - **Real thermals.** On sunny days bubbles of warm air rise, stronger in summer and over dry fields, none
   over water or at night. They drift with the wind, and the cumulus base comes from the dew point. With a 17 m span, at the edge of a thermal one wing lifts more than the other: the glider
   tells you which side it is on. The **audio variometer** beeps in lift, higher the stronger the climb, so
-  you can circle with your eyes outside.
+  you can circle with your eyes outside. Birds use the thermals too: where they circle, the air rises.
+- **Thermals on view, if you want.** In the menu you choose how much help: **Learner** draws the air, with
+  a coloured helix in each thermal and the slopes the wind lifts; **Hints** only marks the thermal an
+  instructor would point out; **Normal** is like the real thing.
 - **Gliding school.** In the menu, the «School» tab has nine exercises from the glider pilot course (SPL
   licence), in order: straight flight with the yaw string centred, coordinated turns, stall, winch launch,
   aerotow, cable break, circuit and landing, spot landing with airbrakes and your first thermal. They are
@@ -309,8 +340,12 @@ and multiplayer with it, and the two games see each other at the airfields.
 - **Crashes with a reason.** Go past the never-exceed speed and the wings flutter and break; pull up hard
   at high speed and the wing fails; let a wing tip touch the ground and the glider ground-loops. The report
   tells you what happened.
+- **Pilots on board**: several of them, men and women, with hats, caps or helmets copied from real ones,
+  and with their hands and feet on the stick and pedals: whatever you move, they move. With a passenger,
+  you see both.
 - **Keyboard, mouse, gamepad or joystick/HOTAS**, all configurable in *Menu › Controls*. On the keyboard,
-  the flying aid keeps the yaw string centred and calms the pitch; it can be turned off.
+  the flying aid keeps the yaw string centred and calms the pitch; it can be turned off. At the top, the
+  ASW 20 shows a button for each system (flaps, ballast and gear), yellow when it is on.
 
 <table>
   <tr>
@@ -343,14 +378,16 @@ and multiplayer with it, and the two games see each other at the airfields.
 
 <table>
   <tr>
+    <td width="50%"><img src="docs/img/asw20.jpg" alt="Schleicher ASW 20" /></td>
     <td width="50%"><img src="docs/img/ask21.jpg" alt="Schleicher ASK 21" /></td>
-    <td width="50%"></td>
   </tr>
   <tr>
+    <td><b>Schleicher ASW 20 (1977)</b> · Alexander Schleicher's 15 m racing single-seater: camber flaps
+    (from −9° for cruising to +55° for landing), retractable gear, water ballast in the wings (up to 105 l,
+    454 kg maximum weight) and a 42:1 glide. For when you can already fly the trainer.</td>
     <td><b>Schleicher ASK 21 (1979)</b> · Alexander Schleicher's tandem two-seat trainer, common in gliding
     clubs: 17 m span, T-tail, 34:1 glide, upper-surface airbrakes and a fixed main
-    wheel. Flown solo or with a passenger (600 kg maximum weight).</td>
-    <td></td>
+    wheel. Flown solo or with a passenger (600 kg maximum weight). It is the one you start with.</td>
   </tr>
 </table>
 
@@ -359,7 +396,7 @@ you don't.
 
 ## Install
 
-There is no version to download yet. When there is, the Windows and Linux installers will be here, like
+There is no version to download yet. When there is, the Windows, Mac and Linux installers will be here, like
 [Autogiro's](https://github.com/Marius-Romanus/autogiro#install), and the game will update itself.
 
 ## Your first flight
@@ -407,6 +444,9 @@ aerotow too.
 | `F` / `R` (hold) | Open / close the airbrakes (at the end of their travel, wheel brake) |
 | `N` | Hook the cable or rope on at the launch point; release it in the air |
 | `Y` `H` | Trim (nose down / up) |
+| `U` / `J` | ASW 20: flap lever forward / back |
+| `B` | ASW 20: open or close the water ballast valve |
+| `T` | ASW 20: gear down / up |
 | `G` | Flying guide (winch or aerotow, flight and landing) |
 | `C` / `V` | Change camera / look back |
 | Mouse (drag, wheel) | Look, zoom |
@@ -418,7 +458,8 @@ aerotow too.
 | `F11` | Full screen |
 
 **Every key and gamepad button can be changed in *Menu › Controls*.** With a gamepad or HOTAS, the
-throttle lever works the airbrakes (back is open) unless you give them their own axis.
+throttle lever works the airbrakes (back is open) unless you give them their own axis. If the mouse wheel
+works the throttle, in a glider it opens the airbrakes (towards you) and closes them (forward).
 
 ## Flying with friends
 
@@ -450,7 +491,8 @@ if you like it, [buy me a coffee on Ko-fi](https://ko-fi.com/mario_creativecode)
   Roof shapes outside Spain via [Overture Maps](https://overturemaps.org); bridge types from
   [Wikidata](https://www.wikidata.org) (CC0).
 - World map: airfields from [OurAirports](https://ourairports.com/data/) (public domain), runways and
-  place search © OpenStreetMap contributors (OpenFreeMap and [Nominatim](https://nominatim.openstreetmap.org)).
+  place search © OpenStreetMap contributors (OpenFreeMap and [Nominatim](https://nominatim.openstreetmap.org))
+  and [GeoNames](https://www.geonames.org) (CC BY 4.0).
 - Live weather: weather data by [Open-Meteo.com](https://open-meteo.com/)
   ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 - [3d-tiles-renderer](https://github.com/NASA-AMMOS/3DTilesRendererJS) (NASA-AMMOS),
@@ -462,6 +504,9 @@ if you like it, [buy me a coffee on Ko-fi](https://ko-fi.com/mario_creativecode)
 - Schleicher ASK 21: flight and maintenance manuals, EASA type certificate data sheet (A.221),
   Schleicher Technical Note 4b, the [XCSoar](https://xcsoar.org) polar, and photos and three-view drawings
   from [Wikimedia Commons](https://commons.wikimedia.org). Landing grade after the BGA instructor manual.
+- Schleicher ASW 20: LBA type data sheet (314), flight and maintenance manuals and R. H. Johnson's flight
+  test (*Soaring*, May 1978), with its polars for each flap setting and the effect of bugs (*Technical
+  Soaring*, 1977).
 - Winch: tension law and release heights from C. Santel's thesis (RWTH Aachen, 2008).
 - Thermals: M. J. Allen's model (NASA Dryden, AIAA 2006-1510), with Lenschow and Stephens' measurements (1980).
 - Robin DR400: photos and three-view drawings from Wikimedia Commons.

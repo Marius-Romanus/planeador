@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <b>In Entwicklung.</b> Noch gibt es keine Version zum Herunterladen: Es wird kostenlos sein, für Windows
-  und Linux, und sich selbst aktualisieren, wie <a href="https://github.com/Marius-Romanus/autogiro">Autogiro</a>.
+  <b>In Entwicklung.</b> Noch gibt es keine Version zum Herunterladen: Es wird kostenlos sein, für Windows,
+  Mac und Linux, und sich selbst aktualisieren, wie <a href="https://github.com/Marius-Romanus/autogiro">Autogiro</a>.
 </p>
 
 <p align="center">
@@ -28,11 +28,17 @@ gehört zur selben Familie wie [Autogiro](https://github.com/Marius-Romanus/auto
 Planeten in 3D, das Wetter, den Verkehr und den Mehrspielermodus, und die beiden Spiele sehen sich
 gegenseitig auf den Flugplätzen.
 
+- **Zwei Segelflugzeuge von Schleicher.** Die **ASK 21**, der doppelsitzige Schulungssegler der Vereine,
+  und die **ASW 20**, der 15-m-Wettbewerbs-Einsitzer: **Wölbklappen** mit eigenem Hebel, **einziehbares
+  Fahrwerk** und **Wasserballast** in den Flächen, der zwischen den Aufwinden schneller macht und im Flug
+  mit seiner weißen Fahne abgelassen wird.
 - **Segelflugphysik.** Der Flügel wird in Streifen berechnet, jeder mit seiner eigenen Anströmgeschwindigkeit
   und seinem eigenen Anstellwinkel: Daraus ergeben sich von selbst das negative Wendemoment, der
   Strömungsabriss, der an einem Teil des Flügels beginnt, und das Schweben im Bodeneffekt. Die Flugleistungen
-  wurden mit dem Flughandbuch und dem EASA-Kennblatt der ASK 21 abgeglichen: Gleitzahl 34 bei etwa 90 km/h,
-  Überziehgeschwindigkeit je nach Gewicht zwischen 65 und 74 km/h und ein geringstes Sinken von 0,65 m/s.
+  wurden mit den Flughandbüchern, den Kennblättern und, bei der ASW 20, mit den für jede Klappenstellung
+  gemessenen Polaren abgeglichen: Die ASK 21 gleitet 34:1 bei etwa 90 km/h, die ASW 20 42:1 bei etwa 100.
+  Im Regen wird der Flügel nass und gleitet schlechter, und an heißen Nachmittagen sammelt die
+  Profilnase Mücken.
 - **Winde oder F-Schlepp.** Du wählst im Menü. Die Winde am anderen Ende der Piste holt das Seil ein und
   zieht dich hoch wie einen Drachen: Mit 1000 m Seil klinkst du in etwa 400 m aus, wie bei den Versuchen der
   RWTH Aachen. Das Schleppflugzeug, eine Robin DR400, bringt dich auf die gewünschte Höhe und wackelt mit
@@ -42,7 +48,11 @@ gegenseitig auf den Flugplätzen.
   trockenen Feldern, keine über Wasser und keine nachts. Sie driften mit dem Wind, und die Basis der Cumuli
   ergibt sich aus dem Taupunkt. Mit 17 m Spannweite hebt sich am Rand eines Bartes ein Flügel stärker als
   der andere: Das Segelflugzeug zeigt dir, auf welcher Seite er liegt. Das **akustische Variometer** piept
-  im Steigen, umso höher, je stärker es steigt, damit du beim Kreisen nach draußen schauen kannst.
+  im Steigen, umso höher, je stärker es steigt, damit du beim Kreisen nach draußen schauen kannst. Auch Vögel nutzen die
+  Thermik: Wo sie kreisen, steigt die Luft.
+- **Thermik in Sicht, wenn du willst.** Im Menü wählst du, wie viel Hilfe du bekommst: **Flugschüler**
+  zeichnet die Luft, mit einer farbigen Helix in jedem Bart und den Hängen, die der Wind hebt;
+  **Hinweise** markiert nur den Bart, den dir ein Fluglehrer zeigen würde; **Normal**, wie in echt.
 - **Segelflugschule.** Im Menü hat der Reiter „Schule“ neun Übungen aus der Segelflugausbildung
   (SPL-Lizenz), in ihrer Reihenfolge: Geradeausflug mit dem Faden in der Mitte, koordinierte Kurven,
   Überziehen, Windenstart, F-Schlepp, Seilriss, Platzrunde und Landung, Ziellandung mit Bremsklappen und
@@ -71,8 +81,11 @@ gegenseitig auf den Flugplätzen.
 - **Abstürze mit ihrem Warum.** Überschreitest du die Höchstgeschwindigkeit, geraten die Flügel ins
   Flattern und brechen; ziehst du bei hoher Fahrt ruckartig, versagt der Flügel; berührt eine Flügelspitze
   den Boden, macht das Segelflugzeug einen Ringelpiez. Der Bericht sagt dir, was passiert ist.
+- **Piloten an Bord**: mehrere, Männer und Frauen, mit Mütze, Kappe oder Helm nach echten Vorbildern und
+  mit Händen und Füßen an Knüppel und Pedalen: Was du bewegst, bewegen sie. Mit Passagier sieht man beide.
 - **Tastatur, Maus, Gamepad oder Joystick/HOTAS**, alles einstellbar unter *Menü › Steuerung*. Mit der
-  Tastatur hält die Flughilfe den Faden in der Mitte und beruhigt das Nicken; sie lässt sich abschalten.
+  Tastatur hält die Flughilfe den Faden in der Mitte und beruhigt das Nicken; sie lässt sich abschalten. Oben zeigt die ASW 20 für jedes System
+  (Klappen, Ballast und Fahrwerk) einen Knopf, gelb, wenn es aktiv ist.
 
 <table>
   <tr>
@@ -105,14 +118,17 @@ gegenseitig auf den Flugplätzen.
 
 <table>
   <tr>
+    <td width="50%"><img src="docs/img/asw20.jpg" alt="Schleicher ASW 20" /></td>
     <td width="50%"><img src="docs/img/ask21.jpg" alt="Schleicher ASK 21" /></td>
-    <td width="50%"></td>
   </tr>
   <tr>
+    <td><b>Schleicher ASW 20 (1977)</b> · der 15-m-Wettbewerbs-Einsitzer von Alexander Schleicher:
+    Wölbklappen (von −9° für den Schnellflug bis +55° für die Landung), einziehbares Fahrwerk,
+    Wasserballast in den Flächen (bis zu 105 l, 454 kg Höchstgewicht) und Gleitzahl 42. Für den Moment, in
+    dem du den Schulungssegler schon fliegen kannst.</td>
     <td><b>Schleicher ASK 21 (1979)</b> · der doppelsitzige Schulungssegler mit Tandemsitzen von Alexander
     Schleicher, in den Vereinen weit verbreitet: 17 m Spannweite, T-Leitwerk, Gleitzahl 34, Bremsklappen auf
-    der Flügeloberseite und festes Hauptrad. Wird allein oder mit Passagier geflogen (600 kg Höchstgewicht).</td>
-    <td></td>
+    der Flügeloberseite und festes Hauptrad. Wird allein oder mit Passagier geflogen (600 kg Höchstgewicht). Mit ihm fängt man an.</td>
   </tr>
 </table>
 
@@ -122,7 +138,7 @@ vorerst fliegt sie das Spiel, nicht du.
 ## Installation
 
 Noch gibt es keine Version zum Herunterladen. Sobald es eine gibt, findest du hier den Installer für
-Windows und Linux, wie den von [Autogiro](https://github.com/Marius-Romanus/autogiro/blob/main/README.de.md#installation),
+Windows, Mac und Linux, wie den von [Autogiro](https://github.com/Marius-Romanus/autogiro/blob/main/README.de.md#installation),
 und das Spiel aktualisiert sich selbst.
 
 ## Dein erster Flug
@@ -172,6 +188,9 @@ Schritt-für-Schritt-Leitfaden auf dem Bildschirm, auch für den F-Schlepp.
 | `F` / `R` (halten) | Bremsklappen aus- / einfahren (am Ende ihres Wegs Radbremse) |
 | `N` | Am Start das Windenseil oder Schleppseil einklinken; in der Luft ausklinken |
 | `Z` `H` | Trimmung (Nase runter / hoch) |
+| `U` / `J` | ASW 20: Klappenhebel vor / zurück |
+| `B` | ASW 20: Ballastventil öffnen oder schließen |
+| `T` | ASW 20: Fahrwerk aus- / einfahren |
 | `G` | Flugleitfaden (Winde oder F-Schlepp, Flug und Landung) |
 | `C` / `V` | Kamera wechseln / nach hinten schauen |
 | Maus (ziehen, Mausrad) | Umsehen, Zoom |
@@ -184,7 +203,8 @@ Schritt-für-Schritt-Leitfaden auf dem Bildschirm, auch für den F-Schlepp.
 
 **Jede Taste und jeder Controller-Knopf lässt sich unter *Menü › Steuerung* ändern.** Mit einem Gamepad
 oder HOTAS steuert der Gashebel die Bremsklappen (hinten = ausgefahren), wenn du ihnen keine eigene Achse
-gibst.
+gibst. Wenn das Mausrad als Gas dient, fährt es im Segelflugzeug die Bremsklappen aus (zu dir hin) und
+ein (nach vorn).
 
 ## Mit Freunden fliegen
 
@@ -218,7 +238,8 @@ wenn es dir gefällt, [spendier mir einen Kaffee auf Ko-fi](https://ko-fi.com/ma
   Dachformen außerhalb Spaniens über [Overture Maps](https://overturemaps.org); Brückentypen aus
   [Wikidata](https://www.wikidata.org) (CC0).
 - Weltkarte: Flugplätze von [OurAirports](https://ourairports.com/data/) (gemeinfrei), Pisten und
-  Ortssuche © OpenStreetMap-Mitwirkende (OpenFreeMap und [Nominatim](https://nominatim.openstreetmap.org)).
+  Ortssuche © OpenStreetMap-Mitwirkende (OpenFreeMap und [Nominatim](https://nominatim.openstreetmap.org))
+  und [GeoNames](https://www.geonames.org) (CC BY 4.0).
 - Aktuelles Wetter: Wetterdaten von [Open-Meteo.com](https://open-meteo.com/)
   ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 - [3d-tiles-renderer](https://github.com/NASA-AMMOS/3DTilesRendererJS) (NASA-AMMOS),
@@ -230,6 +251,9 @@ wenn es dir gefällt, [spendier mir einen Kaffee auf Ko-fi](https://ko-fi.com/ma
 - Schleicher ASK 21: Flug- und Wartungshandbuch, EASA-Kennblatt (A.221), Technische Mitteilung 4b von
   Schleicher, Polare von [XCSoar](https://xcsoar.org) sowie Fotos und Dreiseitenansichten von
   [Wikimedia Commons](https://commons.wikimedia.org). Landenote nach dem Fluglehrerhandbuch der BGA.
+- Schleicher ASW 20: Kennblatt der LBA (314), Flug- und Wartungshandbuch und der Flugversuch von
+  R. H. Johnson (*Soaring*, Mai 1978), mit seinen Polaren für jede Klappenstellung und dem Einfluss der
+  Mücken (*Technical Soaring*, 1977).
 - Winde: Seilkraftgesetz und Ausklinkhöhen aus der Dissertation von C. Santel (RWTH Aachen, 2008).
 - Thermik: Modell von M. J. Allen (NASA Dryden, AIAA 2006-1510), mit den Messungen von Lenschow und Stephens (1980).
 - Robin DR400: Fotos und Dreiseitenansichten von Wikimedia Commons.

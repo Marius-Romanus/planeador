@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>Em desenvolvimento.</b> Ainda não há versão para descarregar: vai ser grátis, para Windows e Linux, e
+  <b>Em desenvolvimento.</b> Ainda não há versão para descarregar: vai ser grátis, para Windows, Mac e Linux, e
   vai atualizar-se sozinho, como o <a href="https://github.com/Marius-Romanus/autogiro">Autogiro</a>.
 </p>
 
@@ -27,10 +27,15 @@ altura e volta ao campo sem motor, a controlar a rampa com os travões aerodinâ
 que o [Autogiro](https://github.com/Marius-Romanus/autogiro): partilha com ele o planeta em 3D, o tempo, o
 trânsito e o multijogador, e os dois jogos veem-se um ao outro nos aeródromos.
 
+- **Dois planadores da Schleicher.** O **ASK 21**, o biplace de instrução dos clubes, e o **ASW 20**, o
+  monolugar de competição de 15 m: **flaps** de curvatura com a sua alavanca, **trem que se recolhe** e
+  **lastro de água** nas asas, que corre mais entre térmicas e se larga em voo com o seu rasto branco.
 - **Física de planador.** A asa é calculada por faixas, cada uma com a sua velocidade e o seu ângulo de
   ataque: daí saem sozinhas a guinada adversa, a perda que começa num troço da asa e a flutuação perto do
-  chão. As prestações foram confrontadas com o manual de voo e a ficha de dados da EASA do ASK 21: planeio
-  de 34:1 a cerca de 90 km/h, perda entre 65 e 74 km/h conforme o peso e uma descida mínima de 0,65 m/s.
+  chão. As prestações foram confrontadas com os manuais de voo, as fichas de dados e, no ASW 20, com as
+  polares medidas para cada flap: o ASK 21 planeia 34 m por metro a cerca de 90 km/h e o ASW 20, 42 a
+  cerca de 100. Com chuva a asa molha-se e planeia pior, e nas tardes de calor o bordo de ataque vai
+  apanhando mosquitos.
 - **Guincho ou reboque.** Escolhes no menu. O guincho, no outro extremo da pista, recolhe o cabo e sobe-te
   como um papagaio de papel: com 1000 m de cabo largas a cerca de 400 m, como nos ensaios da RWTH de
   Aachen. O avião rebocador, um Robin DR400, leva-te à altura que pedires e balança as asas para largares.
@@ -39,7 +44,10 @@ trânsito e o multijogador, e os dois jogos veem-se um ao outro nos aeródromos.
   secos, nenhuma sobre a água nem de noite. Derivam com o vento e a base dos cúmulos sai do ponto de
   orvalho. Com 17 m de envergadura, no bordo de uma térmica uma asa sobe mais do que a outra: o planador
   diz-te de que lado ela está. O **variómetro sonoro** apita a subir, mais agudo quanto mais sobe, para
-  enrolares a olhar lá para fora.
+  enrolares a olhar lá para fora. As aves também aproveitam as térmicas: onde elas enrolam, o ar sobe.
+- **Térmicas à vista, se quiseres.** No menu escolhes quanta ajuda: **Aprendiz** desenha o ar, com uma
+  hélice de cor em cada térmica e as encostas que sobem com o vento; **Pistas** só marca a térmica que um
+  instrutor te indicaria; **Normal**, como a sério.
 - **Escola de voo à vela.** No menu, o separador «Escola» tem nove exercícios do curso de piloto de
   planador (licença SPL), pela sua ordem: voo a direito com o fio ao meio, voltas coordenadas, perda,
   lançamento por guincho, reboque, rotura do cabo, circuito e aterragem, aterragem de precisão com
@@ -67,8 +75,11 @@ trânsito e o multijogador, e os dois jogos veem-se um ao outro nos aeródromos.
 - **Acidentes com o seu porquê.** Se passares da velocidade máxima, as asas entram em flutter e partem-se;
   se puxares de repente a muita velocidade, a asa cede; se uma ponta tocar no chão, o planador faz um
   cavalo de pau. O relatório diz-te o que aconteceu.
+- **Pilotos a bordo**: vários, homens e mulheres, com gorro, boné ou capacete copiados dos verdadeiros, e
+  com as mãos e os pés no manche e nos pedais: o que tu mexes, mexem eles. Com passageiro, vêem-se os dois.
 - **Teclado, rato, comando ou joystick/HOTAS**, tudo configurável em *Menu › Comandos*. Com o teclado, a
-  ajuda à pilotagem mantém o fio de guinada ao meio e acalma a arfagem; pode desligar-se.
+  ajuda à pilotagem mantém o fio de guinada ao meio e acalma a arfagem; pode desligar-se. Em cima, o ASW 20
+  mostra um botão por cada sistema (flaps, lastro e trem), amarelo quando está ativo.
 
 <table>
   <tr>
@@ -101,14 +112,17 @@ trânsito e o multijogador, e os dois jogos veem-se um ao outro nos aeródromos.
 
 <table>
   <tr>
+    <td width="50%"><img src="docs/img/asw20.jpg" alt="Schleicher ASW 20" /></td>
     <td width="50%"><img src="docs/img/ask21.jpg" alt="Schleicher ASK 21" /></td>
-    <td width="50%"></td>
   </tr>
   <tr>
+    <td><b>Schleicher ASW 20 (1977)</b> · o monolugar de competição de 15 m da Alexander Schleicher: flaps
+    de curvatura (de −9° para correr a +55° para a aterragem), trem que se recolhe, lastro de água nas
+    asas (até 105 l, 454 kg de peso máximo) e planeio de 42:1. Para quando já sabes voar o de instrução.</td>
     <td><b>Schleicher ASK 21 (1979)</b> · o biplace de instrução em tandem da Alexander Schleicher, muito
     comum nos clubes: 17 m de envergadura, cauda em T, planeio de 34:1, travões aerodinâmicos no extradorso
-    e roda principal fixa. Voa-se sozinho ou com passageiro (600 kg de peso máximo).</td>
-    <td></td>
+    e roda principal fixa. Voa-se sozinho ou com passageiro (600 kg de peso máximo). É com ele que
+    se começa.</td>
   </tr>
 </table>
 
@@ -117,7 +131,7 @@ o pilota é o jogo, não tu.
 
 ## Instalar
 
-Ainda não há versão para descarregar. Quando houver, o instalador para Windows e Linux vai estar aqui, como
+Ainda não há versão para descarregar. Quando houver, o instalador para Windows, Mac e Linux vai estar aqui, como
 o do [Autogiro](https://github.com/Marius-Romanus/autogiro/blob/main/README.pt.md#instalar), e o jogo vai
 atualizar-se sozinho.
 
@@ -166,6 +180,9 @@ principal com o nariz ligeiramente alto. Com `G` tens o guia passo a passo no ec
 | `F` / `R` (manter) | Abrir / fechar os travões aerodinâmicos (no fim do curso, travão da roda) |
 | `N` | Engatar o cabo do guincho ou de reboque na partida; largá-lo no ar |
 | `Y` `H` | Compensador (nariz em baixo / em cima) |
+| `U` / `J` | ASW 20: alavanca dos flaps à frente / atrás |
+| `B` | ASW 20: abrir ou fechar a torneira do lastro de água |
+| `T` | ASW 20: trem em baixo / em cima |
 | `G` | Guia de pilotagem (guincho ou reboque, voo e aterragem) |
 | `C` / `V` | Mudar de câmara / olhar para trás |
 | Rato (arrastar, roda) | Olhar à volta, zoom |
@@ -178,7 +195,8 @@ principal com o nariz ligeiramente alto. Com `G` tens o guia passo a passo no ec
 
 **Todas as teclas e botões dos controladores se podem mudar em *Menu › Comandos*.** Com um comando ou um
 HOTAS, a alavanca do acelerador controla os travões aerodinâmicos (atrás, fora) se não lhes deres um eixo
-próprio.
+próprio. Se a roda do rato fizer de acelerador, num planador abre os travões aerodinâmicos (para ti) e
+fecha-os (para a frente).
 
 ## Voar com amigos
 
@@ -211,7 +229,8 @@ se gostas, [paga-me um café no Ko-fi](https://ko-fi.com/mario_creativecode) ☕
   Formas dos telhados fora de Espanha através do [Overture Maps](https://overturemaps.org); tipo das
   pontes do [Wikidata](https://www.wikidata.org) (CC0).
 - Mapa-múndi: aeródromos do [OurAirports](https://ourairports.com/data/) (domínio público), pistas e
-  pesquisa de locais © contribuidores do OpenStreetMap (OpenFreeMap e [Nominatim](https://nominatim.openstreetmap.org)).
+  pesquisa de locais © contribuidores do OpenStreetMap (OpenFreeMap e [Nominatim](https://nominatim.openstreetmap.org))
+  e [GeoNames](https://www.geonames.org) (CC BY 4.0).
 - Tempo real: dados meteorológicos de [Open-Meteo.com](https://open-meteo.com/)
   ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 - [3d-tiles-renderer](https://github.com/NASA-AMMOS/3DTilesRendererJS) (NASA-AMMOS),
@@ -224,6 +243,9 @@ se gostas, [paga-me um café no Ko-fi](https://ko-fi.com/mario_creativecode) ☕
   Técnica 4b da Schleicher, polar do [XCSoar](https://xcsoar.org) e fotos e três vistas da
   [Wikimedia Commons](https://commons.wikimedia.org). Nota da aterragem segundo o manual do instrutor da
   BGA.
+- Schleicher ASW 20: ficha de dados de tipo da LBA (314), manual de voo e de manutenção e o ensaio em voo
+  de R. H. Johnson (*Soaring*, maio de 1978), com as suas polares para cada flap e o efeito dos mosquitos
+  (*Technical Soaring*, 1977).
 - Guincho: lei de tensão e alturas de largada da tese de C. Santel (RWTH Aachen, 2008).
 - Térmicas: modelo de M. J. Allen (NASA Dryden, AIAA 2006-1510), com as medições de Lenschow e Stephens (1980).
 - Robin DR400: fotos e três vistas da Wikimedia Commons.

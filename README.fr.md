@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>En développement.</b> Il n'y a pas encore de version à télécharger : il sera gratuit, pour Windows et
+  <b>En développement.</b> Il n'y a pas encore de version à télécharger : il sera gratuit, pour Windows, Mac et
   Linux, et se mettra à jour tout seul, comme <a href="https://github.com/Marius-Romanus/autogiro">Autogiro</a>.
 </p>
 
@@ -28,11 +28,15 @@ est de la même famille qu'[Autogiro](https://github.com/Marius-Romanus/autogiro
 planète en 3D, la météo, le trafic et le multijoueur, et les deux jeux se voient l'un l'autre sur les
 aérodromes.
 
+- **Deux planeurs Schleicher.** L'**ASK 21**, le biplace école des clubs, et l'**ASW 20**, le monoplace de
+  compétition de 15 m : **volets** de courbure avec leur manette, **train rentrant** et **ballast d'eau**
+  dans les ailes, qui va plus vite entre les thermiques et se largue en vol avec son sillage blanc.
 - **Une physique de planeur.** L'aile est calculée par tranches, chacune avec sa vitesse et son angle
   d'incidence : le lacet inverse, le décrochage qui commence sur une partie de l'aile et le flottement
-  près du sol en découlent tout seuls. Les performances ont été vérifiées avec le manuel de vol et la
-  fiche de données de l'EASA de l'ASK 21 : finesse 34 à environ 90 km/h, décrochage entre 65 et 74 km/h
-  selon la masse et une vitesse de chute minimale de 0,65 m/s.
+  près du sol en découlent tout seuls. Les performances ont été vérifiées avec les manuels de vol, les
+  fiches de données et, pour l'ASW 20, avec les polaires mesurées pour chaque position des volets :
+  l'ASK 21 plane à 34 pour 1 à environ 90 km/h et l'ASW 20 à 42 à environ 100. Sous la pluie l'aile se
+  mouille et plane moins bien, et les après-midi chauds le bord d'attaque se couvre de moustiques.
 - **Treuil ou remorquage.** Vous choisissez dans le menu. Le treuil, à l'autre bout de la piste, enroule
   le câble et vous fait monter comme un cerf-volant : avec 1000 m de câble, vous larguez vers 400 m, comme
   lors des essais de la RWTH d'Aix-la-Chapelle. Le remorqueur, un Robin DR400, vous emmène à la hauteur
@@ -42,7 +46,11 @@ aérodromes.
   au-dessus des champs secs, aucune au-dessus de l'eau ni la nuit. Elles dérivent avec le vent, et la base
   des cumulus découle du point de rosée. Avec 17 m d'envergure, au bord d'un thermique une aile monte plus
   que l'autre : le planeur vous dit de quel côté il se trouve. Le **variomètre sonore** bipe à la montée,
-  plus aigu à mesure que ça monte, pour spiraler en regardant dehors.
+  plus aigu à mesure que ça monte, pour spiraler en regardant dehors. Les oiseaux profitent aussi des
+  thermiques : là où ils spiralent, l'air monte.
+- **Des thermiques à vue, si vous voulez.** Dans le menu, vous choisissez l'aide : **Élève** dessine l'air,
+  avec une hélice de couleur dans chaque thermique et les pentes que le vent fait monter ; **Indices**
+  marque seulement le thermique qu'un instructeur vous montrerait ; **Normal**, comme en vrai.
 - **École de vol à voile.** Dans le menu, l'onglet « École » propose neuf exercices de la formation de
   pilote de planeur (licence SPL), dans l'ordre : vol rectiligne avec le fil au milieu, virages
   coordonnés, décrochage, lancement au treuil, remorqué, rupture de câble, tour de piste et atterrissage,
@@ -72,9 +80,13 @@ aérodromes.
 - **Des accidents qui ont leur raison.** Si vous dépassez la vitesse maximale, les ailes entrent en
   flottement et cassent ; si vous faites une ressource brutale à grande vitesse, l'aile cède ; si un saumon
   touche le sol, le planeur fait un cheval de bois. Le rapport vous dit ce qui s'est passé.
+- **Des pilotes à bord** : plusieurs, hommes et femmes, avec bonnet, casquette ou casque copiés sur les
+  vrais, et avec les mains et les pieds sur le manche et le palonnier : ce que vous bougez, ils le
+  bougent. Avec un passager, on voit les deux.
 - **Clavier, souris, manette ou joystick/HOTAS**, tout est configurable dans *Menu › Commandes*. Au
   clavier, l'assistance au pilotage garde le fil de laine au milieu et calme le tangage ; on peut la
-  désactiver.
+  désactiver. En haut, l'ASW 20 affiche un bouton par système (volets, ballast et train), jaune quand il
+  est actif.
 
 <table>
   <tr>
@@ -107,14 +119,18 @@ aérodromes.
 
 <table>
   <tr>
+    <td width="50%"><img src="docs/img/asw20.jpg" alt="Schleicher ASW 20" /></td>
     <td width="50%"><img src="docs/img/ask21.jpg" alt="Schleicher ASK 21" /></td>
-    <td width="50%"></td>
   </tr>
   <tr>
+    <td><b>Schleicher ASW 20 (1977)</b> · le monoplace de compétition de 15 m d'Alexander Schleicher :
+    volets de courbure (de −9° pour la vitesse à +55° pour l'atterrissage), train rentrant, ballast d'eau
+    dans les ailes (jusqu'à 105 l, 454 kg de masse maximale) et finesse 42. Pour quand vous savez déjà
+    voler celui de l'école.</td>
     <td><b>Schleicher ASK 21 (1979)</b> · le biplace école en tandem d'Alexander Schleicher, très répandu
     dans les clubs : 17 m d'envergure, empennage en T, finesse 34, aérofreins à l'extrados et roue
-    principale fixe. Il se vole seul ou avec un passager (600 kg de masse maximale).</td>
-    <td></td>
+    principale fixe. Il se vole seul ou avec un passager (600 kg de masse maximale). C'est celui
+    avec lequel on commence.</td>
   </tr>
 </table>
 
@@ -123,7 +139,7 @@ c'est le jeu qui le pilote, pas vous.
 
 ## Installation
 
-Il n'y a pas encore de version à télécharger. Quand il y en aura une, l'installateur pour Windows et Linux
+Il n'y a pas encore de version à télécharger. Quand il y en aura une, l'installateur pour Windows, Mac et Linux
 sera ici, comme celui d'[Autogiro](https://github.com/Marius-Romanus/autogiro/blob/main/README.fr.md#installation),
 et le jeu se mettra à jour tout seul.
 
@@ -175,6 +191,9 @@ remorqué aussi.
 | `F` / `R` (maintenir) | Sortir / rentrer les aérofreins (en fin de course, frein de roue) |
 | `N` | Accrocher le câble ou la corde au départ ; le larguer en vol |
 | `Y` `H` | Trim (à piquer / à cabrer) |
+| `U` / `J` | ASW 20 : manette des volets en avant / en arrière |
+| `B` | ASW 20 : ouvrir ou fermer le robinet du ballast d'eau |
+| `T` | ASW 20 : train sorti / rentré |
 | `G` | Guide de pilotage (treuil ou remorqué, vol et atterrissage) |
 | `C` / `V` | Changer de caméra / regarder derrière |
 | Souris (glisser, molette) | Regarder autour, zoomer |
@@ -187,7 +206,8 @@ remorqué aussi.
 
 **Toutes les touches et tous les boutons de la manette se changent dans *Menu › Commandes*.** Avec une
 manette ou un HOTAS, la manette des gaz commande les aérofreins (en arrière, sortis) si vous ne leur donnez
-pas un axe à eux.
+pas un axe à eux. Si la molette de la souris fait office de gaz, sur un planeur elle sort les aérofreins
+(vers vous) et les rentre (vers l'avant).
 
 ## Voler entre amis
 
@@ -221,7 +241,8 @@ si le jeu vous plaît, [offrez-moi un café sur Ko-fi](https://ko-fi.com/mario_c
   Formes de toits hors d'Espagne via [Overture Maps](https://overturemaps.org) ; type des ponts de
   [Wikidata](https://www.wikidata.org) (CC0).
 - Carte du monde : aérodromes d'[OurAirports](https://ourairports.com/data/) (domaine public), pistes et
-  recherche de lieux © contributeurs d'OpenStreetMap (OpenFreeMap et [Nominatim](https://nominatim.openstreetmap.org)).
+  recherche de lieux © contributeurs d'OpenStreetMap (OpenFreeMap et [Nominatim](https://nominatim.openstreetmap.org))
+  et [GeoNames](https://www.geonames.org) (CC BY 4.0).
 - Météo réelle : données météo d'[Open-Meteo.com](https://open-meteo.com/)
   ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 - [3d-tiles-renderer](https://github.com/NASA-AMMOS/3DTilesRendererJS) (NASA-AMMOS),
@@ -234,6 +255,9 @@ si le jeu vous plaît, [offrez-moi un café sur Ko-fi](https://ko-fi.com/mario_c
   (A.221), Note technique 4b de Schleicher, polaire de [XCSoar](https://xcsoar.org) et photos et plans
   trois vues de [Wikimedia Commons](https://commons.wikimedia.org). Note de l'atterrissage d'après le
   manuel de l'instructeur de la BGA.
+- Schleicher ASW 20 : fiche de données du certificat de type de la LBA (314), manuel de vol et d'entretien
+  et essai en vol de R. H. Johnson (*Soaring*, mai 1978), avec ses polaires pour chaque position des volets
+  et l'effet des moustiques (*Technical Soaring*, 1977).
 - Treuil : loi de tension et hauteurs de largage tirées de la thèse de C. Santel (RWTH Aachen, 2008).
 - Thermiques : modèle de M. J. Allen (NASA Dryden, AIAA 2006-1510), avec les mesures de Lenschow et Stephens (1980).
 - Robin DR400 : photos et plans trois vues de Wikimedia Commons.

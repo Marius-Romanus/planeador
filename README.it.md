@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>In sviluppo.</b> Non c'è ancora una versione da scaricare: sarà gratis, per Windows e Linux, e si
+  <b>In sviluppo.</b> Non c'è ancora una versione da scaricare: sarà gratis, per Windows, Mac e Linux, e si
   aggiornerà da sola, come <a href="https://github.com/Marius-Romanus/autogiro">Autogiro</a>.
 </p>
 
@@ -27,11 +27,16 @@ torna al campo senza motore, regolando il sentiero con i diruttori. È della ste
 [Autogiro](https://github.com/Marius-Romanus/autogiro): condivide con lui il pianeta in 3D, il meteo, il
 traffico e il multigiocatore, e i due giochi si vedono a vicenda negli aerodromi.
 
+- **Due alianti Schleicher.** L'**ASK 21**, il biposto scuola dei club, e l'**ASW 20**, il monoposto da
+  competizione di 15 m: **flap** di curvatura con la loro leva, **carrello retrattile** e **zavorra
+  d'acqua** nelle ali, che corre di più tra una termica e l'altra e si scarica in volo con la sua scia
+  bianca.
 - **Fisica da aliante.** L'ala è calcolata a strisce, ognuna con la sua velocità e il suo angolo di
   attacco: da lì escono da sole l'imbardata inversa, lo stallo che comincia da un tratto dell'ala e il
-  galleggiamento vicino al suolo. Le prestazioni sono state confrontate con il manuale di volo e la scheda
-  dati EASA dell'ASK 21: efficienza 34 a circa 90 km/h, stallo tra 65 e 74 km/h a seconda del peso e una
-  velocità di discesa minima di 0,65 m/s.
+  galleggiamento vicino al suolo. Le prestazioni sono state confrontate con i manuali di volo, le schede dati
+  e, per l'ASW 20, con le polari misurate per ogni flap: l'ASK 21 plana 34 metri per metro a circa
+  90 km/h e l'ASW 20 42 a circa 100. Sotto la pioggia l'ala si bagna e plana peggio, e nei pomeriggi caldi
+  il bordo d'attacco si riempie di zanzare.
 - **Verricello o traino.** Lo scegli nel menu. Il verricello, all'altra estremità della pista, recupera il
   cavo e ti fa salire come un aquilone: con 1000 m di cavo sganci a circa 400 m, come nelle prove della
   RWTH di Aquisgrana. Il trainatore, un Robin DR400, ti porta alla quota che chiedi e dondola le ali perché
@@ -40,7 +45,10 @@ traffico e il multigiocatore, e i due giochi si vedono a vicenda negli aerodromi
   asciutti, nessuna sopra l'acqua né di notte. Derivano con il vento e la base dei cumuli dipende dal punto
   di rugiada. Con 17 m di apertura alare, sul bordo di una termica un'ala sale più dell'altra: l'aliante ti
   dice da che parte si trova. Il **variometro acustico** suona in salita, più acuto quanto più sale, per
-  spiralare guardando fuori.
+  spiralare guardando fuori. Anche gli uccelli sfruttano le termiche: dove spiralano loro, l'aria sale.
+- **Termiche in vista, se vuoi.** Nel menu scegli quanto aiuto: **Allievo** disegna l'aria, con
+  un'elica colorata in ogni termica e i pendii che salgono con il vento; **Indizi** segna solo la termica
+  che ti indicherebbe un istruttore; **Normale**, come nella realtà.
 - **Scuola di volo a vela.** Nel menu, la scheda «Scuola» ha nove esercizi del corso di pilota di aliante
   (licenza SPL), nel loro ordine: volo rettilineo con il filo al centro, virate coordinate, stallo, lancio
   al verricello, traino, rottura del cavo, circuito e atterraggio, atterraggio di precisione con i
@@ -69,9 +77,13 @@ traffico e il multigiocatore, e i due giochi si vedono a vicenda negli aerodromi
 - **Incidenti con il loro perché.** Se superi la velocità massima, le ali vanno in flutter e si rompono; se
   richiami di colpo a velocità elevata, l'ala cede; se un'estremità tocca il suolo, l'aliante fa un
   testacoda. Il rapporto ti dice cos'è successo.
+- **Piloti a bordo**: diversi, uomini e donne, con berretto, cappellino o casco copiati da quelli veri, e
+  con le mani e i piedi sulla cloche e sui pedali: quello che muovi tu, lo muovono loro. Con un
+  passeggero, si vedono tutti e due.
 - **Tastiera, mouse, controller o joystick/HOTAS**, tutto configurabile in *Menu › Comandi*. Con la
   tastiera, l'aiuto al pilotaggio tiene il filo di lana al centro e calma il beccheggio; si può
-  disattivare.
+  disattivare. In alto, l'ASW 20 mostra un pulsante per ogni sistema (flap, zavorra e carrello), giallo
+  quando è attivo.
 
 <table>
   <tr>
@@ -104,14 +116,18 @@ traffico e il multigiocatore, e i due giochi si vedono a vicenda negli aerodromi
 
 <table>
   <tr>
+    <td width="50%"><img src="docs/img/asw20.jpg" alt="Schleicher ASW 20" /></td>
     <td width="50%"><img src="docs/img/ask21.jpg" alt="Schleicher ASK 21" /></td>
-    <td width="50%"></td>
   </tr>
   <tr>
+    <td><b>Schleicher ASW 20 (1977)</b> · il monoposto da competizione di 15 m di Alexander Schleicher:
+    flap di curvatura (da −9° per correre a +55° per l'atterraggio), carrello retrattile, zavorra d'acqua
+    nelle ali (fino a 105 l, 454 kg di peso massimo) ed efficienza 42. Per quando sai già volare quello
+    scuola.</td>
     <td><b>Schleicher ASK 21 (1979)</b> · il biposto scuola in tandem di Alexander Schleicher, molto diffuso
     nei club: 17 m di apertura alare, coda a T, efficienza 34, diruttori sul dorso dell'ala e ruota
-    principale fissa. Si vola da soli o con un passeggero (600 kg di peso massimo).</td>
-    <td></td>
+    principale fissa. Si vola da soli o con un passeggero (600 kg di peso massimo). È quello con cui
+    si comincia.</td>
   </tr>
 </table>
 
@@ -120,7 +136,7 @@ pilota il gioco, non tu.
 
 ## Installazione
 
-Non c'è ancora una versione da scaricare. Quando ci sarà, qui troverai l'installer per Windows e Linux,
+Non c'è ancora una versione da scaricare. Quando ci sarà, qui troverai l'installer per Windows, Mac e Linux,
 come quello di [Autogiro](https://github.com/Marius-Romanus/autogiro/blob/main/README.it.md#installazione),
 e il gioco si aggiornerà da solo.
 
@@ -171,6 +187,9 @@ per il traino.
 | `F` / `R` (tieni premuto) | Aprire / chiudere i diruttori (a fine corsa, freno della ruota) |
 | `N` | Agganciare il cavo o la fune alla partenza; sganciarlo in volo |
 | `Y` `H` | Trim (picchiare / cabrare) |
+| `U` / `J` | ASW 20: leva dei flap avanti / indietro |
+| `B` | ASW 20: aprire o chiudere il rubinetto della zavorra d'acqua |
+| `T` | ASW 20: carrello giù / su |
 | `G` | Guida al pilotaggio (verricello o traino, volo e atterraggio) |
 | `C` / `V` | Cambia visuale / guarda indietro |
 | Mouse (trascina, rotella) | Guardati intorno, zoom |
@@ -182,7 +201,8 @@ per il traino.
 | `F11` | Schermo intero |
 
 **Tutti i tasti e i pulsanti del controller si cambiano in *Menu › Comandi*.** Con un controller o un
-HOTAS, la manetta comanda i diruttori (indietro, fuori) se non dai loro un asse proprio.
+HOTAS, la manetta comanda i diruttori (indietro, fuori) se non dai loro un asse proprio. Se la rotella del mouse fa da manetta, in un aliante li apre (verso di
+te) e li chiude (in avanti).
 
 ## Volare con gli amici
 
@@ -215,7 +235,8 @@ se ti piace, [offrimi un caffè su Ko-fi](https://ko-fi.com/mario_creativecode) 
   Forme dei tetti fuori dalla Spagna tramite [Overture Maps](https://overturemaps.org); tipo dei ponti da
   [Wikidata](https://www.wikidata.org) (CC0).
 - Mappa del mondo: aerodromi da [OurAirports](https://ourairports.com/data/) (pubblico dominio), piste e
-  ricerca dei luoghi © contributori di OpenStreetMap (OpenFreeMap e [Nominatim](https://nominatim.openstreetmap.org)).
+  ricerca dei luoghi © contributori di OpenStreetMap (OpenFreeMap e [Nominatim](https://nominatim.openstreetmap.org))
+  e [GeoNames](https://www.geonames.org) (CC BY 4.0).
 - Meteo in tempo reale: dati meteo di [Open-Meteo.com](https://open-meteo.com/)
   ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 - [3d-tiles-renderer](https://github.com/NASA-AMMOS/3DTilesRendererJS) (NASA-AMMOS),
@@ -228,6 +249,9 @@ se ti piace, [offrimi un caffè su Ko-fi](https://ko-fi.com/mario_creativecode) 
   Nota Tecnica 4b di Schleicher, polare di [XCSoar](https://xcsoar.org) e foto e trittici da
   [Wikimedia Commons](https://commons.wikimedia.org). Voto dell'atterraggio secondo il manuale
   dell'istruttore della BGA.
+- Schleicher ASW 20: scheda dati di tipo della LBA (314), manuale di volo e di manutenzione e la prova in
+  volo di R. H. Johnson (*Soaring*, maggio 1978), con le sue polari per ogni flap e l'effetto delle
+  zanzare (*Technical Soaring*, 1977).
 - Verricello: legge di tensione e quote di sgancio dalla tesi di C. Santel (RWTH Aachen, 2008).
 - Termiche: modello di M. J. Allen (NASA Dryden, AIAA 2006-1510), con le misure di Lenschow e Stephens (1980).
 - Robin DR400: foto e trittici da Wikimedia Commons.
