@@ -97,20 +97,28 @@ gegenseitig auf den Flugplätzen.
     <td align="center"><sub>Im Schlepp der DR400, knapp über ihren Wirbeln</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/img/termica.jpg" alt="ASK 21 kreisend über der Sierra de Gredos" /></td>
-    <td width="50%"><img src="docs/img/cervino.jpg" alt="ASK 21 am Matterhorn" /></td>
+    <td width="50%"><img src="docs/img/termica.jpg" alt="ASW 20 kreisend über der Sierra de Gredos" /></td>
+    <td width="50%"><img src="docs/img/aprendiz.jpg" alt="Gezeichnete Thermik im Modus Flugschüler" /></td>
   </tr>
   <tr>
-    <td align="center"><sub>Kreisen unter den Cumuli über der Sierra de Gredos</sub></td>
-    <td align="center"><sub>In 3700 m am Matterhorn, in den Alpen</sub></td>
+    <td align="center"><sub>Die ASW 20 kreist in der Thermik über der Sierra de Gredos, Klappe 4</sub></td>
+    <td align="center"><sub>Im Modus «Flugschüler» siehst du die Luft: von Gelb bis Rot, je stärker sie steigt</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/img/instrumentos.jpg" alt="Instrumente im Schlepp" /></td>
-    <td width="50%"><img src="docs/img/menu.jpg" alt="Das Menü des Spiels" /></td>
+    <td width="50%"><img src="docs/img/cervino.jpg" alt="ASW 20 lässt über Zermatt den Wasserballast ab" /></td>
+    <td width="50%"><img src="docs/img/pilotos.jpg" alt="ASK 21 mit zwei Piloten über Ordesa" /></td>
   </tr>
   <tr>
-    <td align="center"><sub>Im Schlepp mit 115 km/h bei 2,3 m/s Steigen: Fahrtmesser, Höhenmesser, Variometer und Kurs</sub></td>
-    <td align="center"><sub>Das Menü: Winde oder F-Schlepp, Ausklinkhöhe und akustisches Variometer</sub></td>
+    <td align="center"><sub>Wasserballast ablassen über Zermatt, das Matterhorn voraus</sub></td>
+    <td align="center"><sub>Zu zweit in der ASK 21 über dem Ordesa-Tal</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/img/cabina.jpg" alt="Cockpit der ASW 20 im Kurvenflug" /></td>
+    <td width="50%"><img src="docs/img/menu.jpg" alt="Das Menü des Spiels mit den Optionen des Luftfahrzeugs" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Aus dem Cockpit der ASW 20: Hände und Füße an den Steuern; oben Klappen und Ballast</sub></td>
+    <td align="center"><sub>Das Menü: jedes Segelflugzeug mit Start, Hilfen und Ballast</sub></td>
   </tr>
 </table>
 

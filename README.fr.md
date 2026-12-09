@@ -98,20 +98,28 @@ aérodromes.
     <td align="center"><sub>En remorqué derrière le DR400, juste au-dessus de son sillage</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/img/termica.jpg" alt="ASK 21 en spirale au-dessus de la sierra de Gredos" /></td>
-    <td width="50%"><img src="docs/img/cervino.jpg" alt="ASK 21 près du Cervin" /></td>
+    <td width="50%"><img src="docs/img/termica.jpg" alt="ASW 20 en spirale au-dessus de la sierra de Gredos" /></td>
+    <td width="50%"><img src="docs/img/aprendiz.jpg" alt="Thermiques dessinés en mode Élève" /></td>
   </tr>
   <tr>
-    <td align="center"><sub>En spirale sous les cumulus au-dessus de la sierra de Gredos</sub></td>
-    <td align="center"><sub>À 3700 m près du Cervin, dans les Alpes</sub></td>
+    <td align="center"><sub>L'ASW 20 en spirale dans un thermique au-dessus de la sierra de Gredos, volets en 4</sub></td>
+    <td align="center"><sub>En mode «Élève» on voit l'air : du jaune au rouge plus ça monte</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/img/instrumentos.jpg" alt="Instruments pendant le remorquage" /></td>
-    <td width="50%"><img src="docs/img/menu.jpg" alt="Le menu du jeu" /></td>
+    <td width="50%"><img src="docs/img/cervino.jpg" alt="ASW 20 vidangeant son ballast d'eau au-dessus de Zermatt" /></td>
+    <td width="50%"><img src="docs/img/pilotos.jpg" alt="ASK 21 avec deux pilotes au-dessus d’Ordesa" /></td>
   </tr>
   <tr>
-    <td align="center"><sub>En remorqué à 115 km/h en montant à 2,3 m/s : anémomètre, altimètre, variomètre et cap</sub></td>
-    <td align="center"><sub>Le menu : treuil ou remorqué, hauteur de largage et variomètre sonore</sub></td>
+    <td align="center"><sub>Vidange du ballast d'eau au-dessus de Zermatt, le Cervin droit devant</sub></td>
+    <td align="center"><sub>Deux à bord de l'ASK 21 au-dessus de la vallée d'Ordesa</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/img/cabina.jpg" alt="Cockpit de l'ASW 20 en virage" /></td>
+    <td width="50%"><img src="docs/img/menu.jpg" alt="Le menu du jeu avec les options de l'appareil" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Depuis le cockpit de l'ASW 20 : mains et pieds sur les commandes ; en haut, volets et ballast</sub></td>
+    <td align="center"><sub>Le menu : chaque planeur avec son lancement, ses aides et son ballast</sub></td>
   </tr>
 </table>
 

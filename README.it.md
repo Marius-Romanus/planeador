@@ -95,20 +95,28 @@ traffico e il multigiocatore, e i due giochi si vedono a vicenda negli aerodromi
     <td align="center"><sub>Al traino del DR400, appena sopra la sua scia</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/img/termica.jpg" alt="ASK 21 in spirale sopra la Sierra de Gredos" /></td>
-    <td width="50%"><img src="docs/img/cervino.jpg" alt="ASK 21 accanto al Cervino" /></td>
+    <td width="50%"><img src="docs/img/termica.jpg" alt="ASW 20 in spirale sopra la Sierra de Gredos" /></td>
+    <td width="50%"><img src="docs/img/aprendiz.jpg" alt="Termiche disegnate in modalità Allievo" /></td>
   </tr>
   <tr>
-    <td align="center"><sub>In spirale sotto i cumuli sopra la Sierra de Gredos</sub></td>
-    <td align="center"><sub>A 3700 m accanto al Cervino, nelle Alpi</sub></td>
+    <td align="center"><sub>L'ASW 20 in spirale in termica sopra la Sierra de Gredos, con flap 4</sub></td>
+    <td align="center"><sub>Con «Allievo» si vede l'aria: dal giallo al rosso quanto più sale</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/img/instrumentos.jpg" alt="Strumenti durante il traino" /></td>
-    <td width="50%"><img src="docs/img/menu.jpg" alt="Il menu del gioco" /></td>
+    <td width="50%"><img src="docs/img/cervino.jpg" alt="ASW 20 che scarica la zavorra d'acqua sopra Zermatt" /></td>
+    <td width="50%"><img src="docs/img/pilotos.jpg" alt="ASK 21 con due piloti sopra Ordesa" /></td>
   </tr>
   <tr>
-    <td align="center"><sub>Al traino a 115 km/h salendo a 2,3 m/s: anemometro, altimetro, variometro e prua</sub></td>
-    <td align="center"><sub>Il menu: verricello o traino, quota di sgancio e variometro acustico</sub></td>
+    <td align="center"><sub>Scaricando la zavorra d'acqua sopra Zermatt, con il Cervino davanti</sub></td>
+    <td align="center"><sub>Due a bordo dell'ASK 21 sopra la valle di Ordesa</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/img/cabina.jpg" alt="Abitacolo dell'ASW 20 in virata" /></td>
+    <td width="50%"><img src="docs/img/menu.jpg" alt="Il menu del gioco con le opzioni dell'aereo" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Dall'abitacolo dell'ASW 20: mani e piedi sui comandi; in alto, flap e zavorra</sub></td>
+    <td align="center"><sub>Il menu: ogni aliante con il suo lancio, i suoi aiuti e la sua zavorra</sub></td>
   </tr>
 </table>
 

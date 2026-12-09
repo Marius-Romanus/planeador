@@ -91,20 +91,28 @@ trânsito e o multijogador, e os dois jogos veem-se um ao outro nos aeródromos.
     <td align="center"><sub>Rebocado pelo DR400, logo acima da sua esteira</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/img/termica.jpg" alt="ASK 21 a enrolar sobre a serra de Gredos" /></td>
-    <td width="50%"><img src="docs/img/cervino.jpg" alt="ASK 21 junto ao Matterhorn" /></td>
+    <td width="50%"><img src="docs/img/termica.jpg" alt="ASW 20 a enrolar sobre a serra de Gredos" /></td>
+    <td width="50%"><img src="docs/img/aprendiz.jpg" alt="Térmicas desenhadas no modo Aprendiz" /></td>
   </tr>
   <tr>
-    <td align="center"><sub>A enrolar por baixo dos cúmulos sobre a serra de Gredos</sub></td>
-    <td align="center"><sub>A 3700 m junto ao Matterhorn, nos Alpes</sub></td>
+    <td align="center"><sub>O ASW 20 a enrolar numa térmica sobre a serra de Gredos, com flap 4</sub></td>
+    <td align="center"><sub>Com «Aprendiz» vê-se o ar: do amarelo ao vermelho quanto mais sobe</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/img/instrumentos.jpg" alt="Instrumentos durante o reboque" /></td>
-    <td width="50%"><img src="docs/img/menu.jpg" alt="O menu do jogo" /></td>
+    <td width="50%"><img src="docs/img/cervino.jpg" alt="ASW 20 a largar o lastro de água sobre Zermatt" /></td>
+    <td width="50%"><img src="docs/img/pilotos.jpg" alt="ASK 21 com dois pilotos sobre Ordesa" /></td>
   </tr>
   <tr>
-    <td align="center"><sub>Rebocado a 115 km/h a subir a 2,3 m/s: velocímetro, altímetro, variómetro e rumo</sub></td>
-    <td align="center"><sub>O menu: guincho ou reboque, altura de largada e variómetro sonoro</sub></td>
+    <td align="center"><sub>A largar o lastro de água sobre Zermatt, com o Matterhorn à frente</sub></td>
+    <td align="center"><sub>Dois a bordo do ASK 21 sobre o vale de Ordesa</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/img/cabina.jpg" alt="Cabine do ASW 20 em volta" /></td>
+    <td width="50%"><img src="docs/img/menu.jpg" alt="O menu do jogo com as opções do aparelho" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Da cabine do ASW 20: mãos e pés nos comandos; em cima, flaps e lastro</sub></td>
+    <td align="center"><sub>O menu: cada planador com o seu lançamento, as suas ajudas e o seu lastro</sub></td>
   </tr>
 </table>
 

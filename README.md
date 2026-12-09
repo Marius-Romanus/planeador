@@ -94,20 +94,28 @@ tráfico y el multijugador, y los dos juegos se ven entre sí en los aeródromos
     <td align="center"><sub>Remolcado por la DR400, justo por encima de su estela</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/img/termica.jpg" alt="ASK 21 virando sobre la sierra de Gredos" /></td>
-    <td width="50%"><img src="docs/img/cervino.jpg" alt="ASK 21 junto al Cervino" /></td>
+    <td width="50%"><img src="docs/img/termica.jpg" alt="ASW 20 virando sobre la sierra de Gredos" /></td>
+    <td width="50%"><img src="docs/img/aprendiz.jpg" alt="Térmicas dibujadas en el modo Aprendiz" /></td>
   </tr>
   <tr>
-    <td align="center"><sub>Virando bajo los cúmulos sobre la sierra de Gredos</sub></td>
-    <td align="center"><sub>A 3700 m junto al Cervino, en los Alpes</sub></td>
+    <td align="center"><sub>El ASW 20 virando en térmica sobre la sierra de Gredos, con flap 4</sub></td>
+    <td align="center"><sub>Con «Aprendiz» se ve el aire: del amarillo al rojo cuanto más sube</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/img/instrumentos.jpg" alt="Relojes durante el remolque" /></td>
-    <td width="50%"><img src="docs/img/menu.jpg" alt="Menú del juego" /></td>
+    <td width="50%"><img src="docs/img/cervino.jpg" alt="ASW 20 soltando el lastre de agua sobre Zermatt" /></td>
+    <td width="50%"><img src="docs/img/pilotos.jpg" alt="ASK 21 con dos pilotos sobre Ordesa" /></td>
   </tr>
   <tr>
-    <td align="center"><sub>Remolcado a 115 km/h subiendo a 2,3 m/s: anemómetro, altímetro, variómetro y rumbo</sub></td>
-    <td align="center"><sub>El menú: torno o remolque, altura de suelta y variómetro acústico</sub></td>
+    <td align="center"><sub>Soltando el lastre de agua sobre Zermatt, con el Cervino delante</sub></td>
+    <td align="center"><sub>Dos a bordo del ASK 21 sobre el valle de Ordesa</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/img/cabina.jpg" alt="Cabina del ASW 20 en viraje" /></td>
+    <td width="50%"><img src="docs/img/menu.jpg" alt="Menú del juego con las opciones del aparato" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Desde la cabina del ASW 20: manos y pies en los mandos; arriba, flaps y lastre</sub></td>
+    <td align="center"><sub>El menú: cada velero con su lanzamiento, sus ayudas y su lastre</sub></td>
   </tr>
 </table>
 
@@ -357,20 +365,28 @@ and multiplayer with it, and the two games see each other at the airfields.
     <td align="center"><sub>On tow behind the DR400, just above its wake</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/img/termica.jpg" alt="ASK 21 circling over the Sierra de Gredos" /></td>
-    <td width="50%"><img src="docs/img/cervino.jpg" alt="ASK 21 by the Matterhorn" /></td>
+    <td width="50%"><img src="docs/img/termica.jpg" alt="ASW 20 circling over the Sierra de Gredos" /></td>
+    <td width="50%"><img src="docs/img/aprendiz.jpg" alt="Thermals drawn in Learner mode" /></td>
   </tr>
   <tr>
-    <td align="center"><sub>Circling under the cumulus over the Sierra de Gredos</sub></td>
-    <td align="center"><sub>At 3700 m by the Matterhorn, in the Alps</sub></td>
+    <td align="center"><sub>The ASW 20 thermalling over the Sierra de Gredos, in flap 4</sub></td>
+    <td align="center"><sub>In «Learner» mode you see the air: yellow to red the faster it rises</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/img/instrumentos.jpg" alt="Gauges on tow" /></td>
-    <td width="50%"><img src="docs/img/menu.jpg" alt="The game menu" /></td>
+    <td width="50%"><img src="docs/img/cervino.jpg" alt="ASW 20 dumping its water ballast over Zermatt" /></td>
+    <td width="50%"><img src="docs/img/pilotos.jpg" alt="ASK 21 with two pilots over Ordesa" /></td>
   </tr>
   <tr>
-    <td align="center"><sub>On tow at 115 km/h climbing at 2.3 m/s: airspeed, altimeter, variometer and heading</sub></td>
-    <td align="center"><sub>The menu: winch or aerotow, release height and audio variometer</sub></td>
+    <td align="center"><sub>Dumping the water ballast over Zermatt, with the Matterhorn ahead</sub></td>
+    <td align="center"><sub>Two on board the ASK 21 over the Ordesa valley</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/img/cabina.jpg" alt="ASW 20 cockpit in a turn" /></td>
+    <td width="50%"><img src="docs/img/menu.jpg" alt="The game menu with the aircraft options" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>From the ASW 20 cockpit: hands and feet on the controls; flaps and ballast at the top</sub></td>
+    <td align="center"><sub>The menu: each glider with its launch, its aids and its ballast</sub></td>
   </tr>
 </table>
 
