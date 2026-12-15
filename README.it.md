@@ -170,8 +170,8 @@ per il traino.
 - **Senza motore, la quota è il tuo carburante.** La velocità si tiene con la cloche: a circa 90 km/h
   arrivi più lontano (34 m per ogni metro che scendi), a circa 75 scendi il minimo. Sotto i 70 sei vicino
   allo stallo.
-- **Le termiche si cercano e si centrano.** Quando il variometro suona, spirala con 30–45° di inclinazione
-  a 80–85 km/h. L'ala che si alza da sola ti dice da che parte è il centro: vira verso di lei. Stringi la
+- **Le termiche si cercano e si centrano.** Quando il variometro suona, spirala con 30–40° di inclinazione
+  a 85–90 km/h. L'ala che si alza da sola ti dice da che parte è il centro: vira verso di lei. Stringi la
   virata dove sale di più e allargala dove sale di meno.
 - **Mani e piedi insieme.** L'alettone che si abbassa frena di più e il muso va verso l'esterno della
   virata: il **filo di lana** sulla capottina te lo dice. Pedale dalla parte verso cui punta il filo finché

@@ -164,8 +164,8 @@ principal com o nariz ligeiramente alto. Com `G` tens o guia passo a passo no ec
 - **Sem motor, a altura é o teu combustível.** A velocidade controla-se com o manche: a cerca de 90 km/h
   chegas mais longe (34 m por cada metro que desces), a cerca de 75 desces o mínimo. Abaixo de 70 estás
   perto da perda.
-- **As térmicas procuram-se e centram-se.** Quando o variómetro apitar, enrola com 30–45° de inclinação a
-  80–85 km/h. A asa que sobe sozinha diz-te de que lado está o centro: vira para ela. Aperta a volta onde
+- **As térmicas procuram-se e centram-se.** Quando o variómetro apitar, enrola com 30–40° de inclinação a
+  85–90 km/h. A asa que sobe sozinha diz-te de que lado está o centro: vira para ela. Aperta a volta onde
   mais sobe e abre-a onde menos sobe.
 - **Mãos e pés ao mesmo tempo.** O aileron que desce trava mais e o nariz foge para fora da volta: o **fio
   de guinada** da cúpula mostra-to. Pedal para o lado para onde aponta o fio até o centrares.

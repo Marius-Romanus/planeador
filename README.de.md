@@ -171,8 +171,8 @@ Schritt-für-Schritt-Leitfaden auf dem Bildschirm, auch für den F-Schlepp.
 - **Ohne Motor ist Höhe dein Treibstoff.** Die Fahrt fliegst du mit dem Knüppel: Mit etwa 90 km/h kommst
   du am weitesten (34 m für jeden Meter, den du sinkst), mit etwa 75 sinkst du am wenigsten. Unter 70 bist
   du nahe am Strömungsabriss.
-- **Thermik muss man suchen und zentrieren.** Wenn das Variometer piept, kreise mit 30–45° Schräglage bei
-  80–85 km/h. Der Flügel, der sich von selbst hebt, zeigt dir, auf welcher Seite der Kern liegt: dorthin
+- **Thermik muss man suchen und zentrieren.** Wenn das Variometer piept, kreise mit 30–40° Schräglage bei
+  85–90 km/h. Der Flügel, der sich von selbst hebt, zeigt dir, auf welcher Seite der Kern liegt: dorthin
   kurven. Zieh den Kreis dort enger, wo es am besten steigt, und öffne ihn dort, wo es am wenigsten steigt.
 - **Hände und Füße zusammen.** Das nach unten ausschlagende Querruder bremst stärker, und die Nase wandert
   aus der Kurve heraus: Der **Faden** auf der Haube zeigt es dir. Seitenruder zu der Seite, auf die der

@@ -173,8 +173,8 @@ remorqué aussi.
 - **Sans moteur, la hauteur est votre carburant.** La vitesse se tient au manche : vers 90 km/h vous allez
   le plus loin (34 m pour chaque mètre perdu), vers 75 vous descendez le moins. Sous 70, vous êtes près du
   décrochage.
-- **Les thermiques se cherchent et se centrent.** Quand le variomètre bipe, spiralez avec 30–45°
-  d'inclinaison à 80–85 km/h. L'aile qui se soulève toute seule vous indique de quel côté est le cœur :
+- **Les thermiques se cherchent et se centrent.** Quand le variomètre bipe, spiralez avec 30–40°
+  d'inclinaison à 85–90 km/h. L'aile qui se soulève toute seule vous indique de quel côté est le cœur :
   virez vers elle. Serrez le virage là où ça monte le plus et ouvrez-le là où ça monte le moins.
 - **Mains et pieds ensemble.** L'aileron qui s'abaisse freine davantage et le nez part vers l'extérieur du
   virage : le **fil de laine** sur la verrière vous le montre. Palonnier du côté où pointe le fil jusqu'à

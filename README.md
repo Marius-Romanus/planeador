@@ -166,8 +166,8 @@ principal con el morro algo alto. Con `G` tienes la guía paso a paso en pantall
 - **Sin motor, la altura es tu combustible.** La velocidad se lleva con la palanca: a unos 90 km/h llegas
   más lejos (34 m por cada metro que bajas), a unos 75 caes lo mínimo. Por debajo de 70 estás cerca de la
   pérdida.
-- **Las térmicas se buscan y se centran.** Cuando el variómetro pite, vira con 30–45° de alabeo a
-  80–85 km/h. El ala que se levanta sola te dice de qué lado está el centro: vira hacia ella. Aprieta el
+- **Las térmicas se buscan y se centran.** Cuando el variómetro pite, vira con 30–40° de alabeo a
+  85–90 km/h. El ala que se levanta sola te dice de qué lado está el centro: vira hacia ella. Aprieta el
   viraje donde más sube y ábrelo donde menos.
 - **Manos y pies a la vez.** El alerón que baja frena más y el morro se va hacia fuera del viraje: el
   **hilo de lana** de la cúpula te lo dice. Pedal hacia donde apunta el hilo hasta centrarlo.
@@ -437,8 +437,8 @@ aerotow too.
 - **With no engine, height is your fuel.** Speed is flown with the stick: at about 90 km/h you go
   furthest (34 m for every metre you sink), at about 75 you sink the least. Below 70 you are close to the
   stall.
-- **Thermals have to be found and centred.** When the variometer beeps, circle with 30–45° of bank at
-  80–85 km/h. The wing that lifts by itself tells you which side the core is on: turn towards it. Tighten
+- **Thermals have to be found and centred.** When the variometer beeps, circle with 30–40° of bank at
+  85–90 km/h. The wing that lifts by itself tells you which side the core is on: turn towards it. Tighten
   the turn where it climbs best and open it where it climbs least.
 - **Hands and feet together.** The down-going aileron drags more and the nose swings out of the turn:
   the **yaw string** on the canopy shows it. Rudder towards where the string points until it is centred.
