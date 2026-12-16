@@ -40,11 +40,12 @@ trânsito e o multijogador, e os dois jogos veem-se um ao outro nos aeródromos.
   como um papagaio de papel: com 1000 m de cabo largas a cerca de 400 m, como nos ensaios da RWTH de
   Aachen. O avião rebocador, um Robin DR400, leva-te à altura que pedires e balança as asas para largares.
   O cabo do guincho e o de reboque têm o seu fusível: se puxares demasiado, partem-se.
-- **Térmicas a sério.** De dia e com sol sobem bolhas de ar quente, mais fortes no verão e sobre os campos
-  secos, nenhuma sobre a água nem de noite. Derivam com o vento e a base dos cúmulos sai do ponto de
-  orvalho. Com 17 m de envergadura, no bordo de uma térmica uma asa sobe mais do que a outra: o planador
-  diz-te de que lado ela está. O **variómetro sonoro** apita a subir, mais agudo quanto mais sobe, para
-  enrolares a olhar lá para fora. As aves também aproveitam as térmicas: onde elas enrolam, o ar sobe.
+- **Térmicas a sério.** De dia e com sol sobem bolhas de ar quente, mais fortes no verão e conforme o solo
+  por baixo (mais sobre a rocha, as povoações e os campos secos, menos sobre a floresta), nenhuma sobre a
+  água nem de noite. Derivam com o vento e a base dos cúmulos sai do ponto de orvalho. Com 17 m de
+  envergadura, no bordo de uma térmica uma asa sobe mais do que a outra: o planador diz-te de que lado ela
+  está. O **variómetro sonoro** apita a subir, mais agudo quanto mais sobe, para enrolares a olhar lá para
+  fora. As aves também aproveitam as térmicas: onde elas enrolam, o ar sobe.
 - **Térmicas à vista, se quiseres.** No menu escolhes quanta ajuda: **Aprendiz** desenha o ar, com uma
   hélice de cor em cada térmica e as encostas que sobem com o vento; **Pistas** só marca a térmica que um
   instrutor te indicaria; **Normal**, como a sério.
@@ -58,9 +59,10 @@ trânsito e o multijogador, e os dois jogos veem-se um ao outro nos aeródromos.
   com as duas rodas ao mesmo tempo e o planador segurado, a que velocidade em relação à de perda, com as
   asas niveladas, com que velocidade vertical, a deriva e onde. Nota de 0 a 10 e um conselho para a
   próxima.
-- **O mundo real.** Em toda a Espanha voas sobre as ortofotos PNOA e o relevo de 5 m do IGN, com os
-  edifícios do OpenStreetMap e do Catastro com os seus telhados, e as árvores tiradas da própria foto. Em
-  todo o planeta há mar, lagos e rios, montanhas para voar em encosta, pontes e linhas elétricas em 3D.
+- **O mundo real.** Voas sobre as melhores fotos aéreas e o melhor relevo de cada país (em Portugal, as da
+  Direção-Geral do Território), com os seus edifícios, os seus telhados e as árvores tiradas da própria
+  foto. Em todo o planeta há mares, lagos e rios, montanhas para voar em encosta, e pontes, linhas
+  elétricas, aerogeradores, antenas e teleféricos em 3D.
 - **Um céu a sério.** Atmosfera física, nuvens volumétricas com a sua sombra, a hora e a data que
   quiseres, vento e turbulência, temperatura e pressão, visibilidade, chuva, nevoeiro e neve. O botão
   **«Tempo real»** traz o tempo deste momento no teu local de partida. As encostas a barlavento sobem e as
@@ -216,20 +218,26 @@ rede Wi-Fi ou pela Internet: na [página do Autogiro](https://github.com/Marius-
 
 ## Cenário
 
-O mesmo mundo do [Autogiro](https://github.com/Marius-Romanus/autogiro/blob/main/README.pt.md#cenário): em
-Espanha, as ortofotos PNOA e o relevo de 5 m do IGN, edifícios do OpenStreetMap e do Catastro com os seus
-telhados, árvores e cerca de 35 monumentos com o seu próprio modelo 3D; fora de Espanha, imagens de
-satélite da Esri; em todo o mundo, água com ondulação e reflexos, pontes, linhas elétricas (podes bater
-nelas), mangas de vento e trânsito nas ruas. Com uma chave gratuita da Google, o 3D fotorrealista da
-Google em qualquer ponto do planeta.
+O mesmo mundo do [Autogiro](https://github.com/Marius-Romanus/autogiro/blob/main/README.pt.md#cenário): a
+melhor ortofoto e o melhor relevo de cada país, edifícios com os seus telhados, árvores e quase 140
+monumentos e aeroportos com o seu próprio modelo 3D; água com ondas e reflexos, pontes, linhas elétricas,
+aerogeradores, antenas e teleféricos (podes bater neles), mangas de vento e trânsito nas ruas. Com uma chave
+gratuita da Google, o 3D fotorrealista da Google em qualquer ponto do planeta.
 
 ## Créditos
 
 Criado por **Mario** · blogue e outros projetos em [creativecode.es](https://creativecode.es/) ·
 se gostas, [paga-me um café no Ko-fi](https://ko-fi.com/mario_creativecode) ☕
 
-- Ortofoto PNOA e MDT05 © Instituto Geográfico Nacional ([scne.es](https://www.scne.es)), CC BY 4.0 ·
-  Esri World Imagery · relevo global Mapzen / AWS Terrain Tiles · Google Photorealistic 3D Tiles © Google.
+- Fotos aéreas: Direção-Geral do Território, PNOA © Instituto Geográfico Nacional
+  ([scne.es](https://www.scne.es)), IGN France, swisstopo, USGS, USDA, GSI Japan e os outros organismos
+  nacionais e regionais que as publicam (a lista completa, com as licenças, em *Créditos*, dentro do jogo);
+  onde não chegam, Esri World Imagery. Relevo: [Mapterhorn](https://mapterhorn.com/attribution), que reúne
+  os modelos abertos de cada país, e Copernicus DEM. Google Photorealistic 3D Tiles © Google.
+- Edifícios de outros países: BD TOPO® © IGN France, © swisstopo, ACT Luxemburgo, © 3DBAG, ETAK Estónia,
+  RÚIAN © ČÚZK, Stadt Wien, PLATEAU (Japão) e Lands Department de Hong Kong. Alturas: WSF3D © DLR e
+  GHS-BUILT-H © União Europeia, JRC (CC BY 4.0). Tipo de solo e de floresta: © ESA WorldCover 2021 e
+  Copernicus Global Land Service (CC BY 4.0).
 - Edifícios, formas dos telhados, água, pontes, linhas elétricas e as ruas, vias e portos do trânsito
   © contribuidores do OpenStreetMap (ODbL), mosaicos do [OpenFreeMap](https://openfreemap.org) / OpenMapTiles,
   da [Geofabrik](https://download.geofabrik.de) e do [Open Infrastructure Map](https://openinframap.org), e

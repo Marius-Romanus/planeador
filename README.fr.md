@@ -42,12 +42,13 @@ aérodromes.
   lors des essais de la RWTH d'Aix-la-Chapelle. Le remorqueur, un Robin DR400, vous emmène à la hauteur
   demandée et bat des ailes pour que vous larguiez. Le câble et la corde ont leur fusible : si vous tirez
   trop, ils cassent.
-- **De vraies thermiques.** De jour et au soleil montent des bulles d'air chaud, plus fortes en été et
-  au-dessus des champs secs, aucune au-dessus de l'eau ni la nuit. Elles dérivent avec le vent, et la base
-  des cumulus découle du point de rosée. Avec 17 m d'envergure, au bord d'un thermique une aile monte plus
-  que l'autre : le planeur vous dit de quel côté il se trouve. Le **variomètre sonore** bipe à la montée,
-  plus aigu à mesure que ça monte, pour spiraler en regardant dehors. Les oiseaux profitent aussi des
-  thermiques : là où ils spiralent, l'air monte.
+- **De vraies thermiques.** De jour et au soleil montent des bulles d'air chaud, plus fortes en été et selon
+  le sol en dessous (davantage sur la roche, les villages et les champs secs, moins sur la forêt), aucune
+  au-dessus de l'eau ni la nuit. Elles dérivent avec le vent, et la base des cumulus découle du point de
+  rosée. Avec 17 m d'envergure, au bord d'un thermique une aile monte plus que l'autre : le planeur vous dit
+  de quel côté il se trouve. Le **variomètre sonore** bipe à la montée, plus aigu à mesure que ça monte,
+  pour spiraler en regardant dehors. Les oiseaux profitent aussi des thermiques : là où ils spiralent, l'air
+  monte.
 - **Des thermiques à vue, si vous voulez.** Dans le menu, vous choisissez l'aide : **Élève** dessine l'air,
   avec une hélice de couleur dans chaque thermique et les pentes que le vent fait monter ; **Indices**
   marque seulement le thermique qu'un instructeur vous montrerait ; **Normal**, comme en vrai.
@@ -62,10 +63,10 @@ aérodromes.
   vol à voile : si vous avez touché des deux roues à la fois avec le planeur tenu, à quelle vitesse par
   rapport à celle de décrochage, ailes à plat, avec quelle vitesse verticale, la dérive et où. Une note de
   0 à 10 et un conseil pour le suivant.
-- **Le monde réel.** Partout en Espagne, vous volez au-dessus des orthophotos PNOA et du relief à 5 m de
-  l'IGN espagnol, avec les bâtiments d'OpenStreetMap et du cadastre espagnol (Catastro) avec leurs toits,
-  et les arbres tirés de la photo elle-même. Sur toute la planète, il y a la mer, des lacs et des
-  rivières, des montagnes pour le vol de pente, des ponts et des lignes électriques en 3D.
+- **Le monde réel.** Vous volez au-dessus des meilleures photos aériennes et du meilleur relief de chaque
+  pays (en France, ceux de l'IGN), avec ses bâtiments, leurs toits et des arbres tirés de la photo
+  elle-même. Sur toute la planète, il y a des mers, des lacs et des rivières, des montagnes pour le vol de
+  pente, et des ponts, des lignes électriques, des éoliennes, des antennes et des téléphériques en 3D.
 - **Un vrai ciel.** Atmosphère physique, nuages volumétriques avec leur ombre, l'heure et la date de votre
   choix, vent et turbulence, température et pression, visibilité, pluie, brouillard et neige. Le bouton
   **« Météo réelle »** importe la météo du moment à votre point de départ. Les pentes au vent portent et
@@ -228,20 +229,27 @@ radio vocale avec la portée d'une vraie radio. Comment jouer sur le même Wi-Fi
 
 ## Décor
 
-Le même monde qu'[Autogiro](https://github.com/Marius-Romanus/autogiro/blob/main/README.fr.md#décor) : en
-Espagne, l'orthophoto PNOA et le relief à 5 m de l'IGN, des bâtiments d'OpenStreetMap et du Catastro avec
-leurs toits, des arbres et environ 35 monuments avec leur propre modèle 3D ; hors d'Espagne, l'imagerie
-satellite d'Esri ; dans le monde entier, de l'eau avec houle et reflets, des ponts, des lignes électriques
-(on peut les percuter), des manches à air et de la circulation dans les rues. Avec une clé Google gratuite,
-la 3D photoréaliste de Google n'importe où sur la planète.
+Le même monde qu'[Autogiro](https://github.com/Marius-Romanus/autogiro/blob/main/README.fr.md#décor) : la
+meilleure orthophoto et le meilleur relief de chaque pays, des bâtiments avec leurs toits, des arbres et
+près de 140 monuments et aéroports avec leur propre modèle 3D ; de l'eau avec vagues et reflets, des ponts,
+des lignes électriques, des éoliennes, des antennes et des téléphériques (vous pouvez les percuter), des
+manches à air et de la circulation dans les rues. Avec une clé Google gratuite, la 3D photoréaliste de
+Google partout sur la planète.
 
 ## Crédits
 
 Créé par **Mario** · blog et autres projets sur [creativecode.es](https://creativecode.es/) ·
 si le jeu vous plaît, [offrez-moi un café sur Ko-fi](https://ko-fi.com/mario_creativecode) ☕
 
-- Orthophoto PNOA et MDT05 © Instituto Geográfico Nacional ([scne.es](https://www.scne.es)), CC BY 4.0 ·
-  Esri World Imagery · relief mondial Mapzen / AWS Terrain Tiles · Google Photorealistic 3D Tiles © Google.
+- Photos aériennes : BD ORTHO® © IGN France, PNOA © Instituto Geográfico Nacional
+  ([scne.es](https://www.scne.es)), swisstopo, USGS, USDA, GSI Japan et les autres organismes nationaux et
+  régionaux qui les publient (la liste complète, avec leurs licences, est dans *Crédits*, dans le jeu) ;
+  au-delà, Esri World Imagery. Relief : [Mapterhorn](https://mapterhorn.com/attribution), qui réunit les
+  modèles ouverts de chaque pays, et Copernicus DEM. Google Photorealistic 3D Tiles © Google.
+- Bâtiments d'autres pays : BD TOPO® © IGN France, © swisstopo, ACT Luxembourg, © 3DBAG, ETAK Estonie, RÚIAN
+  © ČÚZK, Stadt Wien, PLATEAU (Japon) et Lands Department de Hong Kong. Hauteurs : WSF3D © DLR et
+  GHS-BUILT-H © Union européenne, JRC (CC BY 4.0). Nature du sol et type de forêt : © ESA WorldCover 2021 et
+  Copernicus Global Land Service (CC BY 4.0).
 - Bâtiments, formes de toits, eau, ponts, lignes électriques, ainsi que les rues, voies ferrées et ports du
   trafic © contributeurs d'OpenStreetMap (ODbL), tuiles d'[OpenFreeMap](https://openfreemap.org) / OpenMapTiles,
   [Geofabrik](https://download.geofabrik.de) et [Open Infrastructure Map](https://openinframap.org), et

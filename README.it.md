@@ -41,11 +41,12 @@ traffico e il multigiocatore, e i due giochi si vedono a vicenda negli aerodromi
   cavo e ti fa salire come un aquilone: con 1000 m di cavo sganci a circa 400 m, come nelle prove della
   RWTH di Aquisgrana. Il trainatore, un Robin DR400, ti porta alla quota che chiedi e dondola le ali perché
   tu sganci. Il cavo e la fune hanno il loro fusibile: se tiri troppo, si rompono.
-- **Termiche vere.** Di giorno e con il sole salgono bolle d'aria calda, più forti d'estate e sopra i campi
-  asciutti, nessuna sopra l'acqua né di notte. Derivano con il vento e la base dei cumuli dipende dal punto
-  di rugiada. Con 17 m di apertura alare, sul bordo di una termica un'ala sale più dell'altra: l'aliante ti
-  dice da che parte si trova. Il **variometro acustico** suona in salita, più acuto quanto più sale, per
-  spiralare guardando fuori. Anche gli uccelli sfruttano le termiche: dove spiralano loro, l'aria sale.
+- **Termiche vere.** Di giorno e con il sole salgono bolle d'aria calda, più forti d'estate e secondo il
+  terreno sottostante (di più su roccia, paesi e campi asciutti, di meno sui boschi), nessuna sopra l'acqua
+  né di notte. Derivano con il vento e la base dei cumuli dipende dal punto di rugiada. Con 17 m di apertura
+  alare, sul bordo di una termica un'ala sale più dell'altra: l'aliante ti dice da che parte si trova. Il
+  **variometro acustico** suona in salita, più acuto quanto più sale, per spiralare guardando fuori. Anche
+  gli uccelli sfruttano le termiche: dove spiralano loro, l'aria sale.
 - **Termiche in vista, se vuoi.** Nel menu scegli quanto aiuto: **Allievo** disegna l'aria, con
   un'elica colorata in ogni termica e i pendii che salgono con il vento; **Indizi** segna solo la termica
   che ti indicherebbe un istruttore; **Normale**, come nella realtà.
@@ -59,10 +60,9 @@ traffico e il multigiocatore, e i due giochi si vedono a vicenda negli aerodromi
   a vela: se hai toccato con le due ruote insieme e l'aliante tenuto su, a che velocità rispetto a quella di
   stallo, con le ali livellate, con quale velocità verticale, la deriva e dove. Voto da 0 a 10 e un
   consiglio per il prossimo.
-- **Il mondo reale.** In tutta la Spagna voli sulle ortofoto PNOA e sul rilievo da 5 m dell'IGN, con gli
-  edifici di OpenStreetMap e del Catasto spagnolo con i loro tetti, e gli alberi ricavati dalla foto
-  stessa. In tutto il pianeta ci sono mare, laghi e fiumi, montagne per il volo di pendio, ponti e linee
-  elettriche in 3D.
+- **Il mondo reale.** Voli sulle migliori foto aeree e sul miglior rilievo di ogni paese, con i suoi
+  edifici, i loro tetti e gli alberi presi dalla foto stessa. In tutto il pianeta ci sono mari, laghi e
+  fiumi, montagne per il volo in pendio, e ponti, linee elettriche, pale eoliche, antenne e funivie in 3D.
 - **Un cielo vero.** Atmosfera fisica, nuvole volumetriche con la loro ombra, l'ora e la data che vuoi,
   vento e turbolenza, temperatura e pressione, visibilità, pioggia, nebbia e neve. Il pulsante **«Meteo in
   tempo reale»** porta il meteo di questo momento alla tua partenza. I pendii sopravento salgono e quelli
@@ -223,19 +223,25 @@ giocare sulla stessa rete Wi-Fi o via Internet: nella [pagina di Autogiro](https
 ## Scenario
 
 Lo stesso mondo di [Autogiro](https://github.com/Marius-Romanus/autogiro/blob/main/README.it.md#scenario):
-in Spagna, le ortofoto PNOA e il rilievo da 5 m dell'IGN, edifici di OpenStreetMap e del Catasto spagnolo
-con i loro tetti, alberi e circa 35 monumenti con il loro modello 3D; fuori dalla Spagna, immagini
-satellitari di Esri; in tutto il mondo, acqua con onde e riflessi, ponti, linee elettriche (ci si può
-schiantare contro), maniche a vento e traffico per le strade. Con una chiave gratuita di Google, il 3D
-fotorealistico di Google in qualsiasi punto del pianeta.
+la migliore ortofoto e il miglior rilievo di ogni paese, edifici con i loro tetti, alberi e quasi 140
+monumenti e aeroporti con il loro modello 3D; acqua con onde e riflessi, ponti, linee elettriche, pale
+eoliche, antenne e funivie (ci puoi sbattere contro), maniche a vento e traffico nelle strade. Con una
+chiave gratuita di Google, il 3D fotorealistico di Google in qualsiasi punto del pianeta.
 
 ## Crediti
 
 Creato da **Mario** · blog e altri progetti su [creativecode.es](https://creativecode.es/) ·
 se ti piace, [offrimi un caffè su Ko-fi](https://ko-fi.com/mario_creativecode) ☕
 
-- Ortofoto PNOA e MDT05 © Instituto Geográfico Nacional ([scne.es](https://www.scne.es)), CC BY 4.0 ·
-  Esri World Imagery · rilievo globale Mapzen / AWS Terrain Tiles · Google Photorealistic 3D Tiles © Google.
+- Foto aeree: PNOA © Instituto Geográfico Nacional ([scne.es](https://www.scne.es)), IGN France, swisstopo,
+  Provincia autonoma di Bolzano, USGS, USDA, GSI Japan e gli altri enti nazionali e regionali che le
+  pubblicano (l'elenco completo, con le licenze, in *Crediti*, dentro il gioco); dove non arrivano, Esri
+  World Imagery. Rilievo: [Mapterhorn](https://mapterhorn.com/attribution), che riunisce i modelli aperti di
+  ogni paese, e Copernicus DEM. Google Photorealistic 3D Tiles © Google.
+- Edifici di altri paesi: BD TOPO® © IGN France, © swisstopo, ACT Lussemburgo, © 3DBAG, ETAK Estonia, RÚIAN
+  © ČÚZK, Stadt Wien, PLATEAU (Giappone) e Lands Department di Hong Kong. Altezze: WSF3D © DLR e GHS-BUILT-H
+  © Unione europea, JRC (CC BY 4.0). Tipo di suolo e di bosco: © ESA WorldCover 2021 e Copernicus Global
+  Land Service (CC BY 4.0).
 - Edifici, forme dei tetti, acqua, ponti, linee elettriche e le strade, i binari e i porti del traffico
   © contributori di OpenStreetMap (ODbL), tile di [OpenFreeMap](https://openfreemap.org) / OpenMapTiles,
   [Geofabrik](https://download.geofabrik.de) e [Open Infrastructure Map](https://openinframap.org), e

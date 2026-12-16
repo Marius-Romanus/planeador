@@ -44,12 +44,13 @@ gegenseitig auf den Flugplätzen.
   RWTH Aachen. Das Schleppflugzeug, eine Robin DR400, bringt dich auf die gewünschte Höhe und wackelt mit
   den Flächen, damit du ausklinkst. Windenseil und Schleppseil haben ihre Sollbruchstelle: Ziehst du zu
   stark, reißen sie.
-- **Echte Thermik.** Tagsüber und bei Sonne steigen Warmluftblasen auf, stärker im Sommer und über
-  trockenen Feldern, keine über Wasser und keine nachts. Sie driften mit dem Wind, und die Basis der Cumuli
-  ergibt sich aus dem Taupunkt. Mit 17 m Spannweite hebt sich am Rand eines Bartes ein Flügel stärker als
-  der andere: Das Segelflugzeug zeigt dir, auf welcher Seite er liegt. Das **akustische Variometer** piept
-  im Steigen, umso höher, je stärker es steigt, damit du beim Kreisen nach draußen schauen kannst. Auch Vögel nutzen die
-  Thermik: Wo sie kreisen, steigt die Luft.
+- **Echte Thermik.** Tagsüber und bei Sonne steigen Warmluftblasen auf, stärker im Sommer und je nach Boden
+  darunter (mehr über Fels, Orten und trockenen Feldern, weniger über Wald), keine über Wasser und keine
+  nachts. Sie driften mit dem Wind, und die Basis der Cumuli ergibt sich aus dem Taupunkt. Mit 17 m
+  Spannweite hebt sich am Rand eines Bartes ein Flügel stärker als der andere: Das Segelflugzeug zeigt dir,
+  auf welcher Seite er liegt. Das **akustische Variometer** piept im Steigen, umso höher, je stärker es
+  steigt, damit du beim Kreisen nach draußen schauen kannst. Auch Vögel nutzen die Thermik: Wo sie kreisen,
+  steigt die Luft.
 - **Thermik in Sicht, wenn du willst.** Im Menü wählst du, wie viel Hilfe du bekommst: **Flugschüler**
   zeichnet die Luft, mit einer farbigen Helix in jedem Bart und den Hängen, die der Wind hebt;
   **Hinweise** markiert nur den Bart, den dir ein Fluglehrer zeigen würde; **Normal**, wie in echt.
@@ -63,10 +64,10 @@ gegenseitig auf den Flugplätzen.
   ob du mit beiden Rädern gleichzeitig und ausgehungert aufgesetzt hast, mit welcher Geschwindigkeit im
   Verhältnis zur Überziehgeschwindigkeit, mit waagerechten Flügeln, mit welcher Sinkgeschwindigkeit, der
   Versatz und wo. Eine Note von 0 bis 10 und ein Tipp für die nächste.
-- **Die echte Welt.** In ganz Spanien fliegst du über die PNOA-Orthofotos und das 5-m-Gelände des IGN, mit
-  den Gebäuden aus OpenStreetMap und dem spanischen Kataster samt ihren Dächern und mit Bäumen, die aus dem
-  Foto selbst gewonnen werden. Auf dem ganzen Planeten gibt es Meer, Seen und Flüsse, Berge für den
-  Hangflug, Brücken und Stromleitungen in 3D.
+- **Die echte Welt.** Du fliegst über die besten Luftbilder und das beste Gelände jedes Landes (in
+  Deutschland die der Länder), mit seinen Gebäuden, ihren Dächern und Bäumen, die aus dem Foto selbst
+  stammen. Auf dem ganzen Planeten gibt es Meere, Seen und Flüsse, Berge für den Hangflug sowie Brücken,
+  Stromleitungen, Windräder, Masten und Seilbahnen in 3D.
 - **Ein echter Himmel.** Physikalische Atmosphäre, volumetrische Wolken mit ihrem Schatten, jede Uhrzeit
   und jedes Datum, Wind und Turbulenz, Temperatur und Luftdruck, Sicht, Regen, Nebel und Schnee. Der Knopf
   **„Aktuelles Wetter“** holt das Wetter, das gerade an deinem Startort herrscht. Luvhänge tragen, Leehänge
@@ -225,20 +226,28 @@ auf der [Seite von Autogiro](https://github.com/Marius-Romanus/autogiro/blob/mai
 
 ## Szenerie
 
-Dieselbe Welt wie bei [Autogiro](https://github.com/Marius-Romanus/autogiro/blob/main/README.de.md#szenerie):
-in Spanien die PNOA-Orthofotos und das 5-m-Gelände des IGN, Gebäude aus OpenStreetMap und dem spanischen
-Kataster samt ihren Dächern, Bäume und rund 35 Bauwerke mit eigenem 3D-Modell; außerhalb Spaniens
-Satellitenbilder von Esri; weltweit Wasser mit Wellen und Spiegelungen, Brücken, Stromleitungen (man kann
-mit ihnen kollidieren), Windsäcke und Verkehr auf den Straßen. Mit einem kostenlosen Google-Schlüssel
-Googles fotorealistisches 3D überall auf dem Planeten.
+Dieselbe Welt wie in [Autogiro](https://github.com/Marius-Romanus/autogiro/blob/main/README.de.md#szenerie):
+das beste Orthofoto und das beste Gelände jedes Landes, Gebäude mit ihren Dächern, Bäume und fast 140
+Wahrzeichen und Flughäfen mit eigenem 3D-Modell; Wasser mit Wellen und Spiegelungen, Brücken,
+Stromleitungen, Windräder, Masten und Seilbahnen (du kannst mit ihnen zusammenstoßen), Windsäcke und Verkehr
+in den Straßen. Mit einem kostenlosen Google-Schlüssel Googles fotorealistisches 3D überall auf dem
+Planeten.
 
 ## Credits
 
 Erstellt von **Mario** · Blog und weitere Projekte auf [creativecode.es](https://creativecode.es/) ·
 wenn es dir gefällt, [spendier mir einen Kaffee auf Ko-fi](https://ko-fi.com/mario_creativecode) ☕
 
-- PNOA-Orthofoto und MDT05 © Instituto Geográfico Nacional ([scne.es](https://www.scne.es)), CC BY 4.0 ·
-  Esri World Imagery · globales Gelände Mapzen / AWS Terrain Tiles · Google Photorealistic 3D Tiles © Google.
+- Luftbilder: die Vermessungsämter der deutschen Länder, basemap.at, swisstopo, PNOA © Instituto Geográfico
+  Nacional ([scne.es](https://www.scne.es)), IGN France, USGS, USDA, GSI Japan und die übrigen nationalen
+  und regionalen Stellen, die sie veröffentlichen (die vollständige Liste mit Lizenzen steht im Spiel unter
+  *Mitwirkende*); darüber hinaus Esri World Imagery. Gelände:
+  [Mapterhorn](https://mapterhorn.com/attribution), das die offenen Modelle jedes Landes zusammenführt, und
+  Copernicus DEM. Google Photorealistic 3D Tiles © Google.
+- Gebäude in anderen Ländern: BD TOPO® © IGN France, © swisstopo, ACT Luxemburg, © 3DBAG, ETAK Estland,
+  RÚIAN © ČÚZK, Stadt Wien, PLATEAU (Japan) und das Lands Department von Hongkong. Höhen: WSF3D © DLR und
+  GHS-BUILT-H © Europäische Union, JRC (CC BY 4.0). Bodenbedeckung und Waldtyp: © ESA WorldCover 2021 und
+  Copernicus Global Land Service (CC BY 4.0).
 - Gebäude, Dachformen, Wasser, Brücken, Stromleitungen sowie die Straßen, Gleise und Häfen des Verkehrs
   © OpenStreetMap-Mitwirkende (ODbL), Kacheln von [OpenFreeMap](https://openfreemap.org) / OpenMapTiles,
   [Geofabrik](https://download.geofabrik.de) und [Open Infrastructure Map](https://openinframap.org), und
