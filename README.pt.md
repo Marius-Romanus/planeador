@@ -136,8 +136,9 @@ trânsito e o multijogador, e os dois jogos veem-se um ao outro nos aeródromos.
   </tr>
 </table>
 
-O avião rebocador é um **Robin DR400/180R**, com o seu modelo 3D, o seu motor e o seu voo; por agora quem
-o pilota é o jogo, não tu.
+O avião rebocador é um **Robin DR400/180R**, com o seu modelo 3D, o seu motor e o seu voo; por agora quem o
+pilota é o jogo, não tu. Se saíres com os travões aerodinâmicos abertos, avisa-te pelo rádio e, se não os
+fechares, aborta a descolagem e larga o cabo.
 
 ## Instalar
 
@@ -222,7 +223,9 @@ O mesmo mundo do [Autogiro](https://github.com/Marius-Romanus/autogiro/blob/main
 melhor ortofoto e o melhor relevo de cada país, edifícios com os seus telhados, árvores e quase 140
 monumentos e aeroportos com o seu próprio modelo 3D; água com ondas e reflexos, pontes, linhas elétricas,
 aerogeradores, antenas e teleféricos (podes bater neles), mangas de vento e trânsito nas ruas. Com uma chave
-gratuita da Google, o 3D fotorrealista da Google em qualquer ponto do planeta.
+gratuita da Google, o 3D fotorrealista da Google em qualquer ponto do planeta. As pistas acendem as suas
+luzes à noite e com nevoeiro, com o seu PAPI, e os aeródromos espanhóis de voo à vela de Ocaña,
+Fuentemilanos e La Cerdanya têm modelo próprio, com os seus hangares e planadores estacionados.
 
 ## Créditos
 
@@ -236,8 +239,8 @@ se gostas, [paga-me um café no Ko-fi](https://ko-fi.com/mario_creativecode) ☕
   os modelos abertos de cada país, e Copernicus DEM. Google Photorealistic 3D Tiles © Google.
 - Edifícios de outros países: BD TOPO® © IGN France, © swisstopo, ACT Luxemburgo, © 3DBAG, ETAK Estónia,
   RÚIAN © ČÚZK, Stadt Wien, PLATEAU (Japão) e Lands Department de Hong Kong. Alturas: WSF3D © DLR e
-  GHS-BUILT-H © União Europeia, JRC (CC BY 4.0). Tipo de solo e de floresta: © ESA WorldCover 2021 e
-  Copernicus Global Land Service (CC BY 4.0).
+  GHS-BUILT-H © União Europeia, JRC (CC BY 4.0) · [EUBUCCO](https://eubucco.com) v0.2 (ODbL). Tipo de solo e
+  de floresta: © ESA WorldCover 2021 e Copernicus Global Land Service (CC BY 4.0).
 - Edifícios, formas dos telhados, água, pontes, linhas elétricas e as ruas, vias e portos do trânsito
   © contribuidores do OpenStreetMap (ODbL), mosaicos do [OpenFreeMap](https://openfreemap.org) / OpenMapTiles,
   da [Geofabrik](https://download.geofabrik.de) e do [Open Infrastructure Map](https://openinframap.org), e

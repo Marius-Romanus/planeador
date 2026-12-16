@@ -138,7 +138,8 @@ tráfico y el multijugador, y los dos juegos se ven entre sí en los aeródromos
 </table>
 
 La remolcadora es una **Robin DR400/180R**, con su modelo 3D, su motor y su vuelo; de momento la lleva el
-juego, no se pilota.
+juego, no se pilota. Si sales con los aerofrenos fuera, te avisa por radio y, si no los cierras, aborta el
+despegue y suelta la cuerda.
 
 ## Instalar
 
@@ -221,7 +222,9 @@ El mismo mundo que [Autogiro](https://github.com/Marius-Romanus/autogiro#escenar
 mejor relieve de cada país, edificios con sus tejados, árboles y casi 140 monumentos y aeropuertos con su
 propio modelo 3D; agua con oleaje y reflejos, puentes, tendidos eléctricos, aerogeneradores, antenas y
 teleféricos (te puedes dar con ellos), mangas de viento y tráfico por las calles. Con una clave gratuita de
-Google, el 3D fotorrealista de Google en cualquier parte del planeta.
+Google, el 3D fotorrealista de Google en cualquier parte del planeta. Las pistas encienden sus luces de
+noche y con niebla, con su PAPI, y los aeródromos veleros de Ocaña, Fuentemilanos y La Cerdanya tienen su
+propio modelo, con sus hangares y sus veleros aparcados.
 
 ## Créditos
 
@@ -235,8 +238,8 @@ si te gusta, [invítame a un café en Ko-fi](https://ko-fi.com/mario_creativecod
   Copernicus DEM. Google Photorealistic 3D Tiles © Google.
 - Edificios de otros países: BD TOPO® © IGN France, © swisstopo, ACT Luxemburgo, © 3DBAG, ETAK Estonia,
   RÚIAN © ČÚZK, Stadt Wien, PLATEAU (Japón) y Lands Department de Hong Kong. Alturas: WSF3D © DLR y
-  GHS-BUILT-H © Unión Europea, JRC (CC BY 4.0). Tipo de suelo y de bosque: © ESA WorldCover 2021 y
-  Copernicus Global Land Service (CC BY 4.0).
+  GHS-BUILT-H © Unión Europea, JRC (CC BY 4.0) · [EUBUCCO](https://eubucco.com) v0.2 (ODbL). Tipo de suelo y
+  de bosque: © ESA WorldCover 2021 y Copernicus Global Land Service (CC BY 4.0).
 - Edificios, formas de tejado, agua, puentes, tendidos eléctricos y las calles, vías y puertos del tráfico
   © colaboradores de OpenStreetMap (ODbL), teselas de [OpenFreeMap](https://openfreemap.org) / OpenMapTiles,
   [Geofabrik](https://download.geofabrik.de) y [Open Infrastructure Map](https://openinframap.org), y
@@ -416,8 +419,9 @@ and multiplayer with it, and the two games see each other at the airfields.
   </tr>
 </table>
 
-The tug is a **Robin DR400/180R**, with its own 3D model, engine and flight; for now the game flies it,
-you don't.
+The tug is a **Robin DR400/180R**, with its own 3D model, engine and flight; for now the game flies it, you
+don't. If you set off with your airbrakes open, it warns you by radio and, if you do not close them, it
+aborts the takeoff and drops the rope.
 
 ## Install
 
@@ -500,7 +504,9 @@ The same world as [Autogiro](https://github.com/Marius-Romanus/autogiro#scenery)
 the best terrain of each country, buildings with their roofs, trees and almost 140 landmarks and airports
 with their own 3D model; water with waves and reflections, bridges, power lines, wind turbines, masts and
 cable cars (you can hit them), windsocks and traffic in the streets. With a free Google key, Google's
-photorealistic 3D anywhere on the planet.
+photorealistic 3D anywhere on the planet. Runways switch their lights on at night and in fog, with their
+PAPI, and the Spanish gliding airfields of Ocaña, Fuentemilanos and La Cerdanya have their own model, with
+their hangars and parked gliders.
 
 ## Credits
 
@@ -514,8 +520,8 @@ if you like it, [buy me a coffee on Ko-fi](https://ko-fi.com/mario_creativecode)
   Copernicus DEM. Google Photorealistic 3D Tiles © Google.
 - Buildings in other countries: BD TOPO® © IGN France, © swisstopo, ACT Luxembourg, © 3DBAG, ETAK Estonia,
   RÚIAN © ČÚZK, Stadt Wien, PLATEAU (Japan) and the Hong Kong Lands Department. Heights: WSF3D © DLR and
-  GHS-BUILT-H © European Union, JRC (CC BY 4.0). Land cover and forest type: © ESA WorldCover 2021 and
-  Copernicus Global Land Service (CC BY 4.0).
+  GHS-BUILT-H © European Union, JRC (CC BY 4.0) · [EUBUCCO](https://eubucco.com) v0.2 (ODbL). Land cover and
+  forest type: © ESA WorldCover 2021 and Copernicus Global Land Service (CC BY 4.0).
 - Buildings, roof shapes, water, bridges, power lines and the streets, railways and ports used by the
   traffic © OpenStreetMap contributors (ODbL), tiles from [OpenFreeMap](https://openfreemap.org) /
   OpenMapTiles, [Geofabrik](https://download.geofabrik.de) and [Open Infrastructure Map](https://openinframap.org),

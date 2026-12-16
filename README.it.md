@@ -140,7 +140,8 @@ traffico e il multigiocatore, e i due giochi si vedono a vicenda negli aerodromi
 </table>
 
 Il trainatore è un **Robin DR400/180R**, con il suo modello 3D, il suo motore e il suo volo; per ora lo
-pilota il gioco, non tu.
+pilota il gioco, non tu. Se parti con i diruttori aperti, ti avvisa via radio e, se non li chiudi,
+interrompe il decollo e sgancia il cavo.
 
 ## Installazione
 
@@ -226,7 +227,9 @@ Lo stesso mondo di [Autogiro](https://github.com/Marius-Romanus/autogiro/blob/ma
 la migliore ortofoto e il miglior rilievo di ogni paese, edifici con i loro tetti, alberi e quasi 140
 monumenti e aeroporti con il loro modello 3D; acqua con onde e riflessi, ponti, linee elettriche, pale
 eoliche, antenne e funivie (ci puoi sbattere contro), maniche a vento e traffico nelle strade. Con una
-chiave gratuita di Google, il 3D fotorealistico di Google in qualsiasi punto del pianeta.
+chiave gratuita di Google, il 3D fotorealistico di Google in qualsiasi punto del pianeta. Le piste accendono
+le luci di notte e con la nebbia, con il loro PAPI, e gli aerodromi spagnoli di volo a vela di Ocaña,
+Fuentemilanos e La Cerdanya hanno un loro modello, con gli hangar e gli alianti parcheggiati.
 
 ## Crediti
 
@@ -240,8 +243,8 @@ se ti piace, [offrimi un caffè su Ko-fi](https://ko-fi.com/mario_creativecode) 
   ogni paese, e Copernicus DEM. Google Photorealistic 3D Tiles © Google.
 - Edifici di altri paesi: BD TOPO® © IGN France, © swisstopo, ACT Lussemburgo, © 3DBAG, ETAK Estonia, RÚIAN
   © ČÚZK, Stadt Wien, PLATEAU (Giappone) e Lands Department di Hong Kong. Altezze: WSF3D © DLR e GHS-BUILT-H
-  © Unione europea, JRC (CC BY 4.0). Tipo di suolo e di bosco: © ESA WorldCover 2021 e Copernicus Global
-  Land Service (CC BY 4.0).
+  © Unione europea, JRC (CC BY 4.0) · [EUBUCCO](https://eubucco.com) v0.2 (ODbL). Tipo di suolo e di bosco:
+  © ESA WorldCover 2021 e Copernicus Global Land Service (CC BY 4.0).
 - Edifici, forme dei tetti, acqua, ponti, linee elettriche e le strade, i binari e i porti del traffico
   © contributori di OpenStreetMap (ODbL), tile di [OpenFreeMap](https://openfreemap.org) / OpenMapTiles,
   [Geofabrik](https://download.geofabrik.de) e [Open Infrastructure Map](https://openinframap.org), e

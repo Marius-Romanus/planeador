@@ -142,7 +142,8 @@ gegenseitig auf den Flugplätzen.
 </table>
 
 Das Schleppflugzeug ist eine **Robin DR400/180R**, mit eigenem 3D-Modell, eigenem Motor und eigenem Flug;
-vorerst fliegt sie das Spiel, nicht du.
+vorerst fliegt sie das Spiel, nicht du. Startest du mit ausgefahrenen Bremsklappen, warnt es dich per Funk,
+und wenn du sie nicht einfährst, bricht es den Start ab und klinkt das Seil aus.
 
 ## Installation
 
@@ -231,7 +232,9 @@ das beste Orthofoto und das beste Gelände jedes Landes, Gebäude mit ihren Däc
 Wahrzeichen und Flughäfen mit eigenem 3D-Modell; Wasser mit Wellen und Spiegelungen, Brücken,
 Stromleitungen, Windräder, Masten und Seilbahnen (du kannst mit ihnen zusammenstoßen), Windsäcke und Verkehr
 in den Straßen. Mit einem kostenlosen Google-Schlüssel Googles fotorealistisches 3D überall auf dem
-Planeten.
+Planeten. Die Pisten schalten nachts und bei Nebel ihre Lichter ein, mit PAPI, und die spanischen
+Segelflugplätze Ocaña, Fuentemilanos und La Cerdanya haben ein eigenes Modell, mit ihren Hangars und
+abgestellten Segelflugzeugen.
 
 ## Credits
 
@@ -246,8 +249,8 @@ wenn es dir gefällt, [spendier mir einen Kaffee auf Ko-fi](https://ko-fi.com/ma
   Copernicus DEM. Google Photorealistic 3D Tiles © Google.
 - Gebäude in anderen Ländern: BD TOPO® © IGN France, © swisstopo, ACT Luxemburg, © 3DBAG, ETAK Estland,
   RÚIAN © ČÚZK, Stadt Wien, PLATEAU (Japan) und das Lands Department von Hongkong. Höhen: WSF3D © DLR und
-  GHS-BUILT-H © Europäische Union, JRC (CC BY 4.0). Bodenbedeckung und Waldtyp: © ESA WorldCover 2021 und
-  Copernicus Global Land Service (CC BY 4.0).
+  GHS-BUILT-H © Europäische Union, JRC (CC BY 4.0) · [EUBUCCO](https://eubucco.com) v0.2 (ODbL).
+  Bodenbedeckung und Waldtyp: © ESA WorldCover 2021 und Copernicus Global Land Service (CC BY 4.0).
 - Gebäude, Dachformen, Wasser, Brücken, Stromleitungen sowie die Straßen, Gleise und Häfen des Verkehrs
   © OpenStreetMap-Mitwirkende (ODbL), Kacheln von [OpenFreeMap](https://openfreemap.org) / OpenMapTiles,
   [Geofabrik](https://download.geofabrik.de) und [Open Infrastructure Map](https://openinframap.org), und

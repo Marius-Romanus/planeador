@@ -143,8 +143,9 @@ aérodromes.
   </tr>
 </table>
 
-Le remorqueur est un **Robin DR400/180R**, avec son modèle 3D, son moteur et son vol ; pour l'instant,
-c'est le jeu qui le pilote, pas vous.
+Le remorqueur est un **Robin DR400/180R**, avec son modèle 3D, son moteur et son vol ; pour l'instant, c'est
+le jeu qui le pilote, pas vous. Si vous partez aérofreins sortis, il vous prévient par radio et, si vous ne
+les rentrez pas, il interrompt le décollage et largue le câble.
 
 ## Installation
 
@@ -234,7 +235,9 @@ meilleure orthophoto et le meilleur relief de chaque pays, des bâtiments avec l
 près de 140 monuments et aéroports avec leur propre modèle 3D ; de l'eau avec vagues et reflets, des ponts,
 des lignes électriques, des éoliennes, des antennes et des téléphériques (vous pouvez les percuter), des
 manches à air et de la circulation dans les rues. Avec une clé Google gratuite, la 3D photoréaliste de
-Google partout sur la planète.
+Google partout sur la planète. Les pistes allument leurs feux la nuit et par brouillard, avec leur PAPI, et
+les aérodromes espagnols de vol à voile d'Ocaña, Fuentemilanos et La Cerdanya ont leur propre modèle, avec
+leurs hangars et leurs planeurs stationnés.
 
 ## Crédits
 
@@ -248,8 +251,8 @@ si le jeu vous plaît, [offrez-moi un café sur Ko-fi](https://ko-fi.com/mario_c
   modèles ouverts de chaque pays, et Copernicus DEM. Google Photorealistic 3D Tiles © Google.
 - Bâtiments d'autres pays : BD TOPO® © IGN France, © swisstopo, ACT Luxembourg, © 3DBAG, ETAK Estonie, RÚIAN
   © ČÚZK, Stadt Wien, PLATEAU (Japon) et Lands Department de Hong Kong. Hauteurs : WSF3D © DLR et
-  GHS-BUILT-H © Union européenne, JRC (CC BY 4.0). Nature du sol et type de forêt : © ESA WorldCover 2021 et
-  Copernicus Global Land Service (CC BY 4.0).
+  GHS-BUILT-H © Union européenne, JRC (CC BY 4.0) · [EUBUCCO](https://eubucco.com) v0.2 (ODbL). Nature du
+  sol et type de forêt : © ESA WorldCover 2021 et Copernicus Global Land Service (CC BY 4.0).
 - Bâtiments, formes de toits, eau, ponts, lignes électriques, ainsi que les rues, voies ferrées et ports du
   trafic © contributeurs d'OpenStreetMap (ODbL), tuiles d'[OpenFreeMap](https://openfreemap.org) / OpenMapTiles,
   [Geofabrik](https://download.geofabrik.de) et [Open Infrastructure Map](https://openinframap.org), et
