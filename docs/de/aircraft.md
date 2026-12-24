@@ -13,6 +13,7 @@
   <a href="weather.md">Das Wetter</a> ·
   <a href="vr.md">Virtuelle Realität</a> ·
   <a href="multiplayer.md">Mit Freunden fliegen</a> ·
+  <a href="install.md">Installation</a> ·
   <a href="credits.md">Credits</a>
 </p>
 
@@ -22,9 +23,10 @@
 
 # Die Luftfahrzeuge
 
-22 Segelflugzeuge, vom ältesten zum neuesten. Die Flugleistungen jedes Musters wurden mit seinem Handbuch,
+24 Segelflugzeuge, vom ältesten zum neuesten. Die Flugleistungen jedes Musters wurden mit seinem Handbuch,
 seinem Kennblatt oder seinen Flugversuchen abgeglichen. Die **Gleitzahl** sagt, wie weit es gleitet: Mit Gleitzahl 34
 kommt es für jeden Meter, den es sinkt, 34 m weit.
+Die letzten beiden sind erfunden.
 
 <table>
   <tr>
@@ -69,11 +71,11 @@ kommt es für jeden Meter, den es sinkt, 34 m weit.
   </tr>
   <tr>
     <td width="50%"><img src="../img/duodiscus.jpg" alt="Schempp-Hirth Duo Discus" /></td>
-    <td width="50%"><img src="../img/s10.jpg" alt="Stemme S10-VT" /></td>
+    <td width="50%"><img src="../img/s10.jpg" alt="Stemme S10" /></td>
   </tr>
   <tr>
     <td valign="top"><b>Schempp-Hirth Duo Discus (1993)</b><br />Schempp-Hirth (Kirchheim unter Teck) · der Doppelsitzer, um Streckenflug zu lernen: 20 m Spannweite, Einziehfahrwerk, Wasserballast und Gleitzahl 46 · Start per Winde oder F-Schlepp.</td>
-    <td valign="top"><b>Stemme S10-VT (1998)</b><br />Stemme (Strausberg) · 23-m-Doppelsitzer nebeneinander mit Rotax 914 hinter der Kabine: Der Bug fährt vor, der Propeller entfaltet sich und er startet allein; abgestellt verschwindet er, und es wird mit 50 geglitten – zum Reisen wie zum Segeln · ohne Kupplung: weder Winde noch F-Schlepp.</td>
+    <td valign="top"><b>Stemme S10 (1998)</b><br />Stemme (Strausberg) · 23-m-Doppelsitzer nebeneinander mit dem Motor hinter der Kabine: Der Bug fährt vor, der Propeller entfaltet sich und er startet allein; abgestellt verschwindet er, und es wird mit 50 geglitten – zum Reisen wie zum Segeln · ohne Kupplung: weder Winde noch F-Schlepp.</td>
   </tr>
   <tr>
     <td width="50%"><img src="../img/antares.jpg" alt="Lange Antares 20E" /></td>
@@ -85,18 +87,18 @@ kommt es für jeden Meter, den es sinkt, 34 m weit.
   </tr>
   <tr>
     <td width="50%"><img src="../img/archaeopteryx.jpg" alt="Ruppert Archaeopteryx Race" /></td>
-    <td width="50%"><img src="../img/taurus.jpg" alt="Pipistrel Taurus Electro" /></td>
+    <td width="50%"><img src="../img/taurus.jpg" alt="Pipistrel Taurus" /></td>
   </tr>
   <tr>
     <td valign="top"><b>Ruppert Archaeopteryx Race (2010)</b><br />Ruppert Composite (Schweiz) · 61 kg leichtes Segelflugzeug mit geschlossener Kabine, 13,6 m Spannweite und Gleitzahl 28 · startet im Laufen den Hang hinunter, auf den Schultern getragen, und landet auf den Füßen.</td>
-    <td valign="top"><b>Pipistrel Taurus Electro (2011)</b><br />Pipistrel (Ajdovščina, Slowenien) · Ultraleicht-Doppelsitzer mit Sitzen nebeneinander, 15 m Spannweite und 40-kW-Elektromotor, der hinter der Kabine ausfährt: startet allein, steigt und klappt den Motor weg, um mit 41 zu gleiten.</td>
+    <td valign="top"><b>Pipistrel Taurus (2011)</b><br />Pipistrel (Ajdovščina, Slowenien) · Ultraleicht-Doppelsitzer mit Sitzen nebeneinander, 15 m Spannweite und einem Motor, der hinter der Kabine ausfährt: startet allein, steigt und klappt den Motor weg, um mit 41 zu gleiten.</td>
   </tr>
   <tr>
-    <td width="50%"><img src="../img/discus2fes.jpg" alt="Schempp-Hirth Discus-2c FES" /></td>
+    <td width="50%"><img src="../img/discus2fes.jpg" alt="Schempp-Hirth Discus-2c" /></td>
     <td width="50%"><img src="../img/perlan2.jpg" alt="Perlan 2" /></td>
   </tr>
   <tr>
-    <td valign="top"><b>Schempp-Hirth Discus-2c FES (2015)</b><br />Schempp-Hirth (Kirchheim unter Teck) · 18-m-Einsitzer mit Wasserballast und 22-kW-Elektromotor im Bug mit Faltpropeller: startet nicht allein, bringt dich aber heim, wenn du tief bist · Start per Winde oder F-Schlepp.</td>
+    <td valign="top"><b>Schempp-Hirth Discus-2c (2015)</b><br />Schempp-Hirth (Kirchheim unter Teck) · 18-m-Einsitzer mit Wasserballast und ohne Wölbklappen: leicht zu fliegen und unter den weitesten seiner Klasse. Auch mit Motor startet er nicht allein, bringt dich aber heim, wenn du tief bist · Start per Winde oder F-Schlepp.</td>
     <td valign="top"><b>Perlan 2 (2015)</b><br />Windward Performance (Oregon, USA) · Forschungs-Doppelsitzer mit 25,6 m Spannweite, Druckkabine und runden Fenstern: 2018 stieg er über den Anden allein in der Leewelle auf 76.124 Fuß (23 km) · Start im F-Schlepp oder schon in der Stratosphäre ausgeklinkt.</td>
   </tr>
   <tr>
@@ -115,6 +117,14 @@ kommt es für jeden Meter, den es sinkt, 34 m weit.
     <td valign="top"><b>Jonker JS5 Rey (2023)</b><br />Jonker Sailplanes (Potchefstroom, Südafrika) · 24,2-m-Einsitzer der Offenen Klasse, einer der weitest gleitenden der Welt: Gleitzahl 69, Wölbklappen und 190 Liter Wasser; aus 1000 m Höhe kommt er fast 70 km weit · Start per Winde oder F-Schlepp.</td>
     <td valign="top"><b>AK-X (2026)</b><br />Akaflieg Karlsruhe · 15-m-Nurflügel, in sechzehn Jahren von Studierenden gebaut, Erstflug am 30. September 2026: ohne Leitwerk, gesteuert über die Flügelhinterkante und Seitenruder an den Flügelspitzen; verlangt eine sanfte Hand · Start im Flugzeugschlepp.</td>
   </tr>
+  <tr>
+    <td width="50%"><img src="../img/aguja.jpg" alt="Aguja C18" /></td>
+    <td width="50%"><img src="../img/espectro.jpg" alt="Espectro FW-19" /></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Aguja C18 (2035)</b><br />Für den Simulator erfundenes Segelflugzeug (um 2035) · ein nadeldünner Rumpf mit liegendem Piloten, vorn ein kleiner Flügel für die Höhensteuerung und hinten der große, mit hohen Winglets. Ein Elektropropeller, der sich am Heck einklappt, lässt es selbst starten.</td>
+    <td valign="top"><b>Espectro FW-19 (2055)</b><br />Für den Simulator erfundenes Tarnkappen-Segelflugzeug (um 2055) · ein Nurflügel aus flachen Facetten, ohne Leitwerk und mit gezackter Hinterkante. Ein Computer bewegt die Elevons, und zum Drehen der Nase öffnet er Bremsen an der Flügelspitze.</td>
+  </tr>
 </table>
 
 ## Welches wählen
@@ -130,12 +140,13 @@ kommt es für jeden Meter, den es sinkt, 34 m weit.
 | in jeder Thermik steigen willst | **Ka 8 B**, leicht und langsam |
 | schnell sein und Kilometer machen willst | **LS4**, **ASW 20**, **Discus-2c**, **AS 33**; zu zweit den **Duo Discus** |
 | so weit wie möglich kommen willst | **Nimbus-4** (Gleitzahl 60) und **JS5 Rey** (69) |
-| allein starten willst, ohne Winde und Schleppflugzeug | **Antares**, **Taurus** und **AS 34 Me** mit Elektromotor; **Stemme S10** mit Benzinmotor |
+| allein starten willst, ohne Winde und Schleppflugzeug | **Antares**, **Taurus**, **AS 34 Me** und **Aguja** mit Elektromotor; **Stemme S10** mit Benzinmotor |
 | zu Fuß von einem Berg losziehen willst | **Archaeopteryx** |
 | Kunstflug machen willst | **Swift S-1**, der +10 und −7,5 g aushält |
 | wie in den 30er-Jahren fliegen willst | **SG 38**, im Freien auf einem Balken sitzend, und **Grunau Baby** |
 | in die Stratosphäre steigen willst | **Perlan 2**, mit Druckkabine |
 | etwas ganz anderes willst | **AK-X**, ein Nurflügler ohne Leitwerk |
+| einen Blick in die Zukunft werfen willst (erfunden) | **Aguja**, mit kleinem Flügel vorn und liegendem Piloten, und **Espectro**, ein Tarnkappen-Nurflügler |
 
 ## Ihre Systeme
 

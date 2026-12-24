@@ -13,6 +13,7 @@
   <a href="weather.md">Das Wetter</a> ·
   <a href="vr.md">Virtuelle Realität</a> ·
   <a href="multiplayer.md">Mit Freunden fliegen</a> ·
+  <a href="install.md">Installation</a> ·
   <a href="credits.md">Credits</a>
 </p>
 
@@ -77,8 +78,8 @@ Das Grunau Baby und der SG 38 werden nicht geschleppt: Sie sind zu langsam dafü
 </p>
 
 Wie in den 30er-Jahren: Eine Mannschaft spannt ein Gummiseil, und die **SG 38** schießt von einem Hang gegen den Wind
-davon. Der Flug dauert so lange wie der Hang, ein paar Sekunden oder ein paar Minuten. Sie kann auch an der Winde
-starten.
+davon. Der Flug dauert so lange wie der Hang, ein paar Sekunden oder ein paar Minuten. Auf einer ebenen Bahn
+reicht es nur für einen Sprung: Zum richtigen Fliegen starte vom Hang oder an der Winde.
 
 ## Mit eigenem Motor
 

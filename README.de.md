@@ -9,7 +9,14 @@
 </p>
 
 <p align="center">
-  <b>In Entwicklung.</b> Noch gibt es keine Version zum Herunterladen. Sie wird für Windows, Mac und Linux erscheinen, in sechs Sprachen.
+  <a href="https://github.com/Marius-Romanus/planeador/releases/latest/download/Planeador-Setup.exe"><img src="https://img.shields.io/github/v/release/Marius-Romanus/planeador?style=for-the-badge&label=F%C3%BCr%20Windows%20herunterladen&color=f6c400&labelColor=0d0d0d" alt="Für Windows herunterladen" /></a>
+  <a href="docs/de/install.md#mac"><img src="https://img.shields.io/github/v/release/Marius-Romanus/planeador?style=for-the-badge&label=F%C3%BCr%20Mac%20herunterladen&color=f6c400&labelColor=0d0d0d" alt="Für Mac herunterladen" /></a>
+  <a href="docs/de/install.md#linux"><img src="https://img.shields.io/github/v/release/Marius-Romanus/planeador?style=for-the-badge&label=F%C3%BCr%20Linux%20herunterladen&color=f6c400&labelColor=0d0d0d" alt="Für Linux herunterladen" /></a>
+</p>
+
+<p align="center">
+  Kostenlos · Windows, Mac und Linux · in sechs Sprachen · aktualisiert sich selbst ·
+  <a href="https://github.com/Marius-Romanus/planeador/releases">Versionshinweise</a>
 </p>
 
 <p align="center">
@@ -24,8 +31,9 @@ Ein Segelflugsimulator für alle, die wissen wollen, wie man ein echtes Segelflu
 hinter dem Schleppflugzeug in die Luft, such die Thermik unter den Cumuli, kreise darin, um Höhe zu gewinnen, und komm
 ohne Motor zum Platz zurück.
 
-- **[22 Segelflugzeuge](docs/de/aircraft.md)**, vom Grunau Baby von 1932 bis zum Nurflügler von 2026: für die
-  Schulung, den Wettbewerb und den Kunstflug, mit Elektromotor und eines, das 23 km hoch gestiegen ist.
+- **[24 Segelflugzeuge](docs/de/aircraft.md)**, vom Grunau Baby von 1932 bis zum Nurflügler von 2026: für die
+  Schulung, den Wettbewerb und den Kunstflug, mit Elektromotor, eines, das 23 km hoch gestiegen ist, und
+  zwei erfundene aus der Zukunft.
 - **[Fünf Startarten](docs/de/launch.md)**: an der Winde, im F-Schlepp, am Gummiseil, mit eigenem Motor oder zu Fuß den Hang
   hinunter.
 - **[Thermik, Hangaufwind und Leewelle](docs/de/weather.md)**, je nach Sonne, Wind und Gelände jedes Ortes.
@@ -82,16 +90,16 @@ ohne Motor zum Platz zurück.
     <td align="center" width="25%"><a href="docs/de/aircraft.md"><img src="docs/img/nimbus4.jpg" alt="Schempp-Hirth Nimbus-4" /></a><br /><sub>Schempp-Hirth Nimbus-4</sub></td>
     <td align="center" width="25%"><a href="docs/de/aircraft.md"><img src="docs/img/swift.jpg" alt="Swift S-1" /></a><br /><sub>Swift S-1</sub></td>
     <td align="center" width="25%"><a href="docs/de/aircraft.md"><img src="docs/img/duodiscus.jpg" alt="Schempp-Hirth Duo Discus" /></a><br /><sub>Schempp-Hirth Duo Discus</sub></td>
-    <td align="center" width="25%"><a href="docs/de/aircraft.md"><img src="docs/img/s10.jpg" alt="Stemme S10-VT" /></a><br /><sub>Stemme S10-VT</sub></td>
+    <td align="center" width="25%"><a href="docs/de/aircraft.md"><img src="docs/img/s10.jpg" alt="Stemme S10" /></a><br /><sub>Stemme S10</sub></td>
   </tr>
   <tr>
     <td align="center" width="25%"><a href="docs/de/aircraft.md"><img src="docs/img/antares.jpg" alt="Lange Antares 20E" /></a><br /><sub>Lange Antares 20E</sub></td>
     <td align="center" width="25%"><a href="docs/de/aircraft.md"><img src="docs/img/archaeopteryx_std.jpg" alt="Ruppert Archaeopteryx Standard" /></a><br /><sub>Ruppert Archaeopteryx Standard</sub></td>
     <td align="center" width="25%"><a href="docs/de/aircraft.md"><img src="docs/img/archaeopteryx.jpg" alt="Ruppert Archaeopteryx Race" /></a><br /><sub>Ruppert Archaeopteryx Race</sub></td>
-    <td align="center" width="25%"><a href="docs/de/aircraft.md"><img src="docs/img/taurus.jpg" alt="Pipistrel Taurus Electro" /></a><br /><sub>Pipistrel Taurus Electro</sub></td>
+    <td align="center" width="25%"><a href="docs/de/aircraft.md"><img src="docs/img/taurus.jpg" alt="Pipistrel Taurus" /></a><br /><sub>Pipistrel Taurus</sub></td>
   </tr>
   <tr>
-    <td align="center" width="25%"><a href="docs/de/aircraft.md"><img src="docs/img/discus2fes.jpg" alt="Schempp-Hirth Discus-2c FES" /></a><br /><sub>Schempp-Hirth Discus-2c FES</sub></td>
+    <td align="center" width="25%"><a href="docs/de/aircraft.md"><img src="docs/img/discus2fes.jpg" alt="Schempp-Hirth Discus-2c" /></a><br /><sub>Schempp-Hirth Discus-2c</sub></td>
     <td align="center" width="25%"><a href="docs/de/aircraft.md"><img src="docs/img/perlan2.jpg" alt="Perlan 2" /></a><br /><sub>Perlan 2</sub></td>
     <td align="center" width="25%"><a href="docs/de/aircraft.md"><img src="docs/img/as33.jpg" alt="Schleicher AS 33" /></a><br /><sub>Schleicher AS 33</sub></td>
     <td align="center" width="25%"><a href="docs/de/aircraft.md"><img src="docs/img/as34.jpg" alt="Schleicher AS 34 Me" /></a><br /><sub>Schleicher AS 34 Me</sub></td>
@@ -99,12 +107,23 @@ ohne Motor zum Platz zurück.
   <tr>
     <td align="center" width="25%"><a href="docs/de/aircraft.md"><img src="docs/img/js5.jpg" alt="Jonker JS5 Rey" /></a><br /><sub>Jonker JS5 Rey</sub></td>
     <td align="center" width="25%"><a href="docs/de/aircraft.md"><img src="docs/img/akx.jpg" alt="AK-X" /></a><br /><sub>AK-X</sub></td>
-    <td width="25%"></td>
-    <td width="25%"></td>
+    <td align="center" width="25%"><a href="docs/de/aircraft.md"><img src="docs/img/aguja.jpg" alt="Aguja C18" /></a><br /><sub>Aguja C18</sub></td>
+    <td align="center" width="25%"><a href="docs/de/aircraft.md"><img src="docs/img/espectro.jpg" alt="Espectro FW-19" /></a><br /><sub>Espectro FW-19</sub></td>
   </tr>
 </table>
 
 Klick auf eines, um [sein Datenblatt](docs/de/aircraft.md) zu lesen.
+
+## Installation
+
+**[Lade das Installationsprogramm für Windows herunter](https://github.com/Marius-Romanus/planeador/releases/latest/download/Planeador-Setup.exe)**
+(etwa 160 MB) und führ es aus. Zeigt Windows *„Der Computer wurde durch Windows geschützt“*, klick auf **Weitere
+Informationen → Trotzdem ausführen**: Das erscheint, weil das Installationsprogramm nicht signiert ist.
+
+<a name="mac"></a><a name="linux"></a>
+
+Für **[Mac](docs/de/install.md#mac)** und **[Linux](docs/de/install.md#linux)** und welchen Computer du brauchst, siehe
+[Installation](docs/de/install.md). Und für deinen ersten Start gibt es [fünf Schritte](docs/de/flying.md#dein-erster-flug).
 
 ## Mehr
 
@@ -117,16 +136,19 @@ Klick auf eines, um [sein Datenblatt](docs/de/aircraft.md) zu lesen.
   <a href="docs/de/weather.md">Das Wetter</a> ·
   <a href="docs/de/vr.md">Virtuelle Realität</a> ·
   <a href="docs/de/multiplayer.md">Mit Freunden fliegen</a> ·
+  <a href="docs/de/install.md">Installation</a> ·
   <a href="docs/de/credits.md">Credits</a>
 </p>
 
 ## Die anderen Spiele der Familie
 
-Alle teilen sich dieselbe Welt, dasselbe Wetter und dieselben Räume: Du kannst im Segelflugzeug neben einem Freund
-fliegen, der im Tragschrauber sitzt.
+Alle teilen sich dieselbe Welt, dasselbe Wetter und dieselben Räume, damit jeder mit seinem Luftfahrzeug mitfliegen
+kann. Installierst du mehrere, finden sie sich von selbst, und
+[beim Start wählst du, welches du spielst](docs/de/install.md#wenn-du-mehrere-spiele-hast).
 
 <p align="center">
   <a href="https://github.com/Marius-Romanus/autogiro/blob/main/README.de.md"><img src="docs/img/juego-autogiro-de.png" width="49%" alt="Autogiro (Tragschrauber): 23 Tragschrauber. Kostenlos für Windows, Mac und Linux" /></a>
+  <a href="https://github.com/Marius-Romanus/ultraligero/blob/main/README.de.md"><img src="docs/img/juego-ultraligero-de.png" width="49%" alt="Ultraligero (Ultraleichtflugzeuge): 23 Ultraleichtflugzeuge, von der Demoiselle von 1909 bis zum elektrischen Senkrechtstarter. Kostenlos für Windows, Mac und Linux" /></a>
 </p>
 
 ## Credits und Lizenz
@@ -136,4 +158,4 @@ Dritter stehen unter [Credits](docs/de/credits.md).
 
 Kostenlos zum Spielen, Studieren und Verändern für jeden **nicht kommerziellen** Zweck. Es darf ohne Erlaubnis des
 Autors nicht verkauft oder zum Geldverdienen genutzt werden. *Copyright (c) 2026 Mario (creativecode.es)* ·
-[PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0).
+[vollständige Lizenz](LICENSE) ([PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)).

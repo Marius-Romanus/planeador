@@ -13,6 +13,7 @@
   <a href="weather.md">La météo</a> ·
   <a href="vr.md">Réalité virtuelle</a> ·
   <a href="multiplayer.md">Voler entre amis</a> ·
+  <a href="install.md">Installation</a> ·
   <a href="credits.md">Crédits</a>
 </p>
 
@@ -78,7 +79,8 @@ Le Grunau Baby et le SG 38 ne se remorquent pas : ils sont trop lents pour l'avi
 </p>
 
 Comme dans les années 30 : une équipe tend une corde élastique et le **SG 38** part comme une flèche d'une pente face au
-vent. Le vol dure ce que dure la pente, quelques secondes ou quelques minutes. On peut aussi le lancer au treuil.
+vent. Le vol dure ce que dure la pente, quelques secondes ou quelques minutes. Sur une piste plate, ce n'est qu'un saut : pour voler
+vraiment, partez d'une pente ou au treuil.
 
 ## Avec son moteur
 

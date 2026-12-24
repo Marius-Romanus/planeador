@@ -13,6 +13,7 @@
   <a href="weather.md">El tiempo</a> ·
   <a href="vr.md">Realidad virtual</a> ·
   <b>Volar con amigos</b> ·
+  <a href="install.md">Instalar</a> ·
   <a href="credits.md">Créditos</a>
 </p>
 
@@ -30,8 +31,8 @@ y el tiempo para todos, y cada uno su aparato.
 - **Por Internet**, el juego te explica paso a paso cómo abrir un túnel gratuito de Cloudflare
   (*Multijugador → Jugar por Internet*). Tus amigos pueden entrar incluso sin instalar nada, desde Chrome o
   Edge.
-- **Cada uno con su juego.** Los juegos de la familia comparten salas: en la misma pueden volar autogiros y
-  planeadores.
+- **Cada uno con su juego.** Los juegos de la familia comparten salas: en la misma pueden volar autogiros,
+  planeadores y ultraligeros.
 - **El mismo cielo para todos.** Encontráis las mismas nubes, el mismo viento y las mismas térmicas en el
   mismo sitio.
 - **Chat** con `Intro`.

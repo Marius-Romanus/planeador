@@ -13,6 +13,7 @@
   <a href="weather.md">Il meteo</a> ·
   <a href="vr.md">Realtà virtuale</a> ·
   <a href="multiplayer.md">Volare con gli amici</a> ·
+  <a href="install.md">Installazione</a> ·
   <a href="credits.md">Crediti</a>
 </p>
 
@@ -22,9 +23,10 @@
 
 # I velivoli
 
-22 alianti, dal più antico al più recente. Le prestazioni di ognuno sono state confrontate con il suo
+24 alianti, dal più antico al più recente. Le prestazioni di ognuno sono state confrontate con il suo
 manuale, la sua scheda dati o le sue prove in volo. L'**efficienza** è quanto plana: con efficienza 34, avanza di
 34 m per ogni metro che scende.
+Gli ultimi due sono inventati.
 
 <table>
   <tr>
@@ -69,11 +71,11 @@ manuale, la sua scheda dati o le sue prove in volo. L'**efficienza** è quanto p
   </tr>
   <tr>
     <td width="50%"><img src="../img/duodiscus.jpg" alt="Schempp-Hirth Duo Discus" /></td>
-    <td width="50%"><img src="../img/s10.jpg" alt="Stemme S10-VT" /></td>
+    <td width="50%"><img src="../img/s10.jpg" alt="Stemme S10" /></td>
   </tr>
   <tr>
     <td valign="top"><b>Schempp-Hirth Duo Discus (1993)</b><br />Schempp-Hirth (Kirchheim unter Teck, Germania) · il biposto per imparare ad andare lontano: 20 m di apertura alare, carrello retrattile, zavorra d'acqua ed efficienza 46 · decolla al verricello o al traino.</td>
-    <td valign="top"><b>Stemme S10-VT (1998)</b><br />Stemme (Strausberg, Germania) · biposto affiancato da 23 m con un Rotax 914 dietro la cabina: il muso avanza, l'elica si apre e decolla da solo; ferma, si nasconde e plana con efficienza 50, così serve per viaggiare e per veleggiare · senza gancio: niente verricello né traino.</td>
+    <td valign="top"><b>Stemme S10 (1998)</b><br />Stemme (Strausberg, Germania) · biposto affiancato da 23 m con il motore dietro la cabina: il muso avanza, l'elica si apre e decolla da solo; ferma, si nasconde e plana con efficienza 50, così serve per viaggiare e per veleggiare · senza gancio: niente verricello né traino.</td>
   </tr>
   <tr>
     <td width="50%"><img src="../img/antares.jpg" alt="Lange Antares 20E" /></td>
@@ -85,18 +87,18 @@ manuale, la sua scheda dati o le sue prove in volo. L'**efficienza** è quanto p
   </tr>
   <tr>
     <td width="50%"><img src="../img/archaeopteryx.jpg" alt="Ruppert Archaeopteryx Race" /></td>
-    <td width="50%"><img src="../img/taurus.jpg" alt="Pipistrel Taurus Electro" /></td>
+    <td width="50%"><img src="../img/taurus.jpg" alt="Pipistrel Taurus" /></td>
   </tr>
   <tr>
     <td valign="top"><b>Ruppert Archaeopteryx Race (2010)</b><br />Ruppert Composite (Svizzera) · ultraleggero da 61 kg con cabina chiusa, 13,6 m di apertura ed efficienza 28 · decolla correndo giù per il pendio con il velivolo sulle spalle e atterra a piedi.</td>
-    <td valign="top"><b>Pipistrel Taurus Electro (2011)</b><br />Pipistrel (Ajdovščina, Slovenia) · biposto ultraleggero a posti affiancati, 15 m di apertura alare e un motore elettrico da 40 kW che esce da dietro la cabina: decolla da solo, sale e rientra per planare con efficienza 41.</td>
+    <td valign="top"><b>Pipistrel Taurus (2011)</b><br />Pipistrel (Ajdovščina, Slovenia) · biposto ultraleggero a posti affiancati, 15 m di apertura alare e un motore che esce da dietro la cabina: decolla da solo, sale e rientra per planare con efficienza 41.</td>
   </tr>
   <tr>
-    <td width="50%"><img src="../img/discus2fes.jpg" alt="Schempp-Hirth Discus-2c FES" /></td>
+    <td width="50%"><img src="../img/discus2fes.jpg" alt="Schempp-Hirth Discus-2c" /></td>
     <td width="50%"><img src="../img/perlan2.jpg" alt="Perlan 2" /></td>
   </tr>
   <tr>
-    <td valign="top"><b>Schempp-Hirth Discus-2c FES (2015)</b><br />Schempp-Hirth (Kirchheim unter Teck, Germania) · monoposto da 18 m con zavorra d'acqua e un motore elettrico da 22 kW nel muso, con elica a pale ripiegabili: non decolla da solo, ma se resti basso ti riporta al campo · decolla al verricello o al traino.</td>
+    <td valign="top"><b>Schempp-Hirth Discus-2c (2015)</b><br />Schempp-Hirth (Kirchheim unter Teck, Germania) · monoposto da 18 m con zavorra d'acqua e senza flap: facile da pilotare e tra quelli che arrivano più lontano nella sua classe. Anche con il motore non decolla da solo, ma se resti basso ti riporta al campo · decolla al verricello o al traino.</td>
     <td valign="top"><b>Perlan 2 (2015)</b><br />Windward Performance (Oregon, USA) · biposto da ricerca da 25,6 m con cabina pressurizzata e oblò rotondi: nel 2018 salì a 76.124 piedi (23 km) sopra le Ande, solo con l'onda di montagna · decolla al traino, o si sgancia già nella stratosfera.</td>
   </tr>
   <tr>
@@ -115,6 +117,14 @@ manuale, la sua scheda dati o le sue prove in volo. L'**efficienza** è quanto p
     <td valign="top"><b>Jonker JS5 Rey (2023)</b><br />Jonker Sailplanes (Potchefstroom, Sudafrica) · monoposto di classe libera da 24,2 m, tra quelli che planano di più al mondo: efficienza 69, flap e 190 litri di acqua; da 1000 m di quota arriva a quasi 70 km · decolla al verricello o al traino.</td>
     <td valign="top"><b>AK-X (2026)</b><br />Akaflieg Karlsruhe (Germania) · ala volante da 15 m costruita da studenti in sedici anni, primo volo il 30 settembre 2026: senza coda, si governa con il bordo dell'ala e con timoni alle estremità; vuole mani leggere · decolla al traino di un aereo.</td>
   </tr>
+  <tr>
+    <td width="50%"><img src="../img/aguja.jpg" alt="Aguja C18" /></td>
+    <td width="50%"><img src="../img/espectro.jpg" alt="Espectro FW-19" /></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Aguja C18 (2035)</b><br />Aliante inventato per il simulatore (verso il 2035) · una fusoliera sottilissima con il pilota sdraiato, un'aletta davanti che comanda il beccheggio e l'ala grande dietro, con alte alette alle estremità. Un'elica elettrica che si ripiega in coda lo fa decollare da solo.</td>
+    <td valign="top"><b>Espectro FW-19 (2055)</b><br />Aliante furtivo inventato per il simulatore (verso il 2055) · un'ala volante a facce piane, senza coda e con il bordo d'uscita a dente di sega. Un computer muove gli elevoni e, per girare il muso, apre dei freni all'estremità dell'ala.</td>
+  </tr>
 </table>
 
 ## Quale scegliere
@@ -130,12 +140,13 @@ manuale, la sua scheda dati o le sue prove in volo. L'**efficienza** è quanto p
 | Salire con qualsiasi termica | **Ka 8 B**, leggero e lento |
 | Correre e macinare chilometri | **LS4**, **ASW 20**, **Discus-2c**, **AS 33**; in due a bordo, il **Duo Discus** |
 | Arrivare il più lontano possibile | **Nimbus-4** (efficienza 60) e **JS5 Rey** (69) |
-| Decollare da solo, senza verricello né trainatore | **Antares**, **Taurus** e **AS 34 Me** con motore elettrico; **Stemme S10** con motore a benzina |
+| Decollare da solo, senza verricello né trainatore | **Antares**, **Taurus**, **AS 34 Me** e **Aguja** con motore elettrico; **Stemme S10** con motore a benzina |
 | Partire di corsa da una montagna | **Archaeopteryx** |
 | Fare acrobazia | **Swift S-1**, che regge +10 e −7,5 g |
 | Volare come negli anni 30 | **SG 38**, seduto all'aria su una trave, e **Grunau Baby** |
 | Salire in stratosfera | **Perlan 2**, con cabina pressurizzata |
 | Qualcosa di diverso da tutto | **AK-X**, un'ala volante senza coda |
+| Dare un'occhiata al futuro (inventati) | **Aguja**, con l'ala piccola davanti e il pilota sdraiato, ed **Espectro**, un'ala volante furtiva |
 
 ## I loro sistemi
 

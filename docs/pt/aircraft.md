@@ -13,6 +13,7 @@
   <a href="weather.md">O tempo</a> ·
   <a href="vr.md">Realidade virtual</a> ·
   <a href="multiplayer.md">Voar com amigos</a> ·
+  <a href="install.md">Instalar</a> ·
   <a href="credits.md">Créditos</a>
 </p>
 
@@ -22,9 +23,10 @@
 
 # Os aparelhos
 
-22 planadores, do mais antigo ao mais recente. As prestações de cada um foram confrontadas com o seu
+24 planadores, do mais antigo ao mais recente. As prestações de cada um foram confrontadas com o seu
 manual, a sua ficha de dados ou os seus ensaios em voo. A **fineza** é o que ele plana: com fineza 34, avança 34 m
 por cada metro que desce.
+Os dois últimos são inventados.
 
 <table>
   <tr>
@@ -69,11 +71,11 @@ por cada metro que desce.
   </tr>
   <tr>
     <td width="50%"><img src="../img/duodiscus.jpg" alt="Schempp-Hirth Duo Discus" /></td>
-    <td width="50%"><img src="../img/s10.jpg" alt="Stemme S10-VT" /></td>
+    <td width="50%"><img src="../img/s10.jpg" alt="Stemme S10" /></td>
   </tr>
   <tr>
     <td valign="top"><b>Schempp-Hirth Duo Discus (1993)</b><br />Schempp-Hirth (Kirchheim unter Teck, Alemanha) · o biposto para aprender a fazer quilómetros: 20 m de envergadura, trem retrátil, lastro de água e fineza de 46:1 · lançado por guincho ou por reboque.</td>
-    <td valign="top"><b>Stemme S10-VT (1998)</b><br />Stemme (Strausberg, Alemanha) · biposto lado a lado de 23 m com um Rotax 914 atrás da cabina: o nariz avança, a hélice abre-se e descola sozinho; parada, esconde-se e plana com fineza de 50:1, por isso serve para viajar e para voar em térmicas · sem gancho: nem guincho nem reboque.</td>
+    <td valign="top"><b>Stemme S10 (1998)</b><br />Stemme (Strausberg, Alemanha) · biposto lado a lado de 23 m com o motor atrás da cabina: o nariz avança, a hélice abre-se e descola sozinho; parada, esconde-se e plana com fineza de 50:1, por isso serve para viajar e para voar em térmicas · sem gancho: nem guincho nem reboque.</td>
   </tr>
   <tr>
     <td width="50%"><img src="../img/antares.jpg" alt="Lange Antares 20E" /></td>
@@ -85,18 +87,18 @@ por cada metro que desce.
   </tr>
   <tr>
     <td width="50%"><img src="../img/archaeopteryx.jpg" alt="Ruppert Archaeopteryx Race" /></td>
-    <td width="50%"><img src="../img/taurus.jpg" alt="Pipistrel Taurus Electro" /></td>
+    <td width="50%"><img src="../img/taurus.jpg" alt="Pipistrel Taurus" /></td>
   </tr>
   <tr>
     <td valign="top"><b>Ruppert Archaeopteryx Race (2010)</b><br />Ruppert Composite (Suíça) · ultraleve de 61 kg com cabina fechada, 13,6 m de envergadura e fineza de 28:1 · descola a correr encosta abaixo com ele aos ombros e aterra a pé.</td>
-    <td valign="top"><b>Pipistrel Taurus Electro (2011)</b><br />Pipistrel (Ajdovščina, Eslovénia) · biposto ultraleve com os assentos lado a lado, 15 m de envergadura e um motor elétrico de 40 kW que sai de trás da cabina: descola sozinho, sobe e recolhe-se para planar com fineza de 41:1.</td>
+    <td valign="top"><b>Pipistrel Taurus (2011)</b><br />Pipistrel (Ajdovščina, Eslovénia) · biposto ultraleve com os assentos lado a lado, 15 m de envergadura e um motor que sai de trás da cabina: descola sozinho, sobe e recolhe-se para planar com fineza de 41:1.</td>
   </tr>
   <tr>
-    <td width="50%"><img src="../img/discus2fes.jpg" alt="Schempp-Hirth Discus-2c FES" /></td>
+    <td width="50%"><img src="../img/discus2fes.jpg" alt="Schempp-Hirth Discus-2c" /></td>
     <td width="50%"><img src="../img/perlan2.jpg" alt="Perlan 2" /></td>
   </tr>
   <tr>
-    <td valign="top"><b>Schempp-Hirth Discus-2c FES (2015)</b><br />Schempp-Hirth (Kirchheim unter Teck, Alemanha) · monolugar de 18 m com lastro de água e um motor elétrico de 22 kW no nariz, com hélice de pás dobráveis: não descola sozinho, mas se ficares baixo leva-te de volta ao campo · lançado por guincho ou por reboque.</td>
+    <td valign="top"><b>Schempp-Hirth Discus-2c (2015)</b><br />Schempp-Hirth (Kirchheim unter Teck, Alemanha) · monolugar de 18 m com lastro de água e sem flaps: fácil de pilotar e dos que mais longe chegam na sua classe. Mesmo com motor não descola sozinho, mas se ficares baixo leva-te de volta ao campo · lançado por guincho ou por reboque.</td>
     <td valign="top"><b>Perlan 2 (2015)</b><br />Windward Performance (Oregon, EUA) · biposto de investigação de 25,6 m com cabina pressurizada e janelas redondas: em 2018 subiu a 76 124 pés (23 km) sobre os Andes, só com a onda de montanha · lançado por reboque, ou largado já na estratosfera.</td>
   </tr>
   <tr>
@@ -115,6 +117,14 @@ por cada metro que desce.
     <td valign="top"><b>Jonker JS5 Rey (2023)</b><br />Jonker Sailplanes (Potchefstroom, África do Sul) · monolugar de classe aberta de 24,2 m, dos que mais planam no mundo: fineza de 69:1, flaps e 190 litros de água; de 1000 m de altura chega a quase 70 km · lançado por guincho ou por reboque.</td>
     <td valign="top"><b>AK-X (2026)</b><br />Akaflieg Karlsruhe (Alemanha) · asa voadora de 15 m construída por estudantes durante dezasseis anos, com primeiro voo a 30 de setembro de 2026: sem cauda, governa-se com o bordo da asa e com lemes nas pontas; pede mãos suaves · descola rebocado por uma avioneta.</td>
   </tr>
+  <tr>
+    <td width="50%"><img src="../img/aguja.jpg" alt="Aguja C18" /></td>
+    <td width="50%"><img src="../img/espectro.jpg" alt="Espectro FW-19" /></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Aguja C18 (2035)</b><br />Planador inventado para o simulador (por volta de 2035) · uma fuselagem finíssima com o piloto deitado, uma asinha à frente que comanda a arfagem e a asa grande atrás, com aletas altas nas pontas. Uma hélice elétrica que se dobra na cauda fá-lo descolar sozinho.</td>
+    <td valign="top"><b>Espectro FW-19 (2055)</b><br />Planador furtivo inventado para o simulador (por volta de 2055) · uma asa voadora de faces planas, sem cauda e com o bordo de fuga em serra. Um computador move os elevões e, para virar o nariz, abre travões na ponta da asa.</td>
+  </tr>
 </table>
 
 ## Qual escolher
@@ -130,12 +140,13 @@ por cada metro que desce.
 | Subir com qualquer térmica | **Ka 8 B**, leve e lento |
 | Andar depressa e fazer quilómetros | **LS4**, **ASW 20**, **Discus-2c**, **AS 33**; com dois a bordo, o **Duo Discus** |
 | Chegar o mais longe possível | **Nimbus-4** (fineza 60) e **JS5 Rey** (69) |
-| Descolar sozinho, sem guincho nem avião rebocador | **Antares**, **Taurus** e **AS 34 Me** com motor elétrico; **Stemme S10** com motor a gasolina |
+| Descolar sozinho, sem guincho nem avião rebocador | **Antares**, **Taurus**, **AS 34 Me** e **Aguja** com motor elétrico; **Stemme S10** com motor a gasolina |
 | Sair a pé de uma montanha | **Archaeopteryx** |
 | Fazer acrobacia | **Swift S-1**, que aguenta +10 e −7,5 g |
 | Voar como nos anos 30 | **SG 38**, sentado ao ar livre numa viga, e **Grunau Baby** |
 | Subir à estratosfera | **Perlan 2**, com cabina pressurizada |
 | Algo diferente de tudo | **AK-X**, uma asa voadora sem cauda |
+| Espreitar o futuro (inventados) | **Aguja**, com a asa pequena à frente e o piloto deitado, e **Espectro**, uma asa voadora furtiva |
 
 ## Os seus sistemas
 

@@ -13,6 +13,7 @@
   <a href="weather.md">Il meteo</a> ·
   <a href="vr.md">Realtà virtuale</a> ·
   <a href="multiplayer.md">Volare con gli amici</a> ·
+  <a href="install.md">Installazione</a> ·
   <a href="credits.md">Crediti</a>
 </p>
 
@@ -193,10 +194,13 @@ nove di sera e poche a notte fonda. *Menu → Scenario → Traffico* toglie i ve
 
 ## Traffico aereo negli aerodromi
 
-All'aerodromo da cui parti, e a quelli vicini, ci sono altri autogiri: parcheggiati, in rullaggio verso la testata
+All'aerodromo da cui parti, e a quelli vicini, ci sono altri velivoli: parcheggiati, in rullaggio verso la testata
 che il vento richiede, in decollo e in circuito. Si comportano come in un campo senza torre: nessuno entra in pista
 se è occupata, aspettano, allungano il sottovento per fare spazio e riattaccano se serve. Trattano te come uno di
 loro.
+
+Volano autogiri, ultraleggeri e l'aliante a motore Taurus, con gli stessi modelli che piloti tu. Sono anche quelli che
+vedrai parcheggiati negli aerodromi.
 
 Sentirai i loro motori quando passano e le loro chiamate radio («Traffico Casarrubios, EC-GK9, sottovento sinistro pista 26,
 per tocca e riparti»), con la fraseologia e la voce di ogni paese. Volano solo di giorno e con bel tempo, e puoi

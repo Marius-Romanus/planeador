@@ -13,6 +13,7 @@
   <a href="weather.md">El tiempo</a> ·
   <a href="vr.md">Realidad virtual</a> ·
   <a href="multiplayer.md">Volar con amigos</a> ·
+  <a href="install.md">Instalar</a> ·
   <a href="credits.md">Créditos</a>
 </p>
 
@@ -196,10 +197,13 @@ farolas y las ventanas siguen.
 
 ## Tráfico aéreo en los aeródromos
 
-En el aeródromo del que sales, y en los que tengas cerca, hay otros autogiros: aparcados, rodando a la cabecera
+En el aeródromo del que sales, y en los que tengas cerca, hay otros aparatos: aparcados, rodando a la cabecera
 que toque según el viento, despegando y haciendo circuitos. Se comportan como en un campo sin torre: nadie entra
 en pista si está ocupada, esperan, alargan el viento en cola para dejar hueco y frustran si hace falta. A ti te
 tratan como a uno más.
+
+Vuelan autogiros, ultraligeros y el planeador con motor Taurus, con los mismos modelos que pilotas tú. Son también los
+que verás aparcados en los aeródromos.
 
 Oirás sus motores al pasar y sus llamadas por radio («Casarrubios, EC-GK9, viento en cola izquierda pista 26,
 para toma y despegue»), con la fraseología y la voz de cada país. Solo vuelan de día y con buen tiempo, y se

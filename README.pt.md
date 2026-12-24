@@ -9,7 +9,14 @@
 </p>
 
 <p align="center">
-  <b>Em desenvolvimento.</b> Ainda não há versão para descarregar. Vai ser para Windows, Mac e Linux, em seis idiomas.
+  <a href="https://github.com/Marius-Romanus/planeador/releases/latest/download/Planeador-Setup.exe"><img src="https://img.shields.io/github/v/release/Marius-Romanus/planeador?style=for-the-badge&label=Descarregar%20para%20Windows&color=f6c400&labelColor=0d0d0d" alt="Descarregar para Windows" /></a>
+  <a href="docs/pt/install.md#mac"><img src="https://img.shields.io/github/v/release/Marius-Romanus/planeador?style=for-the-badge&label=Descarregar%20para%20Mac&color=f6c400&labelColor=0d0d0d" alt="Descarregar para Mac" /></a>
+  <a href="docs/pt/install.md#linux"><img src="https://img.shields.io/github/v/release/Marius-Romanus/planeador?style=for-the-badge&label=Descarregar%20para%20Linux&color=f6c400&labelColor=0d0d0d" alt="Descarregar para Linux" /></a>
+</p>
+
+<p align="center">
+  Grátis · Windows, Mac e Linux · em seis idiomas · atualiza-se sozinho ·
+  <a href="https://github.com/Marius-Romanus/planeador/releases">novidades</a>
 </p>
 
 <p align="center">
@@ -24,8 +31,8 @@ Um simulador de voo à vela para quem quer saber como se voa um planador a séri
 avião rebocador, procura as térmicas por baixo dos cúmulos, enrola dentro delas para ganhar altura e volta ao
 campo sem motor.
 
-- **[22 planadores](docs/pt/aircraft.md)**, de um Grunau Baby de 1932 a uma asa voadora de 2026: de instrução,
-  de competição, acrobáticos, com motor elétrico e um que já subiu a 23 km.
+- **[24 planadores](docs/pt/aircraft.md)**, de um Grunau Baby de 1932 a uma asa voadora de 2026: de instrução,
+  de competição, acrobáticos, com motor elétrico, um que já subiu a 23 km e dois inventados, do futuro.
 - **[Cinco formas de descolar](docs/pt/launch.md)**: com guincho, rebocado, com elásticos, com o próprio motor ou a
   correr encosta abaixo.
 - **[Térmicas, encostas e onda de montanha](docs/pt/weather.md)**, conforme o sol, o vento e o relevo de cada local.
@@ -82,16 +89,16 @@ campo sem motor.
     <td align="center" width="25%"><a href="docs/pt/aircraft.md"><img src="docs/img/nimbus4.jpg" alt="Schempp-Hirth Nimbus-4" /></a><br /><sub>Schempp-Hirth Nimbus-4</sub></td>
     <td align="center" width="25%"><a href="docs/pt/aircraft.md"><img src="docs/img/swift.jpg" alt="Swift S-1" /></a><br /><sub>Swift S-1</sub></td>
     <td align="center" width="25%"><a href="docs/pt/aircraft.md"><img src="docs/img/duodiscus.jpg" alt="Schempp-Hirth Duo Discus" /></a><br /><sub>Schempp-Hirth Duo Discus</sub></td>
-    <td align="center" width="25%"><a href="docs/pt/aircraft.md"><img src="docs/img/s10.jpg" alt="Stemme S10-VT" /></a><br /><sub>Stemme S10-VT</sub></td>
+    <td align="center" width="25%"><a href="docs/pt/aircraft.md"><img src="docs/img/s10.jpg" alt="Stemme S10" /></a><br /><sub>Stemme S10</sub></td>
   </tr>
   <tr>
     <td align="center" width="25%"><a href="docs/pt/aircraft.md"><img src="docs/img/antares.jpg" alt="Lange Antares 20E" /></a><br /><sub>Lange Antares 20E</sub></td>
     <td align="center" width="25%"><a href="docs/pt/aircraft.md"><img src="docs/img/archaeopteryx_std.jpg" alt="Ruppert Archaeopteryx Standard" /></a><br /><sub>Ruppert Archaeopteryx Standard</sub></td>
     <td align="center" width="25%"><a href="docs/pt/aircraft.md"><img src="docs/img/archaeopteryx.jpg" alt="Ruppert Archaeopteryx Race" /></a><br /><sub>Ruppert Archaeopteryx Race</sub></td>
-    <td align="center" width="25%"><a href="docs/pt/aircraft.md"><img src="docs/img/taurus.jpg" alt="Pipistrel Taurus Electro" /></a><br /><sub>Pipistrel Taurus Electro</sub></td>
+    <td align="center" width="25%"><a href="docs/pt/aircraft.md"><img src="docs/img/taurus.jpg" alt="Pipistrel Taurus" /></a><br /><sub>Pipistrel Taurus</sub></td>
   </tr>
   <tr>
-    <td align="center" width="25%"><a href="docs/pt/aircraft.md"><img src="docs/img/discus2fes.jpg" alt="Schempp-Hirth Discus-2c FES" /></a><br /><sub>Schempp-Hirth Discus-2c FES</sub></td>
+    <td align="center" width="25%"><a href="docs/pt/aircraft.md"><img src="docs/img/discus2fes.jpg" alt="Schempp-Hirth Discus-2c" /></a><br /><sub>Schempp-Hirth Discus-2c</sub></td>
     <td align="center" width="25%"><a href="docs/pt/aircraft.md"><img src="docs/img/perlan2.jpg" alt="Perlan 2" /></a><br /><sub>Perlan 2</sub></td>
     <td align="center" width="25%"><a href="docs/pt/aircraft.md"><img src="docs/img/as33.jpg" alt="Schleicher AS 33" /></a><br /><sub>Schleicher AS 33</sub></td>
     <td align="center" width="25%"><a href="docs/pt/aircraft.md"><img src="docs/img/as34.jpg" alt="Schleicher AS 34 Me" /></a><br /><sub>Schleicher AS 34 Me</sub></td>
@@ -99,12 +106,23 @@ campo sem motor.
   <tr>
     <td align="center" width="25%"><a href="docs/pt/aircraft.md"><img src="docs/img/js5.jpg" alt="Jonker JS5 Rey" /></a><br /><sub>Jonker JS5 Rey</sub></td>
     <td align="center" width="25%"><a href="docs/pt/aircraft.md"><img src="docs/img/akx.jpg" alt="AK-X" /></a><br /><sub>AK-X</sub></td>
-    <td width="25%"></td>
-    <td width="25%"></td>
+    <td align="center" width="25%"><a href="docs/pt/aircraft.md"><img src="docs/img/aguja.jpg" alt="Aguja C18" /></a><br /><sub>Aguja C18</sub></td>
+    <td align="center" width="25%"><a href="docs/pt/aircraft.md"><img src="docs/img/espectro.jpg" alt="Espectro FW-19" /></a><br /><sub>Espectro FW-19</sub></td>
   </tr>
 </table>
 
 Clica em qualquer um para ler [a sua ficha](docs/pt/aircraft.md).
+
+## Instalar
+
+**[Descarrega o instalador para Windows](https://github.com/Marius-Romanus/planeador/releases/latest/download/Planeador-Setup.exe)**
+(cerca de 160 MB) e executa-o. Se o Windows mostrar *«O Windows protegeu o computador»*, clica em **Mais
+informações → Executar mesmo assim**: aparece porque o instalador não está assinado.
+
+<a name="mac"></a><a name="linux"></a>
+
+Para **[Mac](docs/pt/install.md#mac)** e **[Linux](docs/pt/install.md#linux)**, e o computador de que precisas, vê
+[Instalar](docs/pt/install.md). E para a tua primeira descolagem, [cinco passos](docs/pt/flying.md#o-teu-primeiro-voo).
 
 ## Mais
 
@@ -117,16 +135,18 @@ Clica em qualquer um para ler [a sua ficha](docs/pt/aircraft.md).
   <a href="docs/pt/weather.md">O tempo</a> ·
   <a href="docs/pt/vr.md">Realidade virtual</a> ·
   <a href="docs/pt/multiplayer.md">Voar com amigos</a> ·
+  <a href="docs/pt/install.md">Instalar</a> ·
   <a href="docs/pt/credits.md">Créditos</a>
 </p>
 
 ## Os outros jogos da família
 
-Todos partilham o mesmo mundo, o mesmo tempo e as mesmas salas: podes voar de planador ao lado de um amigo que vai
-em autogiro.
+Todos partilham o mesmo mundo, o mesmo tempo e as mesmas salas, para voarem juntos, cada um com o seu aparelho. Se
+instalares mais do que um, encontram-se sozinhos e [ao abri-los escolhes qual jogar](docs/pt/install.md#se-tiveres-vários-jogos).
 
 <p align="center">
   <a href="https://github.com/Marius-Romanus/autogiro/blob/main/README.pt.md"><img src="docs/img/juego-autogiro-pt.png" width="49%" alt="Autogiro: 23 autogiros. Grátis para Windows, Mac e Linux" /></a>
+  <a href="https://github.com/Marius-Romanus/ultraligero/blob/main/README.pt.md"><img src="docs/img/juego-ultraligero-pt.png" width="49%" alt="Ultraligero (ultraleves): 23 ultraleves, da Demoiselle de 1909 a um elétrico que descola na vertical. Grátis para Windows, Mac e Linux" /></a>
 </p>
 
 ## Créditos e licença
@@ -136,4 +156,4 @@ bibliotecas de terceiros estão em [Créditos](docs/pt/credits.md).
 
 Grátis para jogar, estudar e modificar para qualquer fim **não comercial**. Não é permitido vendê-lo nem usá-lo
 para ganhar dinheiro sem autorização do autor. *Copyright (c) 2026 Mario (creativecode.es)* ·
-[PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0).
+[licença completa](LICENSE) ([PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)).

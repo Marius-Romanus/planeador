@@ -13,6 +13,7 @@
   <a href="weather.md">El tiempo</a> ·
   <a href="vr.md">Realidad virtual</a> ·
   <a href="multiplayer.md">Volar con amigos</a> ·
+  <a href="install.md">Instalar</a> ·
   <a href="credits.md">Créditos</a>
 </p>
 
@@ -75,7 +76,8 @@ El Grunau Baby y el SG 38 no se remolcan: son demasiado lentos para ella. El AK-
 </p>
 
 Como en los años 30: una cuadrilla estira una cuerda de goma y el **SG 38** sale disparado por una ladera de cara al
-viento. El vuelo dura lo que dura la ladera, unos segundos o unos minutos. También se puede lanzar con torno.
+viento. El vuelo dura lo que dura la ladera, unos segundos o unos minutos. En una pista llana solo da para un salto: para volar de verdad, sal de una ladera o con el
+torno.
 
 ## Con su motor
 

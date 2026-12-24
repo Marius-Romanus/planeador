@@ -13,6 +13,7 @@
   <a href="weather.md">Das Wetter</a> ·
   <a href="vr.md">Virtuelle Realität</a> ·
   <a href="multiplayer.md">Mit Freunden fliegen</a> ·
+  <a href="install.md">Installation</a> ·
   <a href="credits.md">Credits</a>
 </p>
 
@@ -196,10 +197,13 @@ entfernt die Fahrzeuge; Straßenlaternen und Fenster bleiben.
 
 ## Flugverkehr an den Flugplätzen
 
-Auf dem Flugplatz, von dem du startest, und auf denen in der Nähe gibt es andere Tragschrauber: abgestellt, rollend zu
+Auf dem Flugplatz, von dem du startest, und auf denen in der Nähe gibt es andere Luftfahrzeuge: abgestellt, rollend zu
 dem Pistenende, das der Wind verlangt, beim Start und auf Platzrunden. Sie verhalten sich wie auf einem Platz ohne
 Tower: Niemand rollt auf die Piste, solange sie belegt ist, sie warten, verlängern den Gegenanflug, um Platz zu
 machen, und starten durch, wenn es sein muss. Dich behandeln sie wie einen weiteren Piloten.
+
+Es fliegen Tragschrauber, Ultraleichtflugzeuge und der Motorsegler Taurus, mit denselben Modellen, die du selbst fliegst.
+Sie sind es auch, die du auf den Flugplätzen abgestellt siehst.
 
 Du hörst ihre Motoren, wenn sie vorbeifliegen, und ihre Funksprüche („Casarrubios Radio, EC-GK9, im linken Gegenanflug
 Piste 26, zum Aufsetzen und Durchstarten“), mit der Phraseologie und der Stimme jedes Landes. Sie fliegen nur bei

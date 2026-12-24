@@ -13,6 +13,7 @@
   <a href="weather.md">The weather</a> ·
   <a href="vr.md">Virtual reality</a> ·
   <a href="multiplayer.md">Fly with friends</a> ·
+  <a href="install.md">Install</a> ·
   <a href="credits.md">Credits</a>
 </p>
 
@@ -78,7 +79,8 @@ The Grunau Baby and the SG 38 are not aerotowed: they are too slow for it. The A
 </p>
 
 As in the 1930s: a crew stretches a rubber rope and the **SG 38** shoots off a slope facing into wind. The flight
-lasts as long as the slope allows, a few seconds or a few minutes. It can also be winch-launched.
+lasts as long as the slope allows, a few seconds or a few minutes. On a flat runway it only gives a hop: to really fly, start from a slope or
+use the winch.
 
 ## On its own power
 

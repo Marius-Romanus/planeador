@@ -11,7 +11,14 @@
 </p>
 
 <p align="center">
-  <b>En desarrollo.</b> Todavía no hay versión para descargar. Será para Windows, Mac y Linux, en seis idiomas.
+  <a href="https://github.com/Marius-Romanus/planeador/releases/latest/download/Planeador-Setup.exe"><img src="https://img.shields.io/github/v/release/Marius-Romanus/planeador?style=for-the-badge&label=Descargar%20para%20Windows&color=f6c400&labelColor=0d0d0d" alt="Descargar para Windows" /></a>
+  <a href="docs/es/install.md#mac"><img src="https://img.shields.io/github/v/release/Marius-Romanus/planeador?style=for-the-badge&label=Descargar%20para%20Mac&color=f6c400&labelColor=0d0d0d" alt="Descargar para Mac" /></a>
+  <a href="docs/es/install.md#linux"><img src="https://img.shields.io/github/v/release/Marius-Romanus/planeador?style=for-the-badge&label=Descargar%20para%20Linux&color=f6c400&labelColor=0d0d0d" alt="Descargar para Linux" /></a>
+</p>
+
+<p align="center">
+  Gratis · Windows, Mac y Linux · en seis idiomas · se actualiza solo ·
+  <a href="https://github.com/Marius-Romanus/planeador/releases">novedades</a>
 </p>
 
 <p align="center">
@@ -26,8 +33,9 @@ Un simulador de vuelo a vela para quien quiera saber cómo se vuela un planeador
 de la avioneta, busca las térmicas bajo los cúmulos, vira dentro de ellas para ganar altura y vuelve al campo sin
 motor.
 
-- **[22 planeadores](docs/es/aircraft.md)**, de un Grunau Baby de 1932 a un ala volante de 2026: de escuela, de
-  competición, acrobáticos, con motor eléctrico y uno que ha subido a 23 km.
+- **[24 planeadores](docs/es/aircraft.md)**, de un Grunau Baby de 1932 a un ala volante de 2026: de escuela, de
+  competición, acrobáticos, con motor eléctrico, uno que ha subido a 23 km y dos inventados del
+  futuro.
 - **[Cinco formas de despegar](docs/es/launch.md)**: con torno, remolcado, con gomas, con su propio motor o corriendo ladera
   abajo.
 - **[Térmicas, laderas y onda de montaña](docs/es/weather.md)**, según el sol, el viento y el relieve de cada sitio.
@@ -84,16 +92,16 @@ motor.
     <td align="center" width="25%"><a href="docs/es/aircraft.md"><img src="docs/img/nimbus4.jpg" alt="Schempp-Hirth Nimbus-4" /></a><br /><sub>Schempp-Hirth Nimbus-4</sub></td>
     <td align="center" width="25%"><a href="docs/es/aircraft.md"><img src="docs/img/swift.jpg" alt="Swift S-1" /></a><br /><sub>Swift S-1</sub></td>
     <td align="center" width="25%"><a href="docs/es/aircraft.md"><img src="docs/img/duodiscus.jpg" alt="Schempp-Hirth Duo Discus" /></a><br /><sub>Schempp-Hirth Duo Discus</sub></td>
-    <td align="center" width="25%"><a href="docs/es/aircraft.md"><img src="docs/img/s10.jpg" alt="Stemme S10-VT" /></a><br /><sub>Stemme S10-VT</sub></td>
+    <td align="center" width="25%"><a href="docs/es/aircraft.md"><img src="docs/img/s10.jpg" alt="Stemme S10" /></a><br /><sub>Stemme S10</sub></td>
   </tr>
   <tr>
     <td align="center" width="25%"><a href="docs/es/aircraft.md"><img src="docs/img/antares.jpg" alt="Lange Antares 20E" /></a><br /><sub>Lange Antares 20E</sub></td>
     <td align="center" width="25%"><a href="docs/es/aircraft.md"><img src="docs/img/archaeopteryx_std.jpg" alt="Ruppert Archaeopteryx Standard" /></a><br /><sub>Ruppert Archaeopteryx Standard</sub></td>
     <td align="center" width="25%"><a href="docs/es/aircraft.md"><img src="docs/img/archaeopteryx.jpg" alt="Ruppert Archaeopteryx Race" /></a><br /><sub>Ruppert Archaeopteryx Race</sub></td>
-    <td align="center" width="25%"><a href="docs/es/aircraft.md"><img src="docs/img/taurus.jpg" alt="Pipistrel Taurus Electro" /></a><br /><sub>Pipistrel Taurus Electro</sub></td>
+    <td align="center" width="25%"><a href="docs/es/aircraft.md"><img src="docs/img/taurus.jpg" alt="Pipistrel Taurus" /></a><br /><sub>Pipistrel Taurus</sub></td>
   </tr>
   <tr>
-    <td align="center" width="25%"><a href="docs/es/aircraft.md"><img src="docs/img/discus2fes.jpg" alt="Schempp-Hirth Discus-2c FES" /></a><br /><sub>Schempp-Hirth Discus-2c FES</sub></td>
+    <td align="center" width="25%"><a href="docs/es/aircraft.md"><img src="docs/img/discus2fes.jpg" alt="Schempp-Hirth Discus-2c" /></a><br /><sub>Schempp-Hirth Discus-2c</sub></td>
     <td align="center" width="25%"><a href="docs/es/aircraft.md"><img src="docs/img/perlan2.jpg" alt="Perlan 2" /></a><br /><sub>Perlan 2</sub></td>
     <td align="center" width="25%"><a href="docs/es/aircraft.md"><img src="docs/img/as33.jpg" alt="Schleicher AS 33" /></a><br /><sub>Schleicher AS 33</sub></td>
     <td align="center" width="25%"><a href="docs/es/aircraft.md"><img src="docs/img/as34.jpg" alt="Schleicher AS 34 Me" /></a><br /><sub>Schleicher AS 34 Me</sub></td>
@@ -101,12 +109,23 @@ motor.
   <tr>
     <td align="center" width="25%"><a href="docs/es/aircraft.md"><img src="docs/img/js5.jpg" alt="Jonker JS5 Rey" /></a><br /><sub>Jonker JS5 Rey</sub></td>
     <td align="center" width="25%"><a href="docs/es/aircraft.md"><img src="docs/img/akx.jpg" alt="AK-X" /></a><br /><sub>AK-X</sub></td>
-    <td width="25%"></td>
-    <td width="25%"></td>
+    <td align="center" width="25%"><a href="docs/es/aircraft.md"><img src="docs/img/aguja.jpg" alt="Aguja C18" /></a><br /><sub>Aguja C18</sub></td>
+    <td align="center" width="25%"><a href="docs/es/aircraft.md"><img src="docs/img/espectro.jpg" alt="Espectro FW-19" /></a><br /><sub>Espectro FW-19</sub></td>
   </tr>
 </table>
 
 Pulsa en cualquiera para leer [su ficha](docs/es/aircraft.md).
+
+## Instalar
+
+**[Descarga el instalador para Windows](https://github.com/Marius-Romanus/planeador/releases/latest/download/Planeador-Setup.exe)**
+(unos 160 MB) y ábrelo. Si Windows avisa con *«Windows protegió su PC»*, pulsa **Más información → Ejecutar de
+todas formas**: sale porque el instalador no está firmado.
+
+<a name="mac"></a><a name="linux"></a>
+
+Para **[Mac](docs/es/install.md#mac)** y **[Linux](docs/es/install.md#linux)**, y qué ordenador hace falta, en
+[Instalar](docs/es/install.md). Y para tu primer despegue, [cinco pasos](docs/es/flying.md#tu-primer-vuelo).
 
 ## Más
 
@@ -119,16 +138,18 @@ Pulsa en cualquiera para leer [su ficha](docs/es/aircraft.md).
   <a href="docs/es/weather.md">El tiempo</a> ·
   <a href="docs/es/vr.md">Realidad virtual</a> ·
   <a href="docs/es/multiplayer.md">Volar con amigos</a> ·
+  <a href="docs/es/install.md">Instalar</a> ·
   <a href="docs/es/credits.md">Créditos</a>
 </p>
 
 ## Los otros juegos de la familia
 
-Todos comparten el mismo mundo, el mismo tiempo y las mismas salas: puedes volar en planeador junto a un amigo que va
-en autogiro.
+Todos comparten el mismo mundo, el mismo tiempo y las mismas salas, para volar juntos cada uno con su aparato. Si
+instalas más de uno, se encuentran solos y [al abrirlos eliges a cuál jugar](docs/es/install.md#si-tienes-varios-juegos).
 
 <p align="center">
   <a href="https://github.com/Marius-Romanus/autogiro"><img src="docs/img/juego-autogiro.png" width="49%" alt="Autogiro: 23 autogiros. Gratis para Windows, Mac y Linux" /></a>
+  <a href="https://github.com/Marius-Romanus/ultraligero"><img src="docs/img/juego-ultraligero.png" width="49%" alt="Ultraligero: 23 ultraligeros, de la Demoiselle de 1909 a uno eléctrico que despega en vertical. Gratis para Windows, Mac y Linux" /></a>
 </p>
 
 ## Créditos y licencia
@@ -138,7 +159,7 @@ bibliotecas de terceros están en [Créditos](docs/es/credits.md).
 
 Gratis para jugar, estudiar y modificar con cualquier fin **no comercial**. No se permite venderlo ni usarlo para
 ganar dinero sin permiso del autor. *Copyright (c) 2026 Mario (creativecode.es)* ·
-[PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0).
+[licencia completa](LICENSE) ([PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)).
 
 ---
 
@@ -153,8 +174,14 @@ ganar dinero sin permiso del autor. *Copyright (c) 2026 Mario (creativecode.es)*
 </p>
 
 <p align="center">
-  <b>In development.</b> There is no version to download yet. It will be for Windows, Mac and Linux, in six
-  languages.
+  <a href="https://github.com/Marius-Romanus/planeador/releases/latest/download/Planeador-Setup.exe"><img src="https://img.shields.io/github/v/release/Marius-Romanus/planeador?style=for-the-badge&label=Download%20for%20Windows&color=f6c400&labelColor=0d0d0d" alt="Download for Windows" /></a>
+  <a href="docs/en/install.md#mac"><img src="https://img.shields.io/github/v/release/Marius-Romanus/planeador?style=for-the-badge&label=Download%20for%20Mac&color=f6c400&labelColor=0d0d0d" alt="Download for Mac" /></a>
+  <a href="docs/en/install.md#linux"><img src="https://img.shields.io/github/v/release/Marius-Romanus/planeador?style=for-the-badge&label=Download%20for%20Linux&color=f6c400&labelColor=0d0d0d" alt="Download for Linux" /></a>
+</p>
+
+<p align="center">
+  Free · Windows, Mac and Linux · in six languages · updates itself ·
+  <a href="https://github.com/Marius-Romanus/planeador/releases">release notes</a>
 </p>
 
 <p align="center">
@@ -168,8 +195,8 @@ ganar dinero sin permiso del autor. *Copyright (c) 2026 Mario (creativecode.es)*
 A gliding simulator for anyone who wants to know how a real glider flies. Go up on the winch or behind the tug,
 look for thermals under the cumulus, circle in them to climb, and come back to the field with no engine.
 
-- **[22 gliders](docs/en/aircraft.md)**, from a 1932 Grunau Baby to a 2026 flying wing: trainers, racers,
-  aerobatic ones, electric-powered ones and one that has climbed to 23 km.
+- **[24 gliders](docs/en/aircraft.md)**, from a 1932 Grunau Baby to a 2026 flying wing: trainers, racers,
+  aerobatic ones, electric-powered ones, one that has climbed to 23 km and two invented ones from the future.
 - **[Five ways to launch](docs/en/launch.md)**: winch, aerotow, bungee, its own engine or running down a slope.
 - **[Thermals, ridges and mountain wave](docs/en/weather.md)**, according to the sun, the wind and the terrain of each
   place.
@@ -227,16 +254,16 @@ look for thermals under the cumulus, circle in them to climb, and come back to t
     <td align="center" width="25%"><a href="docs/en/aircraft.md"><img src="docs/img/nimbus4.jpg" alt="Schempp-Hirth Nimbus-4" /></a><br /><sub>Schempp-Hirth Nimbus-4</sub></td>
     <td align="center" width="25%"><a href="docs/en/aircraft.md"><img src="docs/img/swift.jpg" alt="Swift S-1" /></a><br /><sub>Swift S-1</sub></td>
     <td align="center" width="25%"><a href="docs/en/aircraft.md"><img src="docs/img/duodiscus.jpg" alt="Schempp-Hirth Duo Discus" /></a><br /><sub>Schempp-Hirth Duo Discus</sub></td>
-    <td align="center" width="25%"><a href="docs/en/aircraft.md"><img src="docs/img/s10.jpg" alt="Stemme S10-VT" /></a><br /><sub>Stemme S10-VT</sub></td>
+    <td align="center" width="25%"><a href="docs/en/aircraft.md"><img src="docs/img/s10.jpg" alt="Stemme S10" /></a><br /><sub>Stemme S10</sub></td>
   </tr>
   <tr>
     <td align="center" width="25%"><a href="docs/en/aircraft.md"><img src="docs/img/antares.jpg" alt="Lange Antares 20E" /></a><br /><sub>Lange Antares 20E</sub></td>
     <td align="center" width="25%"><a href="docs/en/aircraft.md"><img src="docs/img/archaeopteryx_std.jpg" alt="Ruppert Archaeopteryx Standard" /></a><br /><sub>Ruppert Archaeopteryx Standard</sub></td>
     <td align="center" width="25%"><a href="docs/en/aircraft.md"><img src="docs/img/archaeopteryx.jpg" alt="Ruppert Archaeopteryx Race" /></a><br /><sub>Ruppert Archaeopteryx Race</sub></td>
-    <td align="center" width="25%"><a href="docs/en/aircraft.md"><img src="docs/img/taurus.jpg" alt="Pipistrel Taurus Electro" /></a><br /><sub>Pipistrel Taurus Electro</sub></td>
+    <td align="center" width="25%"><a href="docs/en/aircraft.md"><img src="docs/img/taurus.jpg" alt="Pipistrel Taurus" /></a><br /><sub>Pipistrel Taurus</sub></td>
   </tr>
   <tr>
-    <td align="center" width="25%"><a href="docs/en/aircraft.md"><img src="docs/img/discus2fes.jpg" alt="Schempp-Hirth Discus-2c FES" /></a><br /><sub>Schempp-Hirth Discus-2c FES</sub></td>
+    <td align="center" width="25%"><a href="docs/en/aircraft.md"><img src="docs/img/discus2fes.jpg" alt="Schempp-Hirth Discus-2c" /></a><br /><sub>Schempp-Hirth Discus-2c</sub></td>
     <td align="center" width="25%"><a href="docs/en/aircraft.md"><img src="docs/img/perlan2.jpg" alt="Perlan 2" /></a><br /><sub>Perlan 2</sub></td>
     <td align="center" width="25%"><a href="docs/en/aircraft.md"><img src="docs/img/as33.jpg" alt="Schleicher AS 33" /></a><br /><sub>Schleicher AS 33</sub></td>
     <td align="center" width="25%"><a href="docs/en/aircraft.md"><img src="docs/img/as34.jpg" alt="Schleicher AS 34 Me" /></a><br /><sub>Schleicher AS 34 Me</sub></td>
@@ -244,12 +271,23 @@ look for thermals under the cumulus, circle in them to climb, and come back to t
   <tr>
     <td align="center" width="25%"><a href="docs/en/aircraft.md"><img src="docs/img/js5.jpg" alt="Jonker JS5 Rey" /></a><br /><sub>Jonker JS5 Rey</sub></td>
     <td align="center" width="25%"><a href="docs/en/aircraft.md"><img src="docs/img/akx.jpg" alt="AK-X" /></a><br /><sub>AK-X</sub></td>
-    <td width="25%"></td>
-    <td width="25%"></td>
+    <td align="center" width="25%"><a href="docs/en/aircraft.md"><img src="docs/img/aguja.jpg" alt="Aguja C18" /></a><br /><sub>Aguja C18</sub></td>
+    <td align="center" width="25%"><a href="docs/en/aircraft.md"><img src="docs/img/espectro.jpg" alt="Espectro FW-19" /></a><br /><sub>Espectro FW-19</sub></td>
   </tr>
 </table>
 
 Click on any of them to read [its profile](docs/en/aircraft.md).
+
+## Install
+
+**[Download the Windows installer](https://github.com/Marius-Romanus/planeador/releases/latest/download/Planeador-Setup.exe)**
+(about 160 MB) and run it. If Windows shows *“Windows protected your PC”*, click **More info → Run anyway**: it
+appears because the installer isn't signed.
+
+<a name="mac-en"></a><a name="linux-en"></a>
+
+For **[Mac](docs/en/install.md#mac)** and **[Linux](docs/en/install.md#linux)**, and what computer you need, see
+[Install](docs/en/install.md). And for your first take-off, [five steps](docs/en/flying.md#your-first-flight).
 
 ## More
 
@@ -262,16 +300,19 @@ Click on any of them to read [its profile](docs/en/aircraft.md).
   <a href="docs/en/weather.md">The weather</a> ·
   <a href="docs/en/vr.md">Virtual reality</a> ·
   <a href="docs/en/multiplayer.md">Fly with friends</a> ·
+  <a href="docs/en/install.md">Install</a> ·
   <a href="docs/en/credits.md">Credits</a>
 </p>
 
 ## The other games in the family
 
-They all share the same world, the same weather and the same rooms: you can fly a glider next to a friend flying
-a gyroplane.
+They all share the same world, the same weather and the same rooms, so everyone can fly together in their own
+aircraft. If you install more than one, they find each other and
+[you choose which one to play when you start](docs/en/install.md#if-you-have-more-than-one-game).
 
 <p align="center">
   <a href="https://github.com/Marius-Romanus/autogiro#english"><img src="docs/img/juego-autogiro-en.png" width="49%" alt="Autogiro (gyroplanes): 23 gyroplanes. Free for Windows, Mac and Linux" /></a>
+  <a href="https://github.com/Marius-Romanus/ultraligero#english"><img src="docs/img/juego-ultraligero-en.png" width="49%" alt="Ultraligero (ultralights): 23 ultralights, from the 1909 Demoiselle to an electric one that takes off vertically. Free for Windows, Mac and Linux" /></a>
 </p>
 
 ## Credits and licence
@@ -281,4 +322,4 @@ are listed in [Credits](docs/en/credits.md).
 
 Free to play, study and modify for any **non-commercial** purpose. You may not sell it or use it to make money
 without the author's permission. *Copyright (c) 2026 Mario (creativecode.es)* ·
-[PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0).
+[full licence](LICENSE) ([PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)).

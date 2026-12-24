@@ -13,6 +13,7 @@
   <a href="weather.md">Das Wetter</a> ·
   <a href="vr.md">Virtuelle Realität</a> ·
   <b>Mit Freunden fliegen</b> ·
+  <a href="install.md">Installation</a> ·
   <a href="credits.md">Credits</a>
 </p>
 
@@ -30,8 +31,8 @@ Raum erstellt, wählt Ort, Uhrzeit und Wetter für alle, und jeder sein eigenes 
 - **Übers Internet** erklärt dir das Spiel Schritt für Schritt, wie du einen kostenlosen Cloudflare-Tunnel öffnest
   (*Mehrspieler → Übers Internet spielen*). Deine Freunde können sogar ohne Installation beitreten, aus Chrome oder
   Edge.
-- **Jeder mit seinem Spiel.** Die Spiele der Familie teilen sich die Räume: Im selben Raum können Tragschrauber und
-  Segelflugzeuge fliegen.
+- **Jeder mit seinem Spiel.** Die Spiele der Familie teilen sich die Räume: Im selben Raum können Tragschrauber,
+  Segelflugzeuge und Ultraleichtflugzeuge fliegen.
 - **Derselbe Himmel für alle.** Ihr findet dieselben Wolken, denselben Wind und dieselbe Thermik am selben Ort.
 - **Chat** mit `Enter`.
 

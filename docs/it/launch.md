@@ -13,6 +13,7 @@
   <a href="weather.md">Il meteo</a> ·
   <a href="vr.md">Realtà virtuale</a> ·
   <a href="multiplayer.md">Volare con gli amici</a> ·
+  <a href="install.md">Installazione</a> ·
   <a href="credits.md">Crediti</a>
 </p>
 
@@ -78,7 +79,8 @@ Il Grunau Baby e lo SG 38 non si trainano: sono troppo lenti per l'aereo trainat
 </p>
 
 Come negli anni 30: una squadra tende un cavo elastico e l'**SG 38** schizza via da un pendio controvento. Il volo
-dura quanto dura il pendio, qualche secondo o qualche minuto. Si può lanciare anche al verricello.
+dura quanto dura il pendio, qualche secondo o qualche minuto. Su una pista in piano basta solo per un balzo: per volare
+davvero, parti da un pendio o con il verricello.
 
 ## Con il suo motore
 

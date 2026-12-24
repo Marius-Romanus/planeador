@@ -13,6 +13,7 @@
   <a href="weather.md">The weather</a> ·
   <a href="vr.md">Virtual reality</a> ·
   <b>Fly with friends</b> ·
+  <a href="install.md">Install</a> ·
   <a href="credits.md">Credits</a>
 </p>
 
@@ -30,8 +31,8 @@ for everyone, and each pilot picks their own aircraft.
 - **Over the Internet**, the game explains step by step how to open a free Cloudflare tunnel
   (*Multiplayer → Play over the Internet*). Your friends can even join without installing anything, from Chrome
   or Edge.
-- **Each with their own game.** The games in the family share rooms: gyroplanes and gliders can fly in the same
-  one.
+- **Each with their own game.** The games in the family share rooms: gyroplanes, gliders and ultralights can fly in
+  the same one.
 - **The same sky for everyone.** You all find the same clouds, the same wind and the same thermals in the same
   place.
 - **Chat** with `Enter`.

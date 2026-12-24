@@ -13,6 +13,7 @@
   <a href="weather.md">La météo</a> ·
   <a href="vr.md">Réalité virtuelle</a> ·
   <a href="multiplayer.md">Voler entre amis</a> ·
+  <a href="install.md">Installation</a> ·
   <a href="credits.md">Crédits</a>
 </p>
 
@@ -200,10 +201,13 @@ et les fenêtres restent.
 
 ## Trafic aérien sur les aérodromes
 
-Sur l'aérodrome de départ, et sur ceux des environs, il y a d'autres autogires : stationnés, roulant vers le seuil
+Sur l'aérodrome de départ, et sur ceux des environs, il y a d'autres appareils : stationnés, roulant vers le seuil
 qu'impose le vent, au décollage et en tours de piste. Ils se comportent comme sur un terrain sans tour de contrôle :
 personne n'entre sur la piste si elle est occupée, ils attendent, allongent la vent arrière pour faire de la place et
 remettent les gaz s'il le faut. Ils vous traitent comme un pilote de plus.
+
+On y voit voler des autogires, des ULM et le planeur à moteur Taurus, avec les mêmes modèles que ceux que vous pilotez. Ce
+sont aussi ceux que vous verrez stationnés sur les aérodromes.
 
 Vous entendrez leurs moteurs au passage et leurs messages radio (« Casarrubios, EC-GK9, vent arrière main gauche piste
 26, pour un posé-décollé, Casarrubios »), avec la phraséologie et la voix de chaque pays. Ils ne volent que de jour et par beau temps, et

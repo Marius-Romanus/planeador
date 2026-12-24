@@ -13,6 +13,7 @@
   <a href="weather.md">The weather</a> ·
   <a href="vr.md">Virtual reality</a> ·
   <a href="multiplayer.md">Fly with friends</a> ·
+  <a href="install.md">Install</a> ·
   <a href="credits.md">Credits</a>
 </p>
 
@@ -22,9 +23,10 @@
 
 # The aircraft
 
-22 gliders, from the oldest to the newest. The performance of each has been checked against its manual,
+24 gliders, from the oldest to the newest. The performance of each has been checked against its manual,
 data sheet or flight tests. The **glide ratio** is how far it glides: at 34:1, it goes 34 m forward for every
 metre it sinks.
+The last two are invented.
 
 <table>
   <tr>
@@ -69,11 +71,11 @@ metre it sinks.
   </tr>
   <tr>
     <td width="50%"><img src="../img/duodiscus.jpg" alt="Schempp-Hirth Duo Discus" /></td>
-    <td width="50%"><img src="../img/s10.jpg" alt="Stemme S10-VT" /></td>
+    <td width="50%"><img src="../img/s10.jpg" alt="Stemme S10" /></td>
   </tr>
   <tr>
     <td valign="top"><b>Schempp-Hirth Duo Discus (1993)</b><br />Schempp-Hirth (Kirchheim unter Teck, Germany) · the two-seater for learning to go far: 20 m span, retractable gear, water ballast and a 46:1 glide ratio · launched by winch or aerotow.</td>
-    <td valign="top"><b>Stemme S10-VT (1998)</b><br />Stemme (Strausberg, Germany) · 23 m side-by-side two-seater with a Rotax 914 behind the cabin: the nose slides forward, the propeller unfolds and it takes off on its own; stopped, it hides away and glides at 50:1, so it can both travel and soar · no hook: neither winch nor aerotow.</td>
+    <td valign="top"><b>Stemme S10 (1998)</b><br />Stemme (Strausberg, Germany) · 23 m side-by-side two-seater with its engine behind the cabin: the nose slides forward, the propeller unfolds and it takes off on its own; stopped, it hides away and glides at 50:1, so it can both travel and soar · no hook: neither winch nor aerotow.</td>
   </tr>
   <tr>
     <td width="50%"><img src="../img/antares.jpg" alt="Lange Antares 20E" /></td>
@@ -85,18 +87,18 @@ metre it sinks.
   </tr>
   <tr>
     <td width="50%"><img src="../img/archaeopteryx.jpg" alt="Ruppert Archaeopteryx Race" /></td>
-    <td width="50%"><img src="../img/taurus.jpg" alt="Pipistrel Taurus Electro" /></td>
+    <td width="50%"><img src="../img/taurus.jpg" alt="Pipistrel Taurus" /></td>
   </tr>
   <tr>
     <td valign="top"><b>Ruppert Archaeopteryx Race (2010)</b><br />Ruppert Composite (Switzerland) · 61 kg microlight glider with an enclosed pod, 13.6 m span and a 28:1 glide ratio · foot-launched by running downhill with it on your shoulders, and landed on foot.</td>
-    <td valign="top"><b>Pipistrel Taurus Electro (2011)</b><br />Pipistrel (Ajdovščina, Slovenia) · microlight two-seater with side-by-side seats, 15 m span and a 40 kW electric motor that rises from behind the cabin: it takes off on its own, climbs and folds away to glide at 41:1.</td>
+    <td valign="top"><b>Pipistrel Taurus (2011)</b><br />Pipistrel (Ajdovščina, Slovenia) · microlight two-seater with side-by-side seats, 15 m span and a motor that rises from behind the cabin: it takes off on its own, climbs and folds away to glide at 41:1.</td>
   </tr>
   <tr>
-    <td width="50%"><img src="../img/discus2fes.jpg" alt="Schempp-Hirth Discus-2c FES" /></td>
+    <td width="50%"><img src="../img/discus2fes.jpg" alt="Schempp-Hirth Discus-2c" /></td>
     <td width="50%"><img src="../img/perlan2.jpg" alt="Perlan 2" /></td>
   </tr>
   <tr>
-    <td valign="top"><b>Schempp-Hirth Discus-2c FES (2015)</b><br />Schempp-Hirth (Kirchheim unter Teck, Germany) · 18 m single-seater with water ballast and a 22 kW electric motor in the nose with a folding propeller: it cannot take off on its own, but it gets you home when you are low · launched by winch or aerotow.</td>
+    <td valign="top"><b>Schempp-Hirth Discus-2c (2015)</b><br />Schempp-Hirth (Kirchheim unter Teck, Germany) · 18 m single-seater with water ballast and no flaps: easy to fly and among the furthest-reaching of its class. Even with a motor it cannot take off on its own, but it gets you home when you are low · launched by winch or aerotow.</td>
     <td valign="top"><b>Perlan 2 (2015)</b><br />Windward Performance (Oregon, USA) · 25.6 m research two-seater with a pressurised cabin and round windows: in 2018 it climbed to 76,124 ft (23 km) over the Andes on mountain wave alone · launched by aerotow, or released already in the stratosphere.</td>
   </tr>
   <tr>
@@ -115,6 +117,14 @@ metre it sinks.
     <td valign="top"><b>Jonker JS5 Rey (2023)</b><br />Jonker Sailplanes (Potchefstroom, South Africa) · 24.2 m open-class single-seater, among the best-gliding aircraft in the world: 69:1, flaps and 190 litres of water; from 1000 m up it reaches almost 70 km · launched by winch or aerotow.</td>
     <td valign="top"><b>AK-X (2026)</b><br />Akaflieg Karlsruhe (Germany) · 15 m flying wing built by students over sixteen years and first flown on 30 September 2026: with no tail, it is steered by the trailing edge of the wing and rudders at the tips; it wants gentle hands · launched by aerotow.</td>
   </tr>
+  <tr>
+    <td width="50%"><img src="../img/aguja.jpg" alt="Aguja C18" /></td>
+    <td width="50%"><img src="../img/espectro.jpg" alt="Espectro FW-19" /></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Aguja C18 (2035)</b><br />Sailplane invented for the simulator (around 2035) · a needle-thin fuselage with the pilot lying back, a small wing in front for pitch and the big wing behind, with tall fins at the tips. An electric propeller that folds at the tail lets it launch by itself.</td>
+    <td valign="top"><b>Espectro FW-19 (2055)</b><br />Stealth sailplane invented for the simulator (around 2055) · a flying wing of flat facets, with no tail and a sawtooth trailing edge. A computer moves the elevons, and to swing the nose it opens brakes at the wing tip.</td>
+  </tr>
 </table>
 
 ## Which one to pick
@@ -130,12 +140,13 @@ metre it sinks.
 | Climb in any thermal | **Ka 8 B**, light and slow |
 | Go fast and cover distance | **LS4**, **ASW 20**, **Discus-2c**, **AS 33**; with two on board, the **Duo Discus** |
 | Go as far as possible | **Nimbus-4** (glide ratio 60) and **JS5 Rey** (69) |
-| Take off on your own, with no winch or tug | **Antares**, **Taurus** and **AS 34 Me** with electric motor; **Stemme S10** with petrol engine |
+| Take off on your own, with no winch or tug | **Antares**, **Taurus**, **AS 34 Me** and **Aguja** with electric motor; **Stemme S10** with petrol engine |
 | Walk off a mountain | **Archaeopteryx** |
 | Do aerobatics | **Swift S-1**, good for +10 and −7.5 g |
 | Fly as in the 1930s | **SG 38**, sitting in the open on a beam, and **Grunau Baby** |
 | Climb to the stratosphere | **Perlan 2**, with pressurised cockpit |
 | Something unlike anything else | **AK-X**, a tailless flying wing |
+| A glimpse of the future (invented) | **Aguja**, with its small wing in front and the pilot lying down, and **Espectro**, a stealthy flying wing |
 
 ## Their systems
 

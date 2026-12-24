@@ -13,6 +13,7 @@
   <a href="weather.md">Das Wetter</a> ·
   <a href="vr.md">Virtuelle Realität</a> ·
   <a href="multiplayer.md">Mit Freunden fliegen</a> ·
+  <a href="install.md">Installation</a> ·
   <b>Credits</b>
 </p>
 

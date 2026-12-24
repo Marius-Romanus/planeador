@@ -13,6 +13,7 @@
   <a href="weather.md">The weather</a> ·
   <a href="vr.md">Virtual reality</a> ·
   <a href="multiplayer.md">Fly with friends</a> ·
+  <a href="install.md">Install</a> ·
   <a href="credits.md">Credits</a>
 </p>
 
@@ -197,10 +198,13 @@ vehicles; the street lamps and windows stay.
 
 ## Air traffic at the airfields
 
-At the airfield you depart from, and at the ones nearby, there are other gyroplanes: parked, taxiing to
+At the airfield you depart from, and at the ones nearby, there are other aircraft: parked, taxiing to
 whichever runway end the wind calls for, taking off and flying circuits. They behave as they would at an
 uncontrolled field: nobody enters the runway while it is occupied, they wait, extend downwind to make room and
 go around when they have to. They treat you as one more pilot.
+
+Gyroplanes, ultralights and the Taurus motor glider fly there, using the same models you fly. They are also the ones
+you'll see parked at the airfields.
 
 You'll hear their engines as they pass and their radio calls (“Casarrubios traffic, EC-GK9,
 left downwind runway 26, touch and go”), with each country's phraseology and voice. They only fly in daylight
