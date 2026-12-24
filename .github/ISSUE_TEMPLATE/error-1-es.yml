@@ -17,7 +17,7 @@ body:
     attributes:
       label: "Versión del juego"
       description: "Sale abajo a la derecha del menú (tecla Esc)."
-      placeholder: "v0.1.0"
+      placeholder: "v3.0.0"
     validations:
       required: true
 
@@ -28,6 +28,7 @@ body:
       options:
         - "Windows 11"
         - "Windows 10"
+        - "macOS"
         - "Linux · AppImage"
         - "Linux · .deb"
         - "Linux · .rpm"
@@ -57,7 +58,7 @@ body:
     id: grafica
     attributes:
       label: "Tarjeta gráfica"
-      description: "Si no la sabes, en Windows: Administrador de tareas → Rendimiento → GPU."
+      description: "Si no la sabes, en Windows: Administrador de tareas → Rendimiento → GPU. En Mac: menú Apple → Acerca de este Mac."
       placeholder: "NVIDIA RTX 3060, AMD Radeon RX 6600, Intel Iris Xe…"
 
   - type: input
@@ -87,6 +88,9 @@ body:
       options:
         - "Con torno"
         - "Remolcado por la avioneta"
+        - "Con gomas"
+        - "Con su propio motor"
+        - "Corriendo ladera abajo"
         - "En el aire"
         - "No lo sé"
 

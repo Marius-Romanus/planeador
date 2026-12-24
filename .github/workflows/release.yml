@@ -1,0 +1,41 @@
+# Publica una versión nueva de Planeador: compila en GitHub el instalador de Windows, la app de Mac
+# (.dmg) y los paquetes de Linux (AppImage, .deb y .rpm) y crea aquí la release con ellos y el
+# latest.json que usan las apps instaladas para actualizarse solas.
+#
+# El código del juego está en un repositorio privado. Este flujo solo llama a la receta
+# (build-edition.yml) para la edición «planeador»; la release se publica en este repositorio.
+#
+# No hace falta lanzarlo a mano: lo lanza `npm run release` desde flight-world, con la etiqueta
+# vX.Y.Z recién creada allí. Necesita los secretos TAURI_SIGNING_PRIVATE_KEY
+# y CODE_DEPLOY_KEY de este repositorio.
+# Con «Prueba» marcado compila igual, pero deja un borrador «prueba-vX.Y.Z» que no ve nadie y no
+# toca la última versión.
+
+name: Publicar versión
+run-name: Publicar ${{ inputs.ref }}${{ inputs.draft && ' (prueba)' || '' }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Etiqueta de flight-world que se publica (vX.Y.Z)
+        required: true
+        type: string
+      draft:
+        description: Prueba (borrador que no ve nadie)
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  planeador:
+    uses: ./.github/workflows/build-edition.yml
+    with:
+      edition: planeador
+      ref: ${{ inputs.ref }}
+      draft: ${{ inputs.draft }}
+    secrets:
+      TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+      CODE_DEPLOY_KEY: ${{ secrets.CODE_DEPLOY_KEY }}

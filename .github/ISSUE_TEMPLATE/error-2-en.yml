@@ -17,7 +17,7 @@ body:
     attributes:
       label: "Game version"
       description: "Shown at the bottom right of the menu (Esc key)."
-      placeholder: "v0.1.0"
+      placeholder: "v3.0.0"
     validations:
       required: true
 
@@ -28,6 +28,7 @@ body:
       options:
         - "Windows 11"
         - "Windows 10"
+        - "macOS"
         - "Linux · AppImage"
         - "Linux · .deb"
         - "Linux · .rpm"
@@ -57,7 +58,7 @@ body:
     id: grafica
     attributes:
       label: "Graphics card"
-      description: "If you don't know it, on Windows: Task Manager → Performance → GPU."
+      description: "If you don't know it, on Windows: Task Manager → Performance → GPU. On a Mac: Apple menu → About This Mac."
       placeholder: "NVIDIA RTX 3060, AMD Radeon RX 6600, Intel Iris Xe…"
 
   - type: input
@@ -87,6 +88,9 @@ body:
       options:
         - "Winch"
         - "Aerotow"
+        - "Bungee"
+        - "Its own engine"
+        - "Running down a slope"
         - "In flight"
         - "Don't know"
 

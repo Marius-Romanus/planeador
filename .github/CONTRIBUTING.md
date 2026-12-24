@@ -25,16 +25,13 @@ aparato se contrastan con datos reales, así que una idea con fuente llega antes
 
 ## Cambiar el código
 
-El código de Planeador está en [flight-world](https://github.com/Marius-Romanus/flight-world), junto con
-el de los demás juegos de la familia; este repositorio guarda la página del juego y sus versiones.
-Antes de ponerte con algo grande, **abre aquí un issue para hablarlo**. Cómo está organizado el código
-y qué comprobar antes de mandar un cambio lo explica
-[su guía para colaborar](https://github.com/Marius-Romanus/flight-world/blob/main/.github/CONTRIBUTING.md).
+Este repositorio guarda la página del juego y sus versiones; el código del juego no es público y, de
+momento, **no se aceptan cambios de código ni pull requests**. Los avisos de fallos y las sugerencias sí,
+y ayudan mucho.
 
 ### Licencia
 
-El proyecto usa la licencia [PolyForm Noncommercial 1.0.0](https://github.com/Marius-Romanus/flight-world/blob/main/LICENSE).
-Al mandar un cambio aceptas que tu aportación se publique con esa misma licencia.
+El proyecto usa la licencia [PolyForm Noncommercial 1.0.0](../LICENSE).
 
 ---
 
@@ -65,16 +62,12 @@ checked against real data, so an idea with a source gets in sooner.
 
 ## Changing the code
 
-Planeador's code lives in [flight-world](https://github.com/Marius-Romanus/flight-world), together with
-that of the other games in the family; this repository holds the game's page and its releases.
-Before you start on anything big, **open an issue here to discuss it**. How the code is organised and
-what to check before sending a change is explained in
-[its contributing guide](https://github.com/Marius-Romanus/flight-world/blob/main/.github/CONTRIBUTING.md#contributing).
+This repository holds the game's page and its releases; the game's code is not public and, for now,
+**code changes and pull requests are not accepted**. Bug reports and suggestions are, and they help a lot.
 
 ### License
 
-The project uses the [PolyForm Noncommercial 1.0.0](https://github.com/Marius-Romanus/flight-world/blob/main/LICENSE)
-license. By sending a change you agree that your contribution is published under that same license.
+The project uses the [PolyForm Noncommercial 1.0.0](../LICENSE) license.
 
 ---
 
@@ -105,16 +98,13 @@ são verificadas com dados reais, por isso uma ideia com fonte chega mais depres
 
 ## Alterar o código
 
-O código do Planeador está no [flight-world](https://github.com/Marius-Romanus/flight-world), juntamente
-com o dos outros jogos da família; este repositório guarda a página do jogo e as suas versões.
-Antes de começares algo grande, **abre aqui um issue para falarmos disso**. Como o código está
-organizado e o que verificar antes de enviar uma alteração está explicado
-[no seu guia para colaborar](https://github.com/Marius-Romanus/flight-world/blob/main/.github/CONTRIBUTING.md#portugues).
+Este repositório guarda a página do jogo e as suas versões; o código do jogo não é público e, por
+agora, **não se aceitam alterações de código nem pull requests**. Os avisos de falhas e as sugestões sim,
+e ajudam muito.
 
 ### Licença
 
-O projeto usa a licença [PolyForm Noncommercial 1.0.0](https://github.com/Marius-Romanus/flight-world/blob/main/LICENSE).
-Ao enviar uma alteração aceitas que o teu contributo seja publicado com essa mesma licença.
+O projeto usa a licença [PolyForm Noncommercial 1.0.0](../LICENSE).
 
 ---
 
@@ -145,16 +135,13 @@ vengono confrontate con dati reali, quindi un'idea con una fonte arriva prima.
 
 ## Modificare il codice
 
-Il codice di Planeador si trova in [flight-world](https://github.com/Marius-Romanus/flight-world), insieme a
-quello degli altri giochi della famiglia; questo repository contiene la pagina del gioco e le sue versioni.
-Prima di metterti a lavorare su qualcosa di grosso, **apri qui una issue per parlarne**. Come è
-organizzato il codice e cosa controllare prima di inviare una modifica lo spiega
-[la sua guida per collaborare](https://github.com/Marius-Romanus/flight-world/blob/main/.github/CONTRIBUTING.md#italiano).
+Questo repository contiene la pagina del gioco e le sue versioni; il codice del gioco non è pubblico e,
+per ora, **non si accettano modifiche al codice né pull request**. Le segnalazioni di errori e i
+suggerimenti sì, e aiutano molto.
 
 ### Licenza
 
-Il progetto usa la licenza [PolyForm Noncommercial 1.0.0](https://github.com/Marius-Romanus/flight-world/blob/main/LICENSE).
-Inviando una modifica accetti che il tuo contributo venga pubblicato con questa stessa licenza.
+Il progetto usa la licenza [PolyForm Noncommercial 1.0.0](../LICENSE).
 
 ---
 
@@ -187,16 +174,13 @@ donc une idée avec une source arrive plus vite.
 
 ## Modifier le code
 
-Le code de Planeador se trouve dans [flight-world](https://github.com/Marius-Romanus/flight-world), avec
-celui des autres jeux de la famille ; ce dépôt contient la page du jeu et ses versions.
-Avant de vous lancer dans quelque chose d'important, **ouvrez ici une issue pour en discuter**. La façon
-dont le code est organisé et ce qu'il faut vérifier avant d'envoyer une modification sont expliqués dans
-[son guide de contribution](https://github.com/Marius-Romanus/flight-world/blob/main/.github/CONTRIBUTING.md#francais).
+Ce dépôt contient la page du jeu et ses versions ; le code du jeu n'est pas public et, pour l'instant,
+**les modifications de code et les pull requests ne sont pas acceptées**. Les signalements de bugs et les
+propositions le sont, et ils aident beaucoup.
 
 ### Licence
 
-Le projet utilise la licence [PolyForm Noncommercial 1.0.0](https://github.com/Marius-Romanus/flight-world/blob/main/LICENSE).
-En envoyant une modification, vous acceptez que votre contribution soit publiée sous cette même licence.
+Le projet utilise la licence [PolyForm Noncommercial 1.0.0](../LICENSE).
 
 ---
 
@@ -229,14 +213,10 @@ Spiel.
 
 ## Den Code ändern
 
-Der Code von Planeador liegt in [flight-world](https://github.com/Marius-Romanus/flight-world), zusammen
-mit dem der anderen Spiele der Familie; dieses Repository enthält die Seite des Spiels und seine Versionen.
-Bevor du dich an etwas Größeres machst, **eröffne hier ein Issue, um es zu besprechen**. Wie der Code
-aufgebaut ist und was du vor dem Einsenden einer Änderung prüfen solltest, erklärt
-[seine Anleitung zum Mitmachen](https://github.com/Marius-Romanus/flight-world/blob/main/.github/CONTRIBUTING.md#deutsch).
+Dieses Repository enthält die Seite des Spiels und seine Versionen; der Code des Spiels ist nicht
+öffentlich, und **Codeänderungen und Pull Requests werden derzeit nicht angenommen**. Fehlermeldungen und
+Vorschläge dagegen schon, und sie helfen sehr.
 
 ### Lizenz
 
-Das Projekt steht unter der Lizenz [PolyForm Noncommercial 1.0.0](https://github.com/Marius-Romanus/flight-world/blob/main/LICENSE).
-Wenn du eine Änderung einsendest, bist du einverstanden, dass dein Beitrag unter derselben Lizenz
-veröffentlicht wird.
+Das Projekt steht unter der Lizenz [PolyForm Noncommercial 1.0.0](../LICENSE).
