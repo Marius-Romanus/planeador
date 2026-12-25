@@ -111,6 +111,7 @@ aerodinâmicos. Vigia a bateria ou a gasolina.
 O **Archaeopteryx** pesa menos do que o seu piloto e descola-se a pé, só assim. No mapa há
 [mais de 5700 encostas](world.md#de-onde-partir) de voo livre, a laranja: Annecy, Interlaken, Algodonales,
 Piedrahíta, Àger, Babadağ, Iquique…
+Também serve qualquer outra encosta: clica no mapa e o jogo deixa-te virado para onde desce, sem árvores à frente.
 
 1. Estás de pé, com o aparelho **aos ombros**, virado encosta abaixo. O ideal é com vento de frente.
 2. Põe um ou dois pontos de flap (`J`).

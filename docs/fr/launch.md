@@ -113,6 +113,7 @@ Surveillez la batterie ou l'essence.
 L'**Archaeopteryx** pèse moins que son pilote et se décolle à pied, uniquement comme ça. Sur la carte, il y a
 [plus de 5700 sites de pente](world.md#doù-partir) de vol libre, en orange : Annecy, Interlaken, Algodonales,
 Piedrahíta, Àger, Babadağ, Iquique…
+N'importe quelle autre pente convient aussi : cliquez sur la carte et le jeu vous place face à la descente, sans arbres devant.
 
 1. Vous êtes debout, l'appareil **sur les épaules**, face à la descente. Idéalement, avec le vent de face.
 2. Mettez un ou deux crans de volets (`J`).

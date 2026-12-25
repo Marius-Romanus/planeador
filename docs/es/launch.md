@@ -110,6 +110,7 @@ o la gasolina.
 El **Archaeopteryx** pesa menos que su piloto y se despega a pie, solo así. En el mapa hay
 [más de 5700 laderas](world.md#desde-dónde-salir) de vuelo libre, en naranja: Annecy, Interlaken, Algodonales,
 Piedrahíta, Àger, Babadağ, Iquique…
+También sirve cualquier otra cuesta: pincha en el mapa y el juego te deja mirando hacia donde baja, sin árboles delante.
 
 1. Estás de pie, con el aparato **a hombros**, mirando cuesta abajo. Lo ideal, con viento de cara.
 2. Pon una o dos posiciones de flap (`J`).

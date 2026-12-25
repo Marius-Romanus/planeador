@@ -113,6 +113,7 @@ batteria o la benzina.
 L'**Archaeopteryx** pesa meno del suo pilota e si decolla a piedi, solo così. Sulla mappa ci sono
 [oltre 5700 pendii](world.md#da-dove-partire) di volo libero, in arancione: Annecy, Interlaken, Algodonales,
 Piedrahíta, Àger, Babadağ, Iquique…
+Va bene anche qualsiasi altro pendio: clicca sulla mappa e il gioco ti mette rivolto verso la discesa, senza alberi davanti.
 
 1. Sei in piedi, con il velivolo **sulle spalle**, rivolto verso la discesa. L'ideale è con il vento in faccia.
 2. Metti una o due posizioni di flap (`J`).

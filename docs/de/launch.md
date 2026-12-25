@@ -112,6 +112,7 @@ wieder die Bremsklappen. Behalte Akku oder Benzin im Blick.
 Der **Archaeopteryx** wiegt weniger als sein Pilot und startet zu Fuß, nur so. Auf der Karte gibt es
 [über 5700 Hänge](world.md#wo-du-starten-kannst) für Gleitschirm und Drachen, in Orange: Annecy, Interlaken,
 Algodonales, Piedrahíta, Àger, Babadağ, Iquique …
+Jeder andere Hang geht auch: Klick auf die Karte, und das Spiel stellt dich mit Blick bergab hin, ohne Bäume davor.
 
 1. Du stehst mit dem Flugzeug **auf den Schultern**, Blick bergab. Ideal: Gegenwind.
 2. Setz eine oder zwei Klappenstellungen (`J`).

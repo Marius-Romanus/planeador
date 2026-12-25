@@ -113,6 +113,7 @@ Watch the battery or the fuel.
 The **Archaeopteryx** weighs less than its pilot and is foot-launched, only that way. The map has
 [more than 5,700 free-flight hill sites](world.md#where-to-start), in orange: Annecy, Interlaken, Algodonales,
 Piedrahíta, Àger, Babadağ, Iquique…
+Any other slope works too: click on the map and the game leaves you facing the way it goes down, with no trees in front.
 
 1. You are standing, with the aircraft **on your shoulders**, looking downhill. Ideally, with a headwind.
 2. Set one or two notches of flap (`J`).
