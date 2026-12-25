@@ -23,7 +23,7 @@
 
 # Cómo se despega
 
-Un planeador no puede subir solo: algo tiene que darle altura. En la pestaña *Aparato* del menú eliges cómo, y quién
+Un planeador no puede subir solo: algo tiene que darle altura. En la pestaña *Salida* del menú eliges cómo, y quién
 vuela el lanzamiento:
 
 - **Fácil**: el piloto automático lo sube y te devuelve los mandos arriba. Tú das la salida con `N`.

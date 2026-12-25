@@ -23,7 +23,7 @@
 
 # Come si decolla
 
-Un aliante non può salire da solo: qualcosa deve dargli quota. Nella scheda *Velivolo* del menu scegli come, e chi
+Un aliante non può salire da solo: qualcosa deve dargli quota. Nella scheda *Partenza* del menu scegli come, e chi
 pilota il lancio:
 
 - **Facile**: l'autopilota lo porta su e in quota ti restituisce i comandi. Tu dai il via con `N`.

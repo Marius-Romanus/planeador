@@ -23,7 +23,7 @@
 
 # Startarten
 
-Ein Segelflugzeug kann nicht von allein steigen: Irgendetwas muss ihm Höhe geben. Im Menü, Reiter *Luftfahrzeug*,
+Ein Segelflugzeug kann nicht von allein steigen: Irgendetwas muss ihm Höhe geben. Im Menü, Reiter *Abflug*,
 wählst du, wie, und wer den Start fliegt:
 
 - **Leicht**: Der Autopilot bringt es hinauf und übergibt dir oben das Steuer. Du gibst mit `N` das Kommando.

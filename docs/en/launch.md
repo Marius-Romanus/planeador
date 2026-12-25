@@ -23,7 +23,7 @@
 
 # Launching
 
-A glider cannot climb on its own: something has to give it height. In the menu's *Aircraft* tab you choose how,
+A glider cannot climb on its own: something has to give it height. In the menu's *Departure* tab you choose how,
 and who flies the launch:
 
 - **Easy**: the autopilot takes it up and hands you the controls at the top. You start the launch with `N`.

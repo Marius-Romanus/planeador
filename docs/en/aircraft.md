@@ -130,8 +130,8 @@ The last two are invented.
 ## Which one to pick
 
 <p align="center">
-  <img src="../img/menu.jpg" alt="The menu: the aircraft with its options and, on the right, the flight plan" /><br />
-  <sub>The menu: the aircraft with its options and, on the right, the flight plan</sub>
+  <img src="../img/menu.jpg" alt="The menu with the aircraft options open: whatever you change shows right beside them" /><br />
+  <sub>The menu with the aircraft options open: whatever you change shows right beside them</sub>
 </p>
 
 | If you want to… | Try |

@@ -130,8 +130,8 @@ Os dois últimos são inventados.
 ## Qual escolher
 
 <p align="center">
-  <img src="../img/menu.jpg" alt="O menu: o aparelho com as suas opções e, à direita, o plano de voo" /><br />
-  <sub>O menu: o aparelho com as suas opções e, à direita, o plano de voo</sub>
+  <img src="../img/menu.jpg" alt="O menu com as opções do aparelho abertas: o que mudas vê-se ao lado" /><br />
+  <sub>O menu com as opções do aparelho abertas: o que mudas vê-se ao lado</sub>
 </p>
 
 | Se queres… | Experimenta |

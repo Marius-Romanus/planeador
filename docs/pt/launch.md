@@ -23,7 +23,7 @@
 
 # Como se descola
 
-Um planador não consegue subir sozinho: algo tem de lhe dar altura. No separador *Aparelho* do menu escolhes como,
+Um planador não consegue subir sozinho: algo tem de lhe dar altura. No separador *Partida* do menu escolhes como,
 e quem voa o lançamento:
 
 - **Fácil**: o piloto automático leva-o para cima e devolve-te os comandos lá em cima. Tu dás a partida com `N`.

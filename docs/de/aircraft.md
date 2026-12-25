@@ -130,8 +130,8 @@ Die letzten beiden sind erfunden.
 ## Welches wählen
 
 <p align="center">
-  <img src="../img/menu.jpg" alt="Das Menü: das Luftfahrzeug mit seinen Optionen und rechts der Flugplan" /><br />
-  <sub>Das Menü: das Luftfahrzeug mit seinen Optionen und rechts der Flugplan</sub>
+  <img src="../img/menu.jpg" alt="Das Menü mit den geöffneten Optionen des Luftfahrzeugs: Was du änderst, siehst du gleich daneben" /><br />
+  <sub>Das Menü mit den geöffneten Optionen des Luftfahrzeugs: Was du änderst, siehst du gleich daneben</sub>
 </p>
 
 | Wenn du … | Probier |

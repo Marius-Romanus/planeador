@@ -23,7 +23,7 @@
 
 # Comment décoller
 
-Un planeur ne peut pas monter seul : quelque chose doit lui donner de la hauteur. Dans l'onglet *Appareil* du menu,
+Un planeur ne peut pas monter seul : quelque chose doit lui donner de la hauteur. Dans l'onglet *Départ* du menu,
 vous choisissez comment, et qui pilote le lancement :
 
 - **Facile** : le pilote automatique le fait monter et vous rend les commandes en haut. Vous donnez le départ avec `N`.
